@@ -1,0 +1,45 @@
+2026-12-13 09:40:32Z | INFO    | === PIPELINE START 2026-12-13T09:40:32Z ===
+2026-12-13 09:40:32Z | WARNING | config.yaml project.team is still a placeholder - fill it in before submitting
+2026-12-13 09:40:32Z | WARNING | config.yaml project.contact_email is still a placeholder - fill it in before submitting
+2026-12-13 09:40:32Z | WARNING | config.yaml project.personal_twist is still a placeholder - fill it in before submitting
+2026-12-13 09:40:32Z | INFO    | manifest check: 8/8 files match their hash
+2026-12-13 09:40:32Z | INFO    | FAO file fao_fpma_egypt_20261206.csv: skipped 0 description rows, 142 data rows, columns=['iso3_country_code', 'Date', 'Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg', 'Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg', 'Egypt, RETAIL, National Average, Sugar, EGP/Kg', 'Egypt, RETAIL, National Average, Wheat, EGP/Kg', 'Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg']
+2026-12-13 09:40:32Z | INFO    | FAO wide export: 142 date rows x 5 commodity columns -> 710 long observations
+2026-12-13 09:40:32Z | INFO    | World Bank: {'inflation_pct': {'pages': 3, 'pages_expected': 3, 'records': 26}, 'fx_egp_per_usd': {'pages': 3, 'pages_expected': 3, 'records': 26}}
+2026-12-13 09:40:32Z | INFO    | Wikipedia: governorates table with 28 rows (columns used: Governorates[25][26] Name, Governorates[25][26] Population (Nov. 2023 estimate))
+2026-12-13 09:40:32Z | INFO    | change | dedup | all | drop exact duplicates of (series, date, unit, price); keep first | 0 rows
+2026-12-13 09:40:32Z | INFO    | change | dates | date | explicit formats only, convert to UTC; no match -> rejected | 0 rows
+2026-12-13 09:40:32Z | INFO    | change | dates | date | ambiguity check: values that read as a DIFFERENT valid date under MM/DD and DD/MM (so 01/01/YYYY is not counted) are resolved by the configured order (%m/%d/%Y comes first); the FAO export is month-first | 650 rows
+2026-12-13 09:40:32Z | INFO    | dates: 650 values read differently as MM/DD/YYYY and DD/MM/YYYY; resolved by the configured primary format %m/%d/%Y (month-first is proven by the descending monthly sequence and the FAO coverage 'Jan-15 - Oct-26')
+2026-12-13 09:40:32Z | INFO    | dates: parsed with formats {'%m/%d/%Y': 710}
+2026-12-13 09:40:32Z | INFO    | change | window | month | keep 2015-01 .. 2026-12 | 0 rows
+2026-12-13 09:40:32Z | INFO    | change | text | commodity | keyword match on the series name -> canonical commodity; Wheat and Wheat (flour) stay distinct; Rice (packaged) and Rice (unpackaged) stay two different products (rice packaged / rice unpackaged) | 710 rows
+2026-12-13 09:40:32Z | INFO    | change | text | price_type | retail/wholesale taken from series name; retail and wholesale are never mixed | 710 rows
+2026-12-13 09:40:32Z | INFO    | change | units | unit | parse the published unit and compute one factor to the target unit | 0 rows
+2026-12-13 09:40:32Z | INFO    | change | currency | currency | keep only EGP | 0 rows
+2026-12-13 09:40:32Z | INFO    | change | missing | price | POLICY: a missing price is never filled/interpolated; row rejected, month stays a gap | 100 rows
+2026-12-13 09:40:32Z | INFO    | change | validity | price | price must be > 0 | 0 rows
+2026-12-13 09:40:32Z | INFO    | change | units | price | multiply by unit_factor exactly once so each commodity has ONE unit (kg; oil litre) | 610 rows
+2026-12-13 09:40:32Z | INFO    | change | outliers | price_std | FLAG (not delete) if >2.5x or <1/2.5x the 13-month rolling median of its own series | 0 rows
+2026-12-13 09:40:32Z | INFO    | price cleaning: raw=710 clean=610 rejected=100
+2026-12-13 09:40:32Z | INFO    | change | wikipedia | governorate | strip footnote markers [n], the word 'Governorate' and brackets | 1 rows
+2026-12-13 09:40:32Z | INFO    | change | wikipedia | population | remove commas/footnotes, convert text to integer | 28 rows
+2026-12-13 09:40:32Z | INFO    | change | wikipedia | governorate | drop total/empty rows and duplicate governorate names | 1 rows
+2026-12-13 09:40:32Z | INFO    | change | fuzzy | market->governorate | normalize names (Al-/El-/Governorate), accept fuzzy >= 0.85, review < 0.93 | 0 rows
+2026-12-13 09:40:32Z | INFO    | change | transform | price | aggregate to month x market x commodity x price_type with the median; flagged extreme rows excluded from the aggregate | 610 rows
+2026-12-13 09:40:32Z | INFO    | yoy computed: 550 of 610 rows have a value
+2026-12-13 09:40:32Z | INFO    | yoy computed: 550 of 610 rows have a value
+2026-12-13 09:40:32Z | INFO    | change | integration | governorate | attach governorate by market (national series stay 'national') | 610 rows
+2026-12-13 09:40:32Z | INFO    | change | integration | inflation_pct,fx_egp_per_usd | attach by year; recent empty years stay NaN (ffill limit=0) | 50 rows
+2026-12-13 09:40:32Z | INFO    | merge | markets <-> governorates (main merge) | many-to-one | before=1 after=28 matched=0 left_only=1 right_only=27
+2026-12-13 09:40:32Z | INFO    | merge | monthly rows -> market lookup | many-to-one | before=610 after=610 matched=610 left_only=0 right_only=0
+2026-12-13 09:40:32Z | INFO    | merge | monthly rows -> World Bank yearly indicators | many-to-one | before=610 after=610 matched=560 left_only=50 right_only=15
+2026-12-13 09:40:32Z | INFO    | manifest check: 8/8 files match their hash
+2026-12-13 09:40:32Z | INFO    | validation: 34 checks, 0 error failures, 0 warnings, 5 expected limitations
+2026-12-13 09:40:32Z | INFO    | figure saved: fig1_wheat_rice_retail_prices.png
+2026-12-13 09:40:32Z | INFO    | figure saved: fig2_prices_before_after_unit_conversion.png
+2026-12-13 09:40:33Z | INFO    | figure saved: fig3_yoy_change_latest_month.png
+2026-12-13 09:40:33Z | INFO    | figure saved: fig4_missing_before_after.png
+2026-12-13 09:40:33Z | INFO    | figure saved: fig5_price_distribution_before_after.png
+2026-12-13 09:40:33Z | INFO    | figure saved: fig6_merge_match_counts.png
+2026-12-13 09:40:33Z | INFO    | === PIPELINE END in 1.4s | final rows=610 | validation NO ERROR FAILURES ===

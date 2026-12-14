@@ -1,0 +1,20 @@
+step,column,rule,rows_affected,before_example,after_example
+dedup,all,"drop exact duplicates of (series, date, unit, price); keep first",0,,
+dates,date,"explicit formats only, convert to UTC; no match -> rejected",0,,NaT
+dates,date,ambiguity check: values that read as a DIFFERENT valid date under MM/DD and DD/MM (so 01/01/YYYY is not counted) are resolved by the configured order (%m/%d/%Y comes first); the FAO export is month-first,650,10/01/2026,2026-10-01 00:00:00+00:00
+window,month,keep 2015-01 .. 2026-12,0,,
+text,commodity,keyword match on the series name -> canonical commodity; Wheat and Wheat (flour) stay distinct; Rice (packaged) and Rice (unpackaged) stay two different products (rice packaged / rice unpackaged),710,"Rice (packaged), Rice (unpackaged), Sugar, Wheat, Wheat (flour)","rice packaged, rice unpackaged, sugar, wheat, wheat flour"
+text,price_type,retail/wholesale taken from series name; retail and wholesale are never mixed,710,"National - Rice (packaged) - Retail, National - Rice (unpackaged) - Retail, National - Sugar - Retail",retail
+units,unit,parse the published unit and compute one factor to the target unit,0,Kg,kg
+currency,currency,keep only EGP,0,,
+missing,price,"POLICY: a missing price is never filled/interpolated; row rejected, month stays a gap",100,,
+validity,price,price must be > 0,0,,
+units,price,multiply by unit_factor exactly once so each commodity has ONE unit (kg; oil litre),610,39.07 per Kg,39.070 per kg
+outliers,price_std,FLAG (not delete) if >2.5x or <1/2.5x the 13-month rolling median of its own series,0,,
+wikipedia,governorate,"strip footnote markers [n], the word 'Governorate' and brackets",1,Alexandria,Alexandria
+wikipedia,population,"remove commas/footnotes, convert text to integer",28,"5,703,824",5703824
+wikipedia,governorate,drop total/empty rows and duplicate governorate names,1,,
+fuzzy,market->governorate,"normalize names (Al-/El-/Governorate), accept fuzzy >= 0.85, review < 0.93",0,,
+transform,price,aggregate to month x market x commodity x price_type with the median; flagged extreme rows excluded from the aggregate,610,610 price rows,610 monthly rows
+integration,governorate,attach governorate by market (national series stay 'national'),610,,
+integration,"inflation_pct,fx_egp_per_usd",attach by year; recent empty years stay NaN (ffill limit=0),50,,

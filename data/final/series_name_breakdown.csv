@@ -1,0 +1,6 @@
+series,source_series,source_commodity,market,commodity,price_type,unit,target_unit,rows,clean_rows,rejected_rows,date_min,date_max
+National - Rice (packaged) - Retail,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",Rice (packaged),National,rice packaged,retail,Kg,kg,142,118,24,2015-01-01 00:00:00+00:00,2026-10-01 00:00:00+00:00
+National - Rice (unpackaged) - Retail,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",Rice (unpackaged),National,rice unpackaged,retail,Kg,kg,142,141,1,2015-01-01 00:00:00+00:00,2026-10-01 00:00:00+00:00
+National - Sugar - Retail,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",Sugar,National,sugar,retail,Kg,kg,142,141,1,2015-01-01 00:00:00+00:00,2026-10-01 00:00:00+00:00
+National - Wheat (flour) - Retail,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",Wheat (flour),National,wheat flour,retail,Kg,kg,142,141,1,2015-01-01 00:00:00+00:00,2026-10-01 00:00:00+00:00
+National - Wheat - Retail,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",Wheat,National,wheat,retail,Kg,kg,142,69,73,2015-01-01 00:00:00+00:00,2026-10-01 00:00:00+00:00

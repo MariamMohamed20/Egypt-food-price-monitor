@@ -1,0 +1,611 @@
+month,year,market,governorate,governorate_population,commodity,price_type,unit,currency,price,price_median,price_mean,n_obs,n_extreme,n_series,source_series,yoy_pct,inflation_pct,fx_egp_per_usd
+2015-01-01,2015,National,national,,rice unpackaged,retail,kg,EGP,3.9,3.9,3.9,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-01-01,2015,National,national,,sugar,retail,kg,EGP,5.5,5.5,5.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-01-01,2015,National,national,,wheat flour,retail,kg,EGP,4.2,4.2,4.2,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-02-01,2015,National,national,,rice unpackaged,retail,kg,EGP,3.9,3.9,3.9,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-02-01,2015,National,national,,sugar,retail,kg,EGP,5.5,5.5,5.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-02-01,2015,National,national,,wheat flour,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-04-01,2015,National,national,,rice unpackaged,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-04-01,2015,National,national,,sugar,retail,kg,EGP,5.2,5.2,5.2,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-04-01,2015,National,national,,wheat flour,retail,kg,EGP,4.1,4.1,4.1,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-05-01,2015,National,national,,rice unpackaged,retail,kg,EGP,4.1,4.1,4.1,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-05-01,2015,National,national,,sugar,retail,kg,EGP,5.7,5.7,5.7,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-05-01,2015,National,national,,wheat flour,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-06-01,2015,National,national,,rice unpackaged,retail,kg,EGP,4.7,4.7,4.7,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-06-01,2015,National,national,,sugar,retail,kg,EGP,5.2,5.2,5.2,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-06-01,2015,National,national,,wheat flour,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-07-01,2015,National,national,,rice unpackaged,retail,kg,EGP,4.1,4.1,4.1,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-07-01,2015,National,national,,sugar,retail,kg,EGP,5.3,5.3,5.3,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-07-01,2015,National,national,,wheat flour,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-08-01,2015,National,national,,rice unpackaged,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-08-01,2015,National,national,,sugar,retail,kg,EGP,5.4,5.4,5.4,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-08-01,2015,National,national,,wheat flour,retail,kg,EGP,4.4,4.4,4.4,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-09-01,2015,National,national,,rice unpackaged,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-09-01,2015,National,national,,sugar,retail,kg,EGP,5.0,5.0,5.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-09-01,2015,National,national,,wheat flour,retail,kg,EGP,4.0,4.0,4.0,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-10-01,2015,National,national,,rice unpackaged,retail,kg,EGP,5.51,5.51,5.51,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-10-01,2015,National,national,,sugar,retail,kg,EGP,5.92,5.92,5.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-10-01,2015,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-11-01,2015,National,national,,rice unpackaged,retail,kg,EGP,5.51,5.51,5.51,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-11-01,2015,National,national,,sugar,retail,kg,EGP,5.92,5.92,5.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-11-01,2015,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2015-12-01,2015,National,national,,rice unpackaged,retail,kg,EGP,5.51,5.51,5.51,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,10.370490343517,7.69125833333333
+2015-12-01,2015,National,national,,sugar,retail,kg,EGP,5.92,5.92,5.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,10.370490343517,7.69125833333333
+2015-12-01,2015,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,10.370490343517,7.69125833333333
+2016-01-01,2016,National,national,,rice unpackaged,retail,kg,EGP,5.76,5.76,5.76,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",47.6923076923077,13.8136062148289,10.0254007885464
+2016-01-01,2016,National,national,,sugar,retail,kg,EGP,5.92,5.92,5.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",7.636363636363641,13.8136062148289,10.0254007885464
+2016-01-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-6.428571428571428,13.8136062148289,10.0254007885464
+2016-02-01,2016,National,national,,rice unpackaged,retail,kg,EGP,6.26,6.26,6.26,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",60.51282051282052,13.8136062148289,10.0254007885464
+2016-02-01,2016,National,national,,sugar,retail,kg,EGP,6.43,6.43,6.43,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",16.909090909090896,13.8136062148289,10.0254007885464
+2016-02-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-1.749999999999996,13.8136062148289,10.0254007885464
+2016-03-01,2016,National,national,,rice unpackaged,retail,kg,EGP,6.55,6.55,6.55,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",,13.8136062148289,10.0254007885464
+2016-03-01,2016,National,national,,sugar,retail,kg,EGP,6.42,6.42,6.42,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",,13.8136062148289,10.0254007885464
+2016-03-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",,13.8136062148289,10.0254007885464
+2016-04-01,2016,National,national,,rice unpackaged,retail,kg,EGP,6.8,6.8,6.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",70.0,13.8136062148289,10.0254007885464
+2016-04-01,2016,National,national,,sugar,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",28.26923076923076,13.8136062148289,10.0254007885464
+2016-04-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-4.146341463414627,13.8136062148289,10.0254007885464
+2016-05-01,2016,National,national,,rice unpackaged,retail,kg,EGP,6.8,6.8,6.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",65.85365853658539,13.8136062148289,10.0254007885464
+2016-05-01,2016,National,national,,sugar,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",17.01754385964911,13.8136062148289,10.0254007885464
+2016-05-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-1.749999999999996,13.8136062148289,10.0254007885464
+2016-06-01,2016,National,national,,rice unpackaged,retail,kg,EGP,6.8,6.8,6.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",44.68085106382978,13.8136062148289,10.0254007885464
+2016-06-01,2016,National,national,,sugar,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",28.26923076923076,13.8136062148289,10.0254007885464
+2016-06-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-1.749999999999996,13.8136062148289,10.0254007885464
+2016-07-01,2016,National,national,,rice unpackaged,retail,kg,EGP,7.3,7.3,7.3,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",78.04878048780488,13.8136062148289,10.0254007885464
+2016-07-01,2016,National,national,,sugar,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",25.84905660377359,13.8136062148289,10.0254007885464
+2016-07-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-1.749999999999996,13.8136062148289,10.0254007885464
+2016-08-01,2016,National,national,,rice unpackaged,retail,kg,EGP,6.8,6.8,6.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",70.0,13.8136062148289,10.0254007885464
+2016-08-01,2016,National,national,,sugar,retail,kg,EGP,7.65,7.65,7.65,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",41.66666666666667,13.8136062148289,10.0254007885464
+2016-08-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-10.681818181818182,13.8136062148289,10.0254007885464
+2016-09-01,2016,National,national,,rice unpackaged,retail,kg,EGP,5.8,5.8,5.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",44.99999999999999,13.8136062148289,10.0254007885464
+2016-09-01,2016,National,national,,sugar,retail,kg,EGP,8.65,8.65,8.65,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",73.0,13.8136062148289,10.0254007885464
+2016-09-01,2016,National,national,,wheat flour,retail,kg,EGP,3.93,3.93,3.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-1.749999999999996,13.8136062148289,10.0254007885464
+2016-10-01,2016,National,national,,rice unpackaged,retail,kg,EGP,5.3,5.3,5.3,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-3.8112522686025385,13.8136062148289,10.0254007885464
+2016-10-01,2016,National,national,,sugar,retail,kg,EGP,10.15,10.15,10.15,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",71.45270270270272,13.8136062148289,10.0254007885464
+2016-10-01,2016,National,national,,wheat flour,retail,kg,EGP,4.43,4.43,4.43,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",12.722646310432562,13.8136062148289,10.0254007885464
+2016-11-01,2016,National,national,,rice unpackaged,retail,kg,EGP,5.8,5.8,5.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",5.263157894736836,13.8136062148289,10.0254007885464
+2016-11-01,2016,National,national,,sugar,retail,kg,EGP,13.15,13.15,13.15,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",122.12837837837837,13.8136062148289,10.0254007885464
+2016-11-01,2016,National,national,,wheat flour,retail,kg,EGP,4.93,4.93,4.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",25.445292620865125,13.8136062148289,10.0254007885464
+2016-12-01,2016,National,national,,rice unpackaged,retail,kg,EGP,6.05,6.05,6.05,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",9.80036297640654,13.8136062148289,10.0254007885464
+2016-12-01,2016,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",144.93243243243245,13.8136062148289,10.0254007885464
+2016-12-01,2016,National,national,,wheat flour,retail,kg,EGP,5.93,5.93,5.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",50.89058524173027,13.8136062148289,10.0254007885464
+2017-01-01,2017,National,national,,rice packaged,retail,kg,EGP,11.0,11.0,11.0,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-01-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.55,7.55,7.55,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",31.076388888888886,29.5066083940038,17.7825335150635
+2017-01-01,2017,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",144.93243243243245,29.5066083940038,17.7825335150635
+2017-01-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-02-01,2017,National,national,,rice packaged,retail,kg,EGP,11.0,11.0,11.0,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-02-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.55,7.55,7.55,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",20.607028753993607,29.5066083940038,17.7825335150635
+2017-02-01,2017,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",125.50544323483672,29.5066083940038,17.7825335150635
+2017-02-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-03-01,2017,National,national,,rice packaged,retail,kg,EGP,10.25,10.25,10.25,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-03-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.05,7.05,7.05,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",7.6335877862595325,29.5066083940038,17.7825335150635
+2017-03-01,2017,National,national,,sugar,retail,kg,EGP,12.5,12.5,12.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",94.70404984423678,29.5066083940038,17.7825335150635
+2017-03-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-04-01,2017,National,national,,rice packaged,retail,kg,EGP,10.25,10.25,10.25,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-04-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.05,7.05,7.05,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",3.6764705882353033,29.5066083940038,17.7825335150635
+2017-04-01,2017,National,national,,sugar,retail,kg,EGP,12.5,12.5,12.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",87.40629685157421,29.5066083940038,17.7825335150635
+2017-04-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-05-01,2017,National,national,,rice packaged,retail,kg,EGP,10.25,10.25,10.25,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-05-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.05,7.05,7.05,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",3.6764705882353033,29.5066083940038,17.7825335150635
+2017-05-01,2017,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",117.39130434782608,29.5066083940038,17.7825335150635
+2017-05-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-06-01,2017,National,national,,rice packaged,retail,kg,EGP,10.5,10.5,10.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-06-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.3,7.3,7.3,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",7.352941176470584,29.5066083940038,17.7825335150635
+2017-06-01,2017,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",117.39130434782608,29.5066083940038,17.7825335150635
+2017-06-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-07-01,2017,National,national,,rice packaged,retail,kg,EGP,11.5,11.5,11.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-07-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.8,7.8,7.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",6.849315068493156,29.5066083940038,17.7825335150635
+2017-07-01,2017,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",117.39130434782608,29.5066083940038,17.7825335150635
+2017-07-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-08-01,2017,National,national,,rice packaged,retail,kg,EGP,11.5,11.5,11.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-08-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.8,7.8,7.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",14.705882352941169,29.5066083940038,17.7825335150635
+2017-08-01,2017,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",89.54248366013071,29.5066083940038,17.7825335150635
+2017-08-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-09-01,2017,National,national,,rice packaged,retail,kg,EGP,11.5,11.5,11.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-09-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.8,7.8,7.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",34.48275862068966,29.5066083940038,17.7825335150635
+2017-09-01,2017,National,national,,sugar,retail,kg,EGP,14.5,14.5,14.5,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",67.6300578034682,29.5066083940038,17.7825335150635
+2017-09-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",76.33587786259541,29.5066083940038,17.7825335150635
+2017-10-01,2017,National,national,,rice packaged,retail,kg,EGP,11.5,11.5,11.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-10-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.8,7.8,7.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",47.16981132075473,29.5066083940038,17.7825335150635
+2017-10-01,2017,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",37.931034482758605,29.5066083940038,17.7825335150635
+2017-10-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",56.43340857787811,29.5066083940038,17.7825335150635
+2017-11-01,2017,National,national,,rice packaged,retail,kg,EGP,11.5,11.5,11.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-11-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.8,7.8,7.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",34.48275862068966,29.5066083940038,17.7825335150635
+2017-11-01,2017,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",6.4638783269961975,29.5066083940038,17.7825335150635
+2017-11-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",40.56795131845843,29.5066083940038,17.7825335150635
+2017-12-01,2017,National,national,,rice packaged,retail,kg,EGP,11.5,11.5,11.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",,29.5066083940038,17.7825335150635
+2017-12-01,2017,National,national,,rice unpackaged,retail,kg,EGP,7.8,7.8,7.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",28.925619834710737,29.5066083940038,17.7825335150635
+2017-12-01,2017,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,29.5066083940038,17.7825335150635
+2017-12-01,2017,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",16.863406408094427,29.5066083940038,17.7825335150635
+2018-01-01,2018,National,national,,rice packaged,retail,kg,EGP,11.5,11.5,11.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",4.545454545454541,14.4014657807421,17.7672904218106
+2018-01-01,2018,National,national,,rice unpackaged,retail,kg,EGP,7.8,7.8,7.8,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",3.31125827814569,14.4014657807421,17.7672904218106
+2018-01-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,14.4014657807421,17.7672904218106
+2018-01-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-02-01,2018,National,national,,rice packaged,retail,kg,EGP,11.85,11.85,11.85,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",7.727272727272716,14.4014657807421,17.7672904218106
+2018-02-01,2018,National,national,,rice unpackaged,retail,kg,EGP,8.35,8.35,8.35,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",10.596026490066212,14.4014657807421,17.7672904218106
+2018-02-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,14.4014657807421,17.7672904218106
+2018-02-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-03-01,2018,National,national,,rice packaged,retail,kg,EGP,11.85,11.85,11.85,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",15.609756097560968,14.4014657807421,17.7672904218106
+2018-03-01,2018,National,national,,rice unpackaged,retail,kg,EGP,8.35,8.35,8.35,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",18.439716312056742,14.4014657807421,17.7672904218106
+2018-03-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",12.00000000000001,14.4014657807421,17.7672904218106
+2018-03-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-04-01,2018,National,national,,rice packaged,retail,kg,EGP,12.5,12.5,12.5,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",21.95121951219512,14.4014657807421,17.7672904218106
+2018-04-01,2018,National,national,,rice unpackaged,retail,kg,EGP,8.55,8.55,8.55,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",21.27659574468086,14.4014657807421,17.7672904218106
+2018-04-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",12.00000000000001,14.4014657807421,17.7672904218106
+2018-04-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-05-01,2018,National,national,,rice packaged,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",36.585365853658544,14.4014657807421,17.7672904218106
+2018-05-01,2018,National,national,,rice unpackaged,retail,kg,EGP,9.55,9.55,9.55,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",35.460992907801426,14.4014657807421,17.7672904218106
+2018-05-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,14.4014657807421,17.7672904218106
+2018-05-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-06-01,2018,National,national,,rice packaged,retail,kg,EGP,14.4,14.4,14.4,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",37.142857142857146,14.4014657807421,17.7672904218106
+2018-06-01,2018,National,national,,rice unpackaged,retail,kg,EGP,10.3,10.3,10.3,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",41.095890410958916,14.4014657807421,17.7672904218106
+2018-06-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,14.4014657807421,17.7672904218106
+2018-06-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-07-01,2018,National,national,,rice packaged,retail,kg,EGP,14.65,14.65,14.65,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",27.391304347826086,14.4014657807421,17.7672904218106
+2018-07-01,2018,National,national,,rice unpackaged,retail,kg,EGP,10.3,10.3,10.3,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",32.05128205128207,14.4014657807421,17.7672904218106
+2018-07-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,14.4014657807421,17.7672904218106
+2018-07-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-08-01,2018,National,national,,rice packaged,retail,kg,EGP,14.59,14.59,14.59,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",26.8695652173913,14.4014657807421,17.7672904218106
+2018-08-01,2018,National,national,,rice unpackaged,retail,kg,EGP,10.15,10.15,10.15,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",30.12820512820513,14.4014657807421,17.7672904218106
+2018-08-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,14.4014657807421,17.7672904218106
+2018-08-01,2018,National,national,,wheat flour,retail,kg,EGP,6.93,6.93,6.93,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-09-01,2018,National,national,,rice packaged,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",21.739130434782616,14.4014657807421,17.7672904218106
+2018-09-01,2018,National,national,,rice unpackaged,retail,kg,EGP,10.9,10.9,10.9,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",39.74358974358976,14.4014657807421,17.7672904218106
+2018-09-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.4482758620689613,14.4014657807421,17.7672904218106
+2018-09-01,2018,National,national,,wheat flour,retail,kg,EGP,7.33,7.33,7.33,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",5.772005772005784,14.4014657807421,17.7672904218106
+2018-10-01,2018,National,national,,rice packaged,retail,kg,EGP,14.96,14.96,14.96,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",30.08695652173914,14.4014657807421,17.7672904218106
+2018-10-01,2018,National,national,,rice unpackaged,retail,kg,EGP,10.73,10.73,10.73,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",37.56410256410256,14.4014657807421,17.7672904218106
+2018-10-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-10-01,2018,National,national,,wheat flour,retail,kg,EGP,7.16,7.16,7.16,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",3.3189033189033212,14.4014657807421,17.7672904218106
+2018-11-01,2018,National,national,,rice packaged,retail,kg,EGP,15.25,15.25,15.25,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",32.6086956521739,14.4014657807421,17.7672904218106
+2018-11-01,2018,National,national,,rice unpackaged,retail,kg,EGP,10.89,10.89,10.89,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",39.61538461538463,14.4014657807421,17.7672904218106
+2018-11-01,2018,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,14.4014657807421,17.7672904218106
+2018-11-01,2018,National,national,,wheat flour,retail,kg,EGP,7.32,7.32,7.32,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",5.627705627705626,14.4014657807421,17.7672904218106
+2018-12-01,2018,National,national,,rice packaged,retail,kg,EGP,15.47,15.47,15.47,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",34.521739130434796,14.4014657807421,17.7672904218106
+2018-12-01,2018,National,national,,rice unpackaged,retail,kg,EGP,11.13,11.13,11.13,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",42.69230769230769,14.4014657807421,17.7672904218106
+2018-12-01,2018,National,national,,sugar,retail,kg,EGP,14.11,14.11,14.11,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.7857142857142785,14.4014657807421,17.7672904218106
+2018-12-01,2018,National,national,,wheat flour,retail,kg,EGP,7.36,7.36,7.36,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",6.204906204906213,14.4014657807421,17.7672904218106
+2019-01-01,2019,National,national,,rice packaged,retail,kg,EGP,16.25,16.25,16.25,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",41.30434782608696,9.15279959324803,16.7705818428763
+2019-01-01,2019,National,national,,rice unpackaged,retail,kg,EGP,11.23,11.23,11.23,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",43.97435897435897,9.15279959324803,16.7705818428763
+2019-01-01,2019,National,national,,sugar,retail,kg,EGP,14.11,14.11,14.11,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.7857142857142785,9.15279959324803,16.7705818428763
+2019-01-01,2019,National,national,,wheat flour,retail,kg,EGP,7.4,7.4,7.4,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",6.7821067821068,9.15279959324803,16.7705818428763
+2019-02-01,2019,National,national,,rice packaged,retail,kg,EGP,16.33,16.33,16.33,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",37.80590717299577,9.15279959324803,16.7705818428763
+2019-02-01,2019,National,national,,rice unpackaged,retail,kg,EGP,11.23,11.23,11.23,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",34.49101796407186,9.15279959324803,16.7705818428763
+2019-02-01,2019,National,national,,sugar,retail,kg,EGP,14.11,14.11,14.11,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.7857142857142785,9.15279959324803,16.7705818428763
+2019-02-01,2019,National,national,,wheat flour,retail,kg,EGP,7.51,7.51,7.51,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",8.36940836940836,9.15279959324803,16.7705818428763
+2019-03-01,2019,National,national,,rice packaged,retail,kg,EGP,16.33,16.33,16.33,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",37.80590717299577,9.15279959324803,16.7705818428763
+2019-03-01,2019,National,national,,rice unpackaged,retail,kg,EGP,11.23,11.23,11.23,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",34.49101796407186,9.15279959324803,16.7705818428763
+2019-03-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.07142857142856673,9.15279959324803,16.7705818428763
+2019-03-01,2019,National,national,,wheat flour,retail,kg,EGP,7.58,7.58,7.58,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",9.379509379509376,9.15279959324803,16.7705818428763
+2019-04-01,2019,National,national,,rice packaged,retail,kg,EGP,17.63,17.63,17.63,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",41.039999999999985,9.15279959324803,16.7705818428763
+2019-04-01,2019,National,national,,rice unpackaged,retail,kg,EGP,11.08,11.08,11.08,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",29.59064327485379,9.15279959324803,16.7705818428763
+2019-04-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.07142857142856673,9.15279959324803,16.7705818428763
+2019-04-01,2019,National,national,,wheat flour,retail,kg,EGP,7.66,7.66,7.66,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",10.53391053391055,9.15279959324803,16.7705818428763
+2019-05-01,2019,National,national,,rice packaged,retail,kg,EGP,17.63,17.63,17.63,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",25.928571428571413,9.15279959324803,16.7705818428763
+2019-05-01,2019,National,national,,rice unpackaged,retail,kg,EGP,11.08,11.08,11.08,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",16.020942408376946,9.15279959324803,16.7705818428763
+2019-05-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.07142857142856673,9.15279959324803,16.7705818428763
+2019-05-01,2019,National,national,,wheat flour,retail,kg,EGP,7.78,7.78,7.78,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",12.265512265512267,9.15279959324803,16.7705818428763
+2019-06-01,2019,National,national,,rice packaged,retail,kg,EGP,17.63,17.63,17.63,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",22.430555555555554,9.15279959324803,16.7705818428763
+2019-06-01,2019,National,national,,rice unpackaged,retail,kg,EGP,10.79,10.79,10.79,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",4.757281553398052,9.15279959324803,16.7705818428763
+2019-06-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.07142857142856673,9.15279959324803,16.7705818428763
+2019-06-01,2019,National,national,,wheat flour,retail,kg,EGP,7.82,7.82,7.82,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",12.842712842712857,9.15279959324803,16.7705818428763
+2019-07-01,2019,National,national,,rice packaged,retail,kg,EGP,16.93,16.93,16.93,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",15.563139931740611,9.15279959324803,16.7705818428763
+2019-07-01,2019,National,national,,rice unpackaged,retail,kg,EGP,10.32,10.32,10.32,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",0.19417475728154,9.15279959324803,16.7705818428763
+2019-07-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.07142857142856673,9.15279959324803,16.7705818428763
+2019-07-01,2019,National,national,,wheat flour,retail,kg,EGP,7.67,7.67,7.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",10.678210678210686,9.15279959324803,16.7705818428763
+2019-08-01,2019,National,national,,rice packaged,retail,kg,EGP,16.75,16.75,16.75,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",14.804660726525022,9.15279959324803,16.7705818428763
+2019-08-01,2019,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-2.266009852216755,9.15279959324803,16.7705818428763
+2019-08-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.07142857142856673,9.15279959324803,16.7705818428763
+2019-08-01,2019,National,national,,wheat flour,retail,kg,EGP,7.67,7.67,7.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",10.678210678210686,9.15279959324803,16.7705818428763
+2019-09-01,2019,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",23.071428571428566,9.15279959324803,16.7705818428763
+2019-09-01,2019,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-8.9908256880734,9.15279959324803,16.7705818428763
+2019-09-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.07142857142856673,9.15279959324803,16.7705818428763
+2019-09-01,2019,National,national,,wheat flour,retail,kg,EGP,7.67,7.67,7.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",4.638472032742147,9.15279959324803,16.7705818428763
+2019-10-01,2019,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",15.173796791443838,9.15279959324803,16.7705818428763
+2019-10-01,2019,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-7.548928238583419,9.15279959324803,16.7705818428763
+2019-10-01,2019,National,national,,sugar,retail,kg,EGP,14.1,14.1,14.1,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.7142857142857117,9.15279959324803,16.7705818428763
+2019-10-01,2019,National,national,,wheat flour,retail,kg,EGP,7.67,7.67,7.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",7.1229050279329575,9.15279959324803,16.7705818428763
+2019-11-01,2019,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",12.983606557377048,9.15279959324803,16.7705818428763
+2019-11-01,2019,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-8.907254361799822,9.15279959324803,16.7705818428763
+2019-11-01,2019,National,national,,sugar,retail,kg,EGP,14.0,14.0,14.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,9.15279959324803,16.7705818428763
+2019-11-01,2019,National,national,,wheat flour,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-8.879781420765031,9.15279959324803,16.7705818428763
+2019-12-01,2019,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",11.376858435681969,9.15279959324803,16.7705818428763
+2019-12-01,2019,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-10.871518418688241,9.15279959324803,16.7705818428763
+2019-12-01,2019,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.7087172218284921,9.15279959324803,16.7705818428763
+2019-12-01,2019,National,national,,wheat flour,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-9.375,9.15279959324803,16.7705818428763
+2020-01-01,2020,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",6.0307692307692395,5.04493288977538,15.7591729166666
+2020-01-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-11.665182546749786,5.04493288977538,15.7591729166666
+2020-01-01,2020,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.7087172218284921,5.04493288977538,15.7591729166666
+2020-01-01,2020,National,national,,wheat flour,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-9.864864864864876,5.04493288977538,15.7591729166666
+2020-02-01,2020,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",5.511328842620955,5.04493288977538,15.7591729166666
+2020-02-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-11.665182546749786,5.04493288977538,15.7591729166666
+2020-02-01,2020,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.7087172218284921,5.04493288977538,15.7591729166666
+2020-02-01,2020,National,national,,wheat flour,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-11.185086551264977,5.04493288977538,15.7591729166666
+2020-03-01,2020,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",5.511328842620955,5.04493288977538,15.7591729166666
+2020-03-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-11.665182546749786,5.04493288977538,15.7591729166666
+2020-03-01,2020,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,5.04493288977538,15.7591729166666
+2020-03-01,2020,National,national,,wheat flour,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-12.005277044854878,5.04493288977538,15.7591729166666
+2020-04-01,2020,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.2688598979012986,5.04493288977538,15.7591729166666
+2020-04-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-10.469314079422388,5.04493288977538,15.7591729166666
+2020-04-01,2020,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,5.04493288977538,15.7591729166666
+2020-04-01,2020,National,national,,wheat flour,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-12.924281984334208,5.04493288977538,15.7591729166666
+2020-05-01,2020,National,national,,rice packaged,retail,kg,EGP,17.23,17.23,17.23,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.2688598979012986,5.04493288977538,15.7591729166666
+2020-05-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.92,9.92,9.92,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-10.469314079422388,5.04493288977538,15.7591729166666
+2020-05-01,2020,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,5.04493288977538,15.7591729166666
+2020-05-01,2020,National,national,,wheat flour,retail,kg,EGP,6.67,6.67,6.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-14.267352185089976,5.04493288977538,15.7591729166666
+2020-06-01,2020,National,national,,rice packaged,retail,kg,EGP,17.34,17.34,17.34,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.6449234259784395,5.04493288977538,15.7591729166666
+2020-06-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.96,9.96,9.96,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-7.692307692307676,5.04493288977538,15.7591729166666
+2020-06-01,2020,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,5.04493288977538,15.7591729166666
+2020-06-01,2020,National,national,,wheat flour,retail,kg,EGP,6.61,6.61,6.61,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-15.473145780051144,5.04493288977538,15.7591729166666
+2020-07-01,2020,National,national,,rice packaged,retail,kg,EGP,17.33,17.33,17.33,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",2.3626698168930815,5.04493288977538,15.7591729166666
+2020-07-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.88,9.88,9.88,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.263565891472865,5.04493288977538,15.7591729166666
+2020-07-01,2020,National,national,,sugar,retail,kg,EGP,14.01,14.01,14.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.0,5.04493288977538,15.7591729166666
+2020-07-01,2020,National,national,,wheat flour,retail,kg,EGP,6.54,6.54,6.54,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-14.732724902216422,5.04493288977538,15.7591729166666
+2020-08-01,2020,National,national,,rice packaged,retail,kg,EGP,17.2,17.2,17.2,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",2.686567164179099,5.04493288977538,15.7591729166666
+2020-08-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.77,9.77,9.77,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-1.5120967741935498,5.04493288977538,15.7591729166666
+2020-08-01,2020,National,national,,sugar,retail,kg,EGP,13.98,13.98,13.98,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.21413276231262435,5.04493288977538,15.7591729166666
+2020-08-01,2020,National,national,,wheat flour,retail,kg,EGP,6.66,6.66,6.66,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-13.168187744458926,5.04493288977538,15.7591729166666
+2020-09-01,2020,National,national,,rice packaged,retail,kg,EGP,16.99,16.99,16.99,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.3929193267556705,5.04493288977538,15.7591729166666
+2020-09-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.68,9.68,9.68,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-2.4193548387096753,5.04493288977538,15.7591729166666
+2020-09-01,2020,National,national,,sugar,retail,kg,EGP,13.97,13.97,13.97,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.2855103497501732,5.04493288977538,15.7591729166666
+2020-09-01,2020,National,national,,wheat flour,retail,kg,EGP,6.6,6.6,6.6,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-13.95045632333768,5.04493288977538,15.7591729166666
+2020-10-01,2020,National,national,,rice packaged,retail,kg,EGP,16.79,16.79,16.79,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.5536854323853775,5.04493288977538,15.7591729166666
+2020-10-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.53,9.53,9.53,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-3.931451612903236,5.04493288977538,15.7591729166666
+2020-10-01,2020,National,national,,sugar,retail,kg,EGP,13.93,13.93,13.93,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-1.2056737588652444,5.04493288977538,15.7591729166666
+2020-10-01,2020,National,national,,wheat,retail,kg,EGP,7.03,7.03,7.03,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.04493288977538,15.7591729166666
+2020-10-01,2020,National,national,,wheat flour,retail,kg,EGP,6.59,6.59,6.59,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-14.080834419817467,5.04493288977538,15.7591729166666
+2020-11-01,2020,National,national,,rice packaged,retail,kg,EGP,16.81,16.81,16.81,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.4376088218224123,5.04493288977538,15.7591729166666
+2020-11-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.52,9.52,9.52,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.032258064516137,5.04493288977538,15.7591729166666
+2020-11-01,2020,National,national,,sugar,retail,kg,EGP,13.93,13.93,13.93,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.5000000000000004,5.04493288977538,15.7591729166666
+2020-11-01,2020,National,national,,wheat,retail,kg,EGP,7.05,7.05,7.05,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.04493288977538,15.7591729166666
+2020-11-01,2020,National,national,,wheat flour,retail,kg,EGP,6.62,6.62,6.62,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-0.7496251874062887,5.04493288977538,15.7591729166666
+2020-12-01,2020,National,national,,rice packaged,retail,kg,EGP,16.81,16.81,16.81,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.4376088218224123,5.04493288977538,15.7591729166666
+2020-12-01,2020,National,national,,rice unpackaged,retail,kg,EGP,9.49,9.49,9.49,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.334677419354838,5.04493288977538,15.7591729166666
+2020-12-01,2020,National,national,,sugar,retail,kg,EGP,13.94,13.94,13.94,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.49964311206281975,5.04493288977538,15.7591729166666
+2020-12-01,2020,National,national,,wheat,retail,kg,EGP,7.06,7.06,7.06,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.04493288977538,15.7591729166666
+2020-12-01,2020,National,national,,wheat flour,retail,kg,EGP,6.71,6.71,6.71,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.599700149925031,5.04493288977538,15.7591729166666
+2021-01-01,2021,National,national,,rice packaged,retail,kg,EGP,16.81,16.81,16.81,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.4376088218224123,5.21404940513042,15.6445272777113
+2021-01-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.49,9.49,9.49,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.334677419354838,5.21404940513042,15.6445272777113
+2021-01-01,2021,National,national,,sugar,retail,kg,EGP,13.94,13.94,13.94,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.49964311206281975,5.21404940513042,15.6445272777113
+2021-01-01,2021,National,national,,wheat,retail,kg,EGP,7.11,7.11,7.11,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.21404940513042,15.6445272777113
+2021-01-01,2021,National,national,,wheat flour,retail,kg,EGP,6.71,6.71,6.71,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",0.599700149925031,5.21404940513042,15.6445272777113
+2021-02-01,2021,National,national,,rice packaged,retail,kg,EGP,16.75,16.75,16.75,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.785838653511319,5.21404940513042,15.6445272777113
+2021-02-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.49,9.49,9.49,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.334677419354838,5.21404940513042,15.6445272777113
+2021-02-01,2021,National,national,,sugar,retail,kg,EGP,13.97,13.97,13.97,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.2855103497501732,5.21404940513042,15.6445272777113
+2021-02-01,2021,National,national,,wheat,retail,kg,EGP,7.29,7.29,7.29,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.21404940513042,15.6445272777113
+2021-02-01,2021,National,national,,wheat flour,retail,kg,EGP,7.6,7.6,7.6,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",13.943028485757125,5.21404940513042,15.6445272777113
+2021-03-01,2021,National,national,,rice packaged,retail,kg,EGP,16.79,16.79,16.79,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.5536854323853775,5.21404940513042,15.6445272777113
+2021-03-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.51,9.51,9.51,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.133064516129037,5.21404940513042,15.6445272777113
+2021-03-01,2021,National,national,,sugar,retail,kg,EGP,13.92,13.92,13.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.6423982869378952,5.21404940513042,15.6445272777113
+2021-03-01,2021,National,national,,wheat,retail,kg,EGP,7.44,7.44,7.44,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.21404940513042,15.6445272777113
+2021-03-01,2021,National,national,,wheat flour,retail,kg,EGP,7.66,7.66,7.66,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",14.842578710644672,5.21404940513042,15.6445272777113
+2021-04-01,2021,National,national,,rice packaged,retail,kg,EGP,16.79,16.79,16.79,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.5536854323853775,5.21404940513042,15.6445272777113
+2021-04-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.51,9.51,9.51,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.133064516129037,5.21404940513042,15.6445272777113
+2021-04-01,2021,National,national,,sugar,retail,kg,EGP,13.95,13.95,13.95,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.4282655246252709,5.21404940513042,15.6445272777113
+2021-04-01,2021,National,national,,wheat,retail,kg,EGP,7.49,7.49,7.49,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.21404940513042,15.6445272777113
+2021-04-01,2021,National,national,,wheat flour,retail,kg,EGP,7.66,7.66,7.66,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",14.842578710644672,5.21404940513042,15.6445272777113
+2021-05-01,2021,National,national,,rice packaged,retail,kg,EGP,16.79,16.79,16.79,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.5536854323853775,5.21404940513042,15.6445272777113
+2021-05-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.51,9.51,9.51,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.133064516129037,5.21404940513042,15.6445272777113
+2021-05-01,2021,National,national,,sugar,retail,kg,EGP,13.92,13.92,13.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.6423982869378952,5.21404940513042,15.6445272777113
+2021-05-01,2021,National,national,,wheat,retail,kg,EGP,7.53,7.53,7.53,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,5.21404940513042,15.6445272777113
+2021-05-01,2021,National,national,,wheat flour,retail,kg,EGP,7.66,7.66,7.66,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",14.842578710644672,5.21404940513042,15.6445272777113
+2021-06-01,2021,National,national,,rice packaged,retail,kg,EGP,16.76,16.76,16.76,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-3.344867358708181,5.21404940513042,15.6445272777113
+2021-06-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.49,9.49,9.49,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.718875502008036,5.21404940513042,15.6445272777113
+2021-06-01,2021,National,national,,sugar,retail,kg,EGP,13.92,13.92,13.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.6423982869378952,5.21404940513042,15.6445272777113
+2021-06-01,2021,National,national,,wheat flour,retail,kg,EGP,7.64,7.64,7.64,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",15.582450832072613,5.21404940513042,15.6445272777113
+2021-07-01,2021,National,national,,rice packaged,retail,kg,EGP,16.66,16.66,16.66,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-3.8661281015579863,5.21404940513042,15.6445272777113
+2021-07-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.09,9.09,9.09,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-7.995951417004054,5.21404940513042,15.6445272777113
+2021-07-01,2021,National,national,,sugar,retail,kg,EGP,13.92,13.92,13.92,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.6423982869378952,5.21404940513042,15.6445272777113
+2021-07-01,2021,National,national,,wheat flour,retail,kg,EGP,7.66,7.66,7.66,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",17.125382262996936,5.21404940513042,15.6445272777113
+2021-08-01,2021,National,national,,rice packaged,retail,kg,EGP,16.66,16.66,16.66,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-3.139534883720929,5.21404940513042,15.6445272777113
+2021-08-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.09,9.09,9.09,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-6.960081883316271,5.21404940513042,15.6445272777113
+2021-08-01,2021,National,national,,sugar,retail,kg,EGP,13.83,13.83,13.83,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-1.0729613733905574,5.21404940513042,15.6445272777113
+2021-08-01,2021,National,national,,wheat flour,retail,kg,EGP,7.75,7.75,7.75,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",16.36636636636637,5.21404940513042,15.6445272777113
+2021-09-01,2021,National,national,,rice packaged,retail,kg,EGP,16.66,16.66,16.66,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.9423190111830357,5.21404940513042,15.6445272777113
+2021-09-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.09,9.09,9.09,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-6.095041322314043,5.21404940513042,15.6445272777113
+2021-09-01,2021,National,national,,sugar,retail,kg,EGP,13.83,13.83,13.83,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-1.0021474588403745,5.21404940513042,15.6445272777113
+2021-09-01,2021,National,national,,wheat flour,retail,kg,EGP,7.82,7.82,7.82,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",18.484848484848506,5.21404940513042,15.6445272777113
+2021-10-01,2021,National,national,,rice packaged,retail,kg,EGP,14.51,14.51,14.51,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-13.579511614055983,5.21404940513042,15.6445272777113
+2021-10-01,2021,National,national,,rice unpackaged,retail,kg,EGP,8.71,8.71,8.71,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-8.604407135362003,5.21404940513042,15.6445272777113
+2021-10-01,2021,National,national,,sugar,retail,kg,EGP,13.03,13.03,13.03,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-6.4608758076094785,5.21404940513042,15.6445272777113
+2021-10-01,2021,National,national,,wheat,retail,kg,EGP,9.07,9.07,9.07,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",29.01849217638692,5.21404940513042,15.6445272777113
+2021-10-01,2021,National,national,,wheat flour,retail,kg,EGP,7.95,7.95,7.95,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",20.637329286798177,5.21404940513042,15.6445272777113
+2021-11-01,2021,National,national,,rice packaged,retail,kg,EGP,14.85,14.85,14.85,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-11.659726353361089,5.21404940513042,15.6445272777113
+2021-11-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.07,9.07,9.07,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.726890756302515,5.21404940513042,15.6445272777113
+2021-11-01,2021,National,national,,sugar,retail,kg,EGP,11.39,11.39,11.39,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-18.234027279253407,5.21404940513042,15.6445272777113
+2021-11-01,2021,National,national,,wheat,retail,kg,EGP,9.36,9.36,9.36,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",32.7659574468085,5.21404940513042,15.6445272777113
+2021-11-01,2021,National,national,,wheat flour,retail,kg,EGP,8.53,8.53,8.53,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",28.851963746223564,5.21404940513042,15.6445272777113
+2021-12-01,2021,National,national,,rice packaged,retail,kg,EGP,14.93,14.93,14.93,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-11.183819155264718,5.21404940513042,15.6445272777113
+2021-12-01,2021,National,national,,rice unpackaged,retail,kg,EGP,9.21,9.21,9.21,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-2.950474183350893,5.21404940513042,15.6445272777113
+2021-12-01,2021,National,national,,sugar,retail,kg,EGP,11.51,11.51,11.51,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-17.431850789096124,5.21404940513042,15.6445272777113
+2021-12-01,2021,National,national,,wheat,retail,kg,EGP,9.56,9.56,9.56,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",35.41076487252126,5.21404940513042,15.6445272777113
+2021-12-01,2021,National,national,,wheat flour,retail,kg,EGP,8.63,8.63,8.63,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",28.6140089418778,5.21404940513042,15.6445272777113
+2022-01-01,2022,National,national,,rice packaged,retail,kg,EGP,15.1,15.1,15.1,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-10.172516359309924,13.8956609775177,19.1604397412204
+2022-01-01,2022,National,national,,rice unpackaged,retail,kg,EGP,9.42,9.42,9.42,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-0.737618545837726,13.8956609775177,19.1604397412204
+2022-01-01,2022,National,national,,sugar,retail,kg,EGP,11.86,11.86,11.86,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-14.92109038737446,13.8956609775177,19.1604397412204
+2022-01-01,2022,National,national,,wheat,retail,kg,EGP,9.64,9.64,9.64,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",35.58368495077355,13.8956609775177,19.1604397412204
+2022-01-01,2022,National,national,,wheat flour,retail,kg,EGP,8.77,8.77,8.77,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",30.700447093889704,13.8956609775177,19.1604397412204
+2022-02-01,2022,National,national,,rice packaged,retail,kg,EGP,15.49,15.49,15.49,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-7.52238805970149,13.8956609775177,19.1604397412204
+2022-02-01,2022,National,national,,rice unpackaged,retail,kg,EGP,9.76,9.76,9.76,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",2.8451001053740654,13.8956609775177,19.1604397412204
+2022-02-01,2022,National,national,,sugar,retail,kg,EGP,12.09,12.09,12.09,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-13.457408732999287,13.8956609775177,19.1604397412204
+2022-02-01,2022,National,national,,wheat,retail,kg,EGP,9.77,9.77,9.77,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",34.01920438957475,13.8956609775177,19.1604397412204
+2022-02-01,2022,National,national,,wheat flour,retail,kg,EGP,8.81,8.81,8.81,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",15.92105263157897,13.8956609775177,19.1604397412204
+2022-03-01,2022,National,national,,rice packaged,retail,kg,EGP,16.74,16.74,16.74,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-0.29779630732579276,13.8956609775177,19.1604397412204
+2022-03-01,2022,National,national,,rice unpackaged,retail,kg,EGP,11.11,11.11,11.11,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",16.824395373291278,13.8956609775177,19.1604397412204
+2022-03-01,2022,National,national,,sugar,retail,kg,EGP,12.62,12.62,12.62,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-9.339080459770122,13.8956609775177,19.1604397412204
+2022-03-01,2022,National,national,,wheat,retail,kg,EGP,10.94,10.94,10.94,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",47.043010752688154,13.8956609775177,19.1604397412204
+2022-03-01,2022,National,national,,wheat flour,retail,kg,EGP,10.52,10.52,10.52,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",37.33681462140992,13.8956609775177,19.1604397412204
+2022-04-01,2022,National,national,,rice packaged,retail,kg,EGP,16.87,16.87,16.87,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",0.4764740917212684,13.8956609775177,19.1604397412204
+2022-04-01,2022,National,national,,rice unpackaged,retail,kg,EGP,11.52,11.52,11.52,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",21.13564668769716,13.8956609775177,19.1604397412204
+2022-04-01,2022,National,national,,sugar,retail,kg,EGP,12.68,12.68,12.68,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-9.103942652329744,13.8956609775177,19.1604397412204
+2022-04-01,2022,National,national,,wheat,retail,kg,EGP,11.26,11.26,11.26,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",50.33377837116153,13.8956609775177,19.1604397412204
+2022-04-01,2022,National,national,,wheat flour,retail,kg,EGP,11.07,11.07,11.07,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",44.51697127937337,13.8956609775177,19.1604397412204
+2022-05-01,2022,National,national,,rice packaged,retail,kg,EGP,18.63,18.63,18.63,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",10.95890410958904,13.8956609775177,19.1604397412204
+2022-05-01,2022,National,national,,rice unpackaged,retail,kg,EGP,14.59,14.59,14.59,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",53.41745531019979,13.8956609775177,19.1604397412204
+2022-05-01,2022,National,national,,sugar,retail,kg,EGP,13.17,13.17,13.17,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-5.3879310344827624,13.8956609775177,19.1604397412204
+2022-05-01,2022,National,national,,wheat,retail,kg,EGP,11.66,11.66,11.66,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",54.8472775564409,13.8956609775177,19.1604397412204
+2022-05-01,2022,National,national,,wheat flour,retail,kg,EGP,11.43,11.43,11.43,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",49.216710182767606,13.8956609775177,19.1604397412204
+2022-06-01,2022,National,national,,rice packaged,retail,kg,EGP,19.01,19.01,19.01,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",13.424821002386643,13.8956609775177,19.1604397412204
+2022-06-01,2022,National,national,,rice unpackaged,retail,kg,EGP,15.32,15.32,15.32,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",61.43308746048473,13.8956609775177,19.1604397412204
+2022-06-01,2022,National,national,,sugar,retail,kg,EGP,13.77,13.77,13.77,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-1.0775862068965525,13.8956609775177,19.1604397412204
+2022-06-01,2022,National,national,,wheat,retail,kg,EGP,12.31,12.31,12.31,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,13.8956609775177,19.1604397412204
+2022-06-01,2022,National,national,,wheat flour,retail,kg,EGP,11.69,11.69,11.69,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",53.01047120418849,13.8956609775177,19.1604397412204
+2022-07-01,2022,National,national,,rice packaged,retail,kg,EGP,19.56,19.56,19.56,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",17.406962785114043,13.8956609775177,19.1604397412204
+2022-07-01,2022,National,national,,rice unpackaged,retail,kg,EGP,15.49,15.49,15.49,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",70.40704070407043,13.8956609775177,19.1604397412204
+2022-07-01,2022,National,national,,sugar,retail,kg,EGP,13.95,13.95,13.95,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.21551724137931494,13.8956609775177,19.1604397412204
+2022-07-01,2022,National,national,,wheat,retail,kg,EGP,12.56,12.56,12.56,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,13.8956609775177,19.1604397412204
+2022-07-01,2022,National,national,,wheat flour,retail,kg,EGP,11.82,11.82,11.82,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",54.308093994778076,13.8956609775177,19.1604397412204
+2022-08-01,2022,National,national,,rice packaged,retail,kg,EGP,20.34,20.34,20.34,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",22.08883553421368,13.8956609775177,19.1604397412204
+2022-08-01,2022,National,national,,rice unpackaged,retail,kg,EGP,16.57,16.57,16.57,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",82.28822882288229,13.8956609775177,19.1604397412204
+2022-08-01,2022,National,national,,sugar,retail,kg,EGP,14.54,14.54,14.54,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",5.133767172812709,13.8956609775177,19.1604397412204
+2022-08-01,2022,National,national,,wheat,retail,kg,EGP,12.91,12.91,12.91,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,13.8956609775177,19.1604397412204
+2022-08-01,2022,National,national,,wheat flour,retail,kg,EGP,12.2,12.2,12.2,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",57.41935483870966,13.8956609775177,19.1604397412204
+2022-09-01,2022,National,national,,rice packaged,retail,kg,EGP,19.54,19.54,19.54,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",17.28691476590636,13.8956609775177,19.1604397412204
+2022-09-01,2022,National,national,,rice unpackaged,retail,kg,EGP,15.67,15.67,15.67,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",72.38723872387239,13.8956609775177,19.1604397412204
+2022-09-01,2022,National,national,,sugar,retail,kg,EGP,14.76,14.76,14.76,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",6.724511930585675,13.8956609775177,19.1604397412204
+2022-09-01,2022,National,national,,wheat,retail,kg,EGP,13.23,13.23,13.23,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",,13.8956609775177,19.1604397412204
+2022-09-01,2022,National,national,,wheat flour,retail,kg,EGP,12.91,12.91,12.91,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",65.08951406649616,13.8956609775177,19.1604397412204
+2022-10-01,2022,National,national,,rice packaged,retail,kg,EGP,19.14,19.14,19.14,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",31.909028256374917,13.8956609775177,19.1604397412204
+2022-10-01,2022,National,national,,rice unpackaged,retail,kg,EGP,15.74,15.74,15.74,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",80.71182548794486,13.8956609775177,19.1604397412204
+2022-10-01,2022,National,national,,sugar,retail,kg,EGP,15.72,15.72,15.72,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",20.64466615502687,13.8956609775177,19.1604397412204
+2022-10-01,2022,National,national,,wheat,retail,kg,EGP,13.64,13.64,13.64,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",50.3858875413451,13.8956609775177,19.1604397412204
+2022-10-01,2022,National,national,,wheat flour,retail,kg,EGP,13.21,13.21,13.21,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",66.16352201257862,13.8956609775177,19.1604397412204
+2022-11-01,2022,National,national,,rice packaged,retail,kg,EGP,20.07,20.07,20.07,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",35.151515151515156,13.8956609775177,19.1604397412204
+2022-11-01,2022,National,national,,rice unpackaged,retail,kg,EGP,16.75,16.75,16.75,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",84.67475192943769,13.8956609775177,19.1604397412204
+2022-11-01,2022,National,national,,sugar,retail,kg,EGP,17.35,17.35,17.35,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",52.32660228270414,13.8956609775177,19.1604397412204
+2022-11-01,2022,National,national,,wheat,retail,kg,EGP,14.84,14.84,14.84,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",58.54700854700856,13.8956609775177,19.1604397412204
+2022-11-01,2022,National,national,,wheat flour,retail,kg,EGP,14.77,14.77,14.77,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",73.1535756154748,13.8956609775177,19.1604397412204
+2022-12-01,2022,National,national,,rice packaged,retail,kg,EGP,21.22,21.22,21.22,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",42.12993971868719,13.8956609775177,19.1604397412204
+2022-12-01,2022,National,national,,rice unpackaged,retail,kg,EGP,17.41,17.41,17.41,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",89.03365906623235,13.8956609775177,19.1604397412204
+2022-12-01,2022,National,national,,sugar,retail,kg,EGP,18.55,18.55,18.55,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",61.16420503909645,13.8956609775177,19.1604397412204
+2022-12-01,2022,National,national,,wheat,retail,kg,EGP,16.96,16.96,16.96,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",77.40585774058577,13.8956609775177,19.1604397412204
+2022-12-01,2022,National,national,,wheat flour,retail,kg,EGP,16.84,16.84,16.84,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",95.13325608342988,13.8956609775177,19.1604397412204
+2023-01-01,2023,National,national,,rice packaged,retail,kg,EGP,22.12,22.12,22.12,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",46.490066225165585,33.8847763115546,30.626413698031
+2023-01-01,2023,National,national,,rice unpackaged,retail,kg,EGP,18.12,18.12,18.12,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",92.35668789808918,33.8847763115546,30.626413698031
+2023-01-01,2023,National,national,,sugar,retail,kg,EGP,19.97,19.97,19.97,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",68.38111298482292,33.8847763115546,30.626413698031
+2023-01-01,2023,National,national,,wheat,retail,kg,EGP,18.96,18.96,18.96,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",96.68049792531119,33.8847763115546,30.626413698031
+2023-01-01,2023,National,national,,wheat flour,retail,kg,EGP,18.3,18.3,18.3,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",108.6659064994299,33.8847763115546,30.626413698031
+2023-02-01,2023,National,national,,rice packaged,retail,kg,EGP,24.44,24.44,24.44,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",57.7792123950936,33.8847763115546,30.626413698031
+2023-02-01,2023,National,national,,rice unpackaged,retail,kg,EGP,20.9,20.9,20.9,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",114.13934426229505,33.8847763115546,30.626413698031
+2023-02-01,2023,National,national,,sugar,retail,kg,EGP,21.46,21.46,21.46,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",77.50206782464848,33.8847763115546,30.626413698031
+2023-02-01,2023,National,national,,wheat,retail,kg,EGP,20.54,20.54,20.54,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",110.23541453428862,33.8847763115546,30.626413698031
+2023-02-01,2023,National,national,,wheat flour,retail,kg,EGP,18.54,18.54,18.54,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",110.44267877412031,33.8847763115546,30.626413698031
+2023-03-01,2023,National,national,,rice packaged,retail,kg,EGP,27.67,27.67,27.67,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",65.29271206690564,33.8847763115546,30.626413698031
+2023-03-01,2023,National,national,,rice unpackaged,retail,kg,EGP,23.04,23.04,23.04,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",107.3807380738074,33.8847763115546,30.626413698031
+2023-03-01,2023,National,national,,sugar,retail,kg,EGP,22.09,22.09,22.09,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",75.03961965134707,33.8847763115546,30.626413698031
+2023-03-01,2023,National,national,,wheat,retail,kg,EGP,21.0,21.0,21.0,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",91.95612431444242,33.8847763115546,30.626413698031
+2023-03-01,2023,National,national,,wheat flour,retail,kg,EGP,18.83,18.83,18.83,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",78.99239543726236,33.8847763115546,30.626413698031
+2023-04-01,2023,National,national,,rice packaged,retail,kg,EGP,31.74,31.74,31.74,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",88.14463544753998,33.8847763115546,30.626413698031
+2023-04-01,2023,National,national,,rice unpackaged,retail,kg,EGP,26.48,26.48,26.48,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",129.86111111111111,33.8847763115546,30.626413698031
+2023-04-01,2023,National,national,,sugar,retail,kg,EGP,22.7,22.7,22.7,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",79.02208201892745,33.8847763115546,30.626413698031
+2023-04-01,2023,National,national,,wheat,retail,kg,EGP,21.64,21.64,21.64,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",92.1847246891652,33.8847763115546,30.626413698031
+2023-04-01,2023,National,national,,wheat flour,retail,kg,EGP,19.21,19.21,19.21,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",73.53206865401987,33.8847763115546,30.626413698031
+2023-05-01,2023,National,national,,rice packaged,retail,kg,EGP,35.6,35.6,35.6,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",91.08964036500271,33.8847763115546,30.626413698031
+2023-05-01,2023,National,national,,rice unpackaged,retail,kg,EGP,29.33,29.33,29.33,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",101.02810143934202,33.8847763115546,30.626413698031
+2023-05-01,2023,National,national,,sugar,retail,kg,EGP,23.42,23.42,23.42,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",77.82839787395596,33.8847763115546,30.626413698031
+2023-05-01,2023,National,national,,wheat,retail,kg,EGP,22.05,22.05,22.05,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",89.10806174957118,33.8847763115546,30.626413698031
+2023-05-01,2023,National,national,,wheat flour,retail,kg,EGP,19.43,19.43,19.43,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",69.9912510936133,33.8847763115546,30.626413698031
+2023-06-01,2023,National,national,,rice packaged,retail,kg,EGP,36.25,36.25,36.25,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",90.68911099421355,33.8847763115546,30.626413698031
+2023-06-01,2023,National,national,,rice unpackaged,retail,kg,EGP,28.97,28.97,28.97,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",89.09921671018274,33.8847763115546,30.626413698031
+2023-06-01,2023,National,national,,sugar,retail,kg,EGP,24.04,24.04,24.04,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",74.58242556281772,33.8847763115546,30.626413698031
+2023-06-01,2023,National,national,,wheat,retail,kg,EGP,22.05,22.05,22.05,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",79.12266450040617,33.8847763115546,30.626413698031
+2023-06-01,2023,National,national,,wheat flour,retail,kg,EGP,19.43,19.43,19.43,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",66.2104362703165,33.8847763115546,30.626413698031
+2023-07-01,2023,National,national,,rice packaged,retail,kg,EGP,35.9,35.9,35.9,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",83.53783231083844,33.8847763115546,30.626413698031
+2023-07-01,2023,National,national,,rice unpackaged,retail,kg,EGP,28.11,28.11,28.11,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",81.4719173660426,33.8847763115546,30.626413698031
+2023-07-01,2023,National,national,,sugar,retail,kg,EGP,25.61,25.61,25.61,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",83.58422939068102,33.8847763115546,30.626413698031
+2023-07-01,2023,National,national,,wheat,retail,kg,EGP,22.17,22.17,22.17,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",76.51273885350318,33.8847763115546,30.626413698031
+2023-07-01,2023,National,national,,wheat flour,retail,kg,EGP,19.46,19.46,19.46,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",64.63620981387479,33.8847763115546,30.626413698031
+2023-08-01,2023,National,national,,rice packaged,retail,kg,EGP,34.57,34.57,34.57,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",69.960668633235,33.8847763115546,30.626413698031
+2023-08-01,2023,National,national,,rice unpackaged,retail,kg,EGP,26.1,26.1,26.1,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",57.51357875678937,33.8847763115546,30.626413698031
+2023-08-01,2023,National,national,,sugar,retail,kg,EGP,26.82,26.82,26.82,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",84.4566712517194,33.8847763115546,30.626413698031
+2023-08-01,2023,National,national,,wheat,retail,kg,EGP,22.36,22.36,22.36,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",73.1990704879938,33.8847763115546,30.626413698031
+2023-08-01,2023,National,national,,wheat flour,retail,kg,EGP,19.7,19.7,19.7,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",61.47540983606559,33.8847763115546,30.626413698031
+2023-09-01,2023,National,national,,rice packaged,retail,kg,EGP,33.9,33.9,33.9,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",73.49027635619242,33.8847763115546,30.626413698031
+2023-09-01,2023,National,national,,rice unpackaged,retail,kg,EGP,25.32,25.32,25.32,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",61.582641991065735,33.8847763115546,30.626413698031
+2023-09-01,2023,National,national,,sugar,retail,kg,EGP,28.74,28.74,28.74,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",94.71544715447153,33.8847763115546,30.626413698031
+2023-09-01,2023,National,national,,wheat,retail,kg,EGP,22.48,22.48,22.48,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",69.91685563114135,33.8847763115546,30.626413698031
+2023-09-01,2023,National,national,,wheat flour,retail,kg,EGP,19.44,19.44,19.44,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",50.580945003872976,33.8847763115546,30.626413698031
+2023-10-01,2023,National,national,,rice packaged,retail,kg,EGP,33.87,33.87,33.87,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",76.9592476489028,33.8847763115546,30.626413698031
+2023-10-01,2023,National,national,,rice unpackaged,retail,kg,EGP,24.64,24.64,24.64,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",56.543837357052105,33.8847763115546,30.626413698031
+2023-10-01,2023,National,national,,sugar,retail,kg,EGP,30.91,30.91,30.91,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",96.62849872773536,33.8847763115546,30.626413698031
+2023-10-01,2023,National,national,,wheat,retail,kg,EGP,22.49,22.49,22.49,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",64.88269794721407,33.8847763115546,30.626413698031
+2023-10-01,2023,National,national,,wheat flour,retail,kg,EGP,25.88,25.88,25.88,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",95.91218773656318,33.8847763115546,30.626413698031
+2023-11-01,2023,National,national,,rice packaged,retail,kg,EGP,35.44,35.44,35.44,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",76.58196312904832,33.8847763115546,30.626413698031
+2023-11-01,2023,National,national,,rice unpackaged,retail,kg,EGP,27.06,27.06,27.06,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",61.55223880597014,33.8847763115546,30.626413698031
+2023-11-01,2023,National,national,,sugar,retail,kg,EGP,39.82,39.82,39.82,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",129.5100864553314,33.8847763115546,30.626413698031
+2023-11-01,2023,National,national,,wheat,retail,kg,EGP,22.91,22.91,22.91,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",54.380053908355805,33.8847763115546,30.626413698031
+2023-11-01,2023,National,national,,wheat flour,retail,kg,EGP,19.61,19.61,19.61,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",32.769126607989165,33.8847763115546,30.626413698031
+2023-12-01,2023,National,national,,rice packaged,retail,kg,EGP,38.63,38.63,38.63,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",82.04524033930257,33.8847763115546,30.626413698031
+2023-12-01,2023,National,national,,rice unpackaged,retail,kg,EGP,29.6,29.6,29.6,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",70.01723147616312,33.8847763115546,30.626413698031
+2023-12-01,2023,National,national,,sugar,retail,kg,EGP,42.01,42.01,42.01,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",126.46900269541779,33.8847763115546,30.626413698031
+2023-12-01,2023,National,national,,wheat,retail,kg,EGP,23.25,23.25,23.25,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",37.08726415094339,33.8847763115546,30.626413698031
+2023-12-01,2023,National,national,,wheat flour,retail,kg,EGP,19.92,19.92,19.92,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",18.289786223277925,33.8847763115546,30.626413698031
+2024-01-01,2024,National,national,,rice packaged,retail,kg,EGP,39.19,39.19,39.19,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",77.16998191681735,28.2705899322082,45.29926
+2024-01-01,2024,National,national,,rice unpackaged,retail,kg,EGP,30.39,30.39,30.39,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",67.71523178807945,28.2705899322082,45.29926
+2024-01-01,2024,National,national,,sugar,retail,kg,EGP,41.39,41.39,41.39,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",107.26089133700553,28.2705899322082,45.29926
+2024-01-01,2024,National,national,,wheat,retail,kg,EGP,24.25,24.25,24.25,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",27.90084388185654,28.2705899322082,45.29926
+2024-01-01,2024,National,national,,wheat flour,retail,kg,EGP,21.24,21.24,21.24,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",16.06557377049178,28.2705899322082,45.29926
+2024-02-01,2024,National,national,,rice packaged,retail,kg,EGP,41.89,41.89,41.89,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",71.39934533551555,28.2705899322082,45.29926
+2024-02-01,2024,National,national,,rice unpackaged,retail,kg,EGP,33.6,33.6,33.6,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",60.765550239234464,28.2705899322082,45.29926
+2024-02-01,2024,National,national,,sugar,retail,kg,EGP,43.73,43.73,43.73,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",103.7744641192917,28.2705899322082,45.29926
+2024-02-01,2024,National,national,,wheat,retail,kg,EGP,29.25,29.25,29.25,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",42.40506329113924,28.2705899322082,45.29926
+2024-02-01,2024,National,national,,wheat flour,retail,kg,EGP,26.23,26.23,26.23,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",41.47788565264294,28.2705899322082,45.29926
+2024-03-01,2024,National,national,,rice packaged,retail,kg,EGP,41.62,41.62,41.62,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",50.41561257679796,28.2705899322082,45.29926
+2024-03-01,2024,National,national,,rice unpackaged,retail,kg,EGP,33.23,33.23,33.23,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",44.22743055555556,28.2705899322082,45.29926
+2024-03-01,2024,National,national,,sugar,retail,kg,EGP,46.1,46.1,46.1,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",108.69171570846538,28.2705899322082,45.29926
+2024-03-01,2024,National,national,,wheat,retail,kg,EGP,29.15,29.15,29.15,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",38.8095238095238,28.2705899322082,45.29926
+2024-03-01,2024,National,national,,wheat flour,retail,kg,EGP,26.65,26.65,26.65,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",41.529474243228904,28.2705899322082,45.29926
+2024-04-01,2024,National,national,,rice packaged,retail,kg,EGP,40.15,40.15,40.15,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",26.496534341524903,28.2705899322082,45.29926
+2024-04-01,2024,National,national,,rice unpackaged,retail,kg,EGP,30.38,30.38,30.38,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",14.728096676737156,28.2705899322082,45.29926
+2024-04-01,2024,National,national,,sugar,retail,kg,EGP,45.64,45.64,45.64,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",101.05726872246699,28.2705899322082,45.29926
+2024-04-01,2024,National,national,,wheat,retail,kg,EGP,27.68,27.68,27.68,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",27.911275415896487,28.2705899322082,45.29926
+2024-04-01,2024,National,national,,wheat flour,retail,kg,EGP,23.71,23.71,23.71,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",23.425299323269133,28.2705899322082,45.29926
+2024-05-01,2024,National,national,,rice packaged,retail,kg,EGP,39.49,39.49,39.49,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",10.926966292134832,28.2705899322082,45.29926
+2024-05-01,2024,National,national,,rice unpackaged,retail,kg,EGP,29.3,29.3,29.3,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-0.1022843504943638,28.2705899322082,45.29926
+2024-05-01,2024,National,national,,sugar,retail,kg,EGP,44.64,44.64,44.64,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",90.60631938514089,28.2705899322082,45.29926
+2024-05-01,2024,National,national,,wheat,retail,kg,EGP,27.28,27.28,27.28,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",23.718820861678005,28.2705899322082,45.29926
+2024-05-01,2024,National,national,,wheat flour,retail,kg,EGP,22.74,22.74,22.74,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",17.035512094698912,28.2705899322082,45.29926
+2024-06-01,2024,National,national,,rice packaged,retail,kg,EGP,38.83,38.83,38.83,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",7.117241379310335,28.2705899322082,45.29926
+2024-06-01,2024,National,national,,rice unpackaged,retail,kg,EGP,29.2,29.2,29.2,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",0.793924749741115,28.2705899322082,45.29926
+2024-06-01,2024,National,national,,sugar,retail,kg,EGP,43.0,43.0,43.0,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",78.86855241264558,28.2705899322082,45.29926
+2024-06-01,2024,National,national,,wheat,retail,kg,EGP,27.19,27.19,27.19,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",23.310657596371875,28.2705899322082,45.29926
+2024-06-01,2024,National,national,,wheat flour,retail,kg,EGP,22.09,22.09,22.09,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",13.690169840452903,28.2705899322082,45.29926
+2024-07-01,2024,National,national,,rice packaged,retail,kg,EGP,38.34,38.34,38.34,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",6.796657381615612,28.2705899322082,45.29926
+2024-07-01,2024,National,national,,rice unpackaged,retail,kg,EGP,28.65,28.65,28.65,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",1.9210245464247544,28.2705899322082,45.29926
+2024-07-01,2024,National,national,,sugar,retail,kg,EGP,42.87,42.87,42.87,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",67.39554861382271,28.2705899322082,45.29926
+2024-07-01,2024,National,national,,wheat,retail,kg,EGP,26.55,26.55,26.55,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",19.75642760487144,28.2705899322082,45.29926
+2024-07-01,2024,National,national,,wheat flour,retail,kg,EGP,21.69,21.69,21.69,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",11.459403905447063,28.2705899322082,45.29926
+2024-08-01,2024,National,national,,rice packaged,retail,kg,EGP,37.59,37.59,37.59,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",8.735898177610647,28.2705899322082,45.29926
+2024-08-01,2024,National,national,,rice unpackaged,retail,kg,EGP,27.85,27.85,27.85,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",6.704980842911867,28.2705899322082,45.29926
+2024-08-01,2024,National,national,,sugar,retail,kg,EGP,42.2,42.2,42.2,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",57.34526472781507,28.2705899322082,45.29926
+2024-08-01,2024,National,national,,wheat,retail,kg,EGP,26.59,26.59,26.59,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",18.917710196779968,28.2705899322082,45.29926
+2024-08-01,2024,National,national,,wheat flour,retail,kg,EGP,21.89,21.89,21.89,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",11.116751269035529,28.2705899322082,45.29926
+2024-09-01,2024,National,national,,rice packaged,retail,kg,EGP,37.73,37.73,37.73,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",11.29793510324484,28.2705899322082,45.29926
+2024-09-01,2024,National,national,,rice unpackaged,retail,kg,EGP,27.82,27.82,27.82,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",9.873617693522906,28.2705899322082,45.29926
+2024-09-01,2024,National,national,,sugar,retail,kg,EGP,41.91,41.91,41.91,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",45.82463465553235,28.2705899322082,45.29926
+2024-09-01,2024,National,national,,wheat,retail,kg,EGP,26.42,26.42,26.42,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",17.526690391459088,28.2705899322082,45.29926
+2024-09-01,2024,National,national,,wheat flour,retail,kg,EGP,21.69,21.69,21.69,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",11.574074074074069,28.2705899322082,45.29926
+2024-10-01,2024,National,national,,rice packaged,retail,kg,EGP,38.13,38.13,38.13,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",12.57750221434899,28.2705899322082,45.29926
+2024-10-01,2024,National,national,,rice unpackaged,retail,kg,EGP,28.09,28.09,28.09,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",14.001623376623385,28.2705899322082,45.29926
+2024-10-01,2024,National,national,,sugar,retail,kg,EGP,42.73,42.73,42.73,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",38.24005176318344,28.2705899322082,45.29926
+2024-10-01,2024,National,national,,wheat,retail,kg,EGP,26.25,26.25,26.25,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",16.71854157403292,28.2705899322082,45.29926
+2024-10-01,2024,National,national,,wheat flour,retail,kg,EGP,21.9,21.9,21.9,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-15.37867078825348,28.2705899322082,45.29926
+2024-11-01,2024,National,national,,rice packaged,retail,kg,EGP,38.05,38.05,38.05,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",7.364559819413086,28.2705899322082,45.29926
+2024-11-01,2024,National,national,,rice unpackaged,retail,kg,EGP,28.26,28.26,28.26,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",4.434589800443467,28.2705899322082,45.29926
+2024-11-01,2024,National,national,,sugar,retail,kg,EGP,41.56,41.56,41.56,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",4.369663485685593,28.2705899322082,45.29926
+2024-11-01,2024,National,national,,wheat,retail,kg,EGP,26.37,26.37,26.37,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",15.10257529463117,28.2705899322082,45.29926
+2024-11-01,2024,National,national,,wheat flour,retail,kg,EGP,21.67,21.67,21.67,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",10.50484446710862,28.2705899322082,45.29926
+2024-12-01,2024,National,national,,rice packaged,retail,kg,EGP,37.84,37.84,37.84,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.045042712917422,28.2705899322082,45.29926
+2024-12-01,2024,National,national,,rice unpackaged,retail,kg,EGP,28.1,28.1,28.1,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-5.067567567567566,28.2705899322082,45.29926
+2024-12-01,2024,National,national,,sugar,retail,kg,EGP,41.63,41.63,41.63,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.9045465365389083,28.2705899322082,45.29926
+2024-12-01,2024,National,national,,wheat,retail,kg,EGP,26.42,26.42,26.42,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",13.63440860215055,28.2705899322082,45.29926
+2024-12-01,2024,National,national,,wheat flour,retail,kg,EGP,21.96,21.96,21.96,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",10.24096385542168,28.2705899322082,45.29926
+2025-01-01,2025,National,national,,rice packaged,retail,kg,EGP,38.64,38.64,38.64,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.403419239601933,14.0735136645933,49.2277558333333
+2025-01-01,2025,National,national,,rice unpackaged,retail,kg,EGP,28.99,28.99,28.99,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-4.606778545574208,14.0735136645933,49.2277558333333
+2025-01-01,2025,National,national,,sugar,retail,kg,EGP,41.47,41.47,41.47,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.1932834017878582,14.0735136645933,49.2277558333333
+2025-01-01,2025,National,national,,wheat,retail,kg,EGP,26.25,26.25,26.25,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",8.247422680412363,14.0735136645933,49.2277558333333
+2025-01-01,2025,National,national,,wheat flour,retail,kg,EGP,22.17,22.17,22.17,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",4.378531073446346,14.0735136645933,49.2277558333333
+2025-02-01,2025,National,national,,rice packaged,retail,kg,EGP,38.83,38.83,38.83,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-7.3048460253043785,14.0735136645933,49.2277558333333
+2025-02-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.24,29.24,29.24,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-12.976190476190485,14.0735136645933,49.2277558333333
+2025-02-01,2025,National,national,,sugar,retail,kg,EGP,41.48,41.48,41.48,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-5.14520923850903,14.0735136645933,49.2277558333333
+2025-02-01,2025,National,national,,wheat,retail,kg,EGP,26.62,26.62,26.62,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",-8.991452991452986,14.0735136645933,49.2277558333333
+2025-02-01,2025,National,national,,wheat flour,retail,kg,EGP,22.13,22.13,22.13,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-15.63095691955776,14.0735136645933,49.2277558333333
+2025-03-01,2025,National,national,,rice packaged,retail,kg,EGP,38.81,38.81,38.81,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-6.751561749159052,14.0735136645933,49.2277558333333
+2025-03-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.45,29.45,29.45,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-11.37526331628046,14.0735136645933,49.2277558333333
+2025-03-01,2025,National,national,,sugar,retail,kg,EGP,41.56,41.56,41.56,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-9.848156182212575,14.0735136645933,49.2277558333333
+2025-03-01,2025,National,national,,wheat,retail,kg,EGP,26.65,26.65,26.65,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",-8.576329331046317,14.0735136645933,49.2277558333333
+2025-03-01,2025,National,national,,wheat flour,retail,kg,EGP,22.24,22.24,22.24,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-16.547842401500933,14.0735136645933,49.2277558333333
+2025-04-01,2025,National,national,,rice packaged,retail,kg,EGP,39.04,39.04,39.04,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.764632627646324,14.0735136645933,49.2277558333333
+2025-04-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.69,29.69,29.69,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-2.2712310730743868,14.0735136645933,49.2277558333333
+2025-04-01,2025,National,national,,sugar,retail,kg,EGP,42.45,42.45,42.45,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-6.989482909728306,14.0735136645933,49.2277558333333
+2025-04-01,2025,National,national,,wheat,retail,kg,EGP,26.81,26.81,26.81,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",-3.143063583815031,14.0735136645933,49.2277558333333
+2025-04-01,2025,National,national,,wheat flour,retail,kg,EGP,22.23,22.23,22.23,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-6.242091944327289,14.0735136645933,49.2277558333333
+2025-05-01,2025,National,national,,rice packaged,retail,kg,EGP,39.31,39.31,39.31,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-0.4558115978728794,14.0735136645933,49.2277558333333
+2025-05-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.67,29.67,29.67,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",1.26279863481229,14.0735136645933,49.2277558333333
+2025-05-01,2025,National,national,,sugar,retail,kg,EGP,42.19,42.19,42.19,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-5.488351254480294,14.0735136645933,49.2277558333333
+2025-05-01,2025,National,national,,wheat,retail,kg,EGP,26.72,26.72,26.72,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",-2.052785923753675,14.0735136645933,49.2277558333333
+2025-05-01,2025,National,national,,wheat flour,retail,kg,EGP,22.29,22.29,22.29,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",-1.978891820580475,14.0735136645933,49.2277558333333
+2025-06-01,2025,National,national,,rice packaged,retail,kg,EGP,39.47,39.47,39.47,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",1.6482101467937271,14.0735136645933,49.2277558333333
+2025-06-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.44,29.44,29.44,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",0.8219178082191858,14.0735136645933,49.2277558333333
+2025-06-01,2025,National,national,,sugar,retail,kg,EGP,42.32,42.32,42.32,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-1.5813953488372112,14.0735136645933,49.2277558333333
+2025-06-01,2025,National,national,,wheat,retail,kg,EGP,27.04,27.04,27.04,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",-0.5516734093416797,14.0735136645933,49.2277558333333
+2025-06-01,2025,National,national,,wheat flour,retail,kg,EGP,22.32,22.32,22.32,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",1.0411951109099205,14.0735136645933,49.2277558333333
+2025-07-01,2025,National,national,,rice packaged,retail,kg,EGP,39.3,39.3,39.3,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",2.5039123630672844,14.0735136645933,49.2277558333333
+2025-07-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.3,29.3,29.3,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",2.2687609075043635,14.0735136645933,49.2277558333333
+2025-07-01,2025,National,national,,sugar,retail,kg,EGP,42.29,42.29,42.29,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-1.3529274550967973,14.0735136645933,49.2277558333333
+2025-07-01,2025,National,national,,wheat,retail,kg,EGP,27.12,27.12,27.12,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",2.1468926553672274,14.0735136645933,49.2277558333333
+2025-07-01,2025,National,national,,wheat flour,retail,kg,EGP,22.4,22.4,22.4,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",3.273397879206996,14.0735136645933,49.2277558333333
+2025-08-01,2025,National,national,,rice packaged,retail,kg,EGP,39.11,39.11,39.11,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",4.04362862463421,14.0735136645933,49.2277558333333
+2025-08-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.12,29.12,29.12,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",4.560143626570912,14.0735136645933,49.2277558333333
+2025-08-01,2025,National,national,,sugar,retail,kg,EGP,42.58,42.58,42.58,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.9004739336492706,14.0735136645933,49.2277558333333
+2025-08-01,2025,National,national,,wheat,retail,kg,EGP,27.21,27.21,27.21,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",2.3317036479879594,14.0735136645933,49.2277558333333
+2025-08-01,2025,National,national,,wheat flour,retail,kg,EGP,22.39,22.39,22.39,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",2.2841480127912206,14.0735136645933,49.2277558333333
+2025-09-01,2025,National,national,,rice packaged,retail,kg,EGP,38.67,38.67,38.67,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",2.491386164855558,14.0735136645933,49.2277558333333
+2025-09-01,2025,National,national,,rice unpackaged,retail,kg,EGP,29.11,29.11,29.11,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",4.63695183321351,14.0735136645933,49.2277558333333
+2025-09-01,2025,National,national,,sugar,retail,kg,EGP,42.72,42.72,42.72,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",1.9327129563350143,14.0735136645933,49.2277558333333
+2025-09-01,2025,National,national,,wheat,retail,kg,EGP,27.38,27.38,27.38,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",3.6336109008326956,14.0735136645933,49.2277558333333
+2025-09-01,2025,National,national,,wheat flour,retail,kg,EGP,22.55,22.55,22.55,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",3.9649608114338486,14.0735136645933,49.2277558333333
+2025-10-01,2025,National,national,,rice packaged,retail,kg,EGP,38.53,38.53,38.53,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",1.0490427484920017,14.0735136645933,49.2277558333333
+2025-10-01,2025,National,national,,rice unpackaged,retail,kg,EGP,28.96,28.96,28.96,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",3.097187611249552,14.0735136645933,49.2277558333333
+2025-10-01,2025,National,national,,sugar,retail,kg,EGP,42.4,42.4,42.4,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-0.7722911303533753,14.0735136645933,49.2277558333333
+2025-10-01,2025,National,national,,wheat,retail,kg,EGP,27.5,27.5,27.5,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",4.761904761904767,14.0735136645933,49.2277558333333
+2025-10-01,2025,National,national,,wheat flour,retail,kg,EGP,22.62,22.62,22.62,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",3.287671232876721,14.0735136645933,49.2277558333333
+2025-11-01,2025,National,national,,rice packaged,retail,kg,EGP,38.35,38.35,38.35,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",0.7884362680683488,14.0735136645933,49.2277558333333
+2025-11-01,2025,National,national,,rice unpackaged,retail,kg,EGP,28.99,28.99,28.99,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",2.5831564048124367,14.0735136645933,49.2277558333333
+2025-11-01,2025,National,national,,sugar,retail,kg,EGP,41.6,41.6,41.6,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",0.09624639076033503,14.0735136645933,49.2277558333333
+2025-11-01,2025,National,national,,wheat,retail,kg,EGP,27.68,27.68,27.68,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",4.9677664012135025,14.0735136645933,49.2277558333333
+2025-11-01,2025,National,national,,wheat flour,retail,kg,EGP,22.79,22.79,22.79,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",5.1684356252884145,14.0735136645933,49.2277558333333
+2025-12-01,2025,National,national,,rice packaged,retail,kg,EGP,38.2,38.2,38.2,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",0.9513742071881603,14.0735136645933,49.2277558333333
+2025-12-01,2025,National,national,,rice unpackaged,retail,kg,EGP,28.69,28.69,28.69,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",2.0996441281138756,14.0735136645933,49.2277558333333
+2025-12-01,2025,National,national,,sugar,retail,kg,EGP,39.74,39.74,39.74,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-4.539995195772284,14.0735136645933,49.2277558333333
+2025-12-01,2025,National,national,,wheat,retail,kg,EGP,27.64,27.64,27.64,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",4.6177138531415585,14.0735136645933,49.2277558333333
+2025-12-01,2025,National,national,,wheat flour,retail,kg,EGP,22.48,22.48,22.48,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",2.3679417122040025,14.0735136645933,49.2277558333333
+2026-01-01,2026,National,national,,rice packaged,retail,kg,EGP,37.88,37.88,37.88,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.9668737060041352,,
+2026-01-01,2026,National,national,,rice unpackaged,retail,kg,EGP,28.41,28.41,28.41,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-2.000689893066565,,
+2026-01-01,2026,National,national,,sugar,retail,kg,EGP,40.1,40.1,40.1,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-3.3035929587653667,,
+2026-01-01,2026,National,national,,wheat,retail,kg,EGP,27.63,27.63,27.63,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",5.257142857142849,,
+2026-01-01,2026,National,national,,wheat flour,retail,kg,EGP,22.42,22.42,22.42,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",1.1276499774470095,,
+2026-02-01,2026,National,national,,rice packaged,retail,kg,EGP,37.73,37.73,37.73,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.8328611898017053,,
+2026-02-01,2026,National,national,,rice unpackaged,retail,kg,EGP,28.61,28.61,28.61,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-2.1545827633378867,,
+2026-02-01,2026,National,national,,sugar,retail,kg,EGP,39.27,39.27,39.27,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-5.327868852459005,,
+2026-02-01,2026,National,national,,wheat,retail,kg,EGP,26.81,26.81,26.81,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",0.7137490608564834,,
+2026-02-01,2026,National,national,,wheat flour,retail,kg,EGP,22.52,22.52,22.52,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",1.7623136014460083,,
+2026-03-01,2026,National,national,,rice packaged,retail,kg,EGP,37.99,37.99,37.99,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.112857510950783,,
+2026-03-01,2026,National,national,,rice unpackaged,retail,kg,EGP,28.91,28.91,28.91,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-1.8336162988115468,,
+2026-03-01,2026,National,national,,sugar,retail,kg,EGP,38.99,38.99,38.99,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-6.183830606352259,,
+2026-03-01,2026,National,national,,wheat,retail,kg,EGP,27.41,27.41,27.41,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",2.8517823639774953,,
+2026-03-01,2026,National,national,,wheat flour,retail,kg,EGP,22.8,22.8,22.8,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",2.517985611510798,,
+2026-04-01,2026,National,national,,rice packaged,retail,kg,EGP,38.33,38.33,38.33,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.818647540983609,,
+2026-04-01,2026,National,national,,rice unpackaged,retail,kg,EGP,29.36,29.36,29.36,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-1.1114853486022258,,
+2026-04-01,2026,National,national,,sugar,retail,kg,EGP,39.37,39.37,39.37,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-7.2555948174322875,,
+2026-04-01,2026,National,national,,wheat,retail,kg,EGP,27.99,27.99,27.99,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",4.401342782543827,,
+2026-04-01,2026,National,national,,wheat flour,retail,kg,EGP,23.23,23.23,23.23,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",4.498425551057128,,
+2026-05-01,2026,National,national,,rice packaged,retail,kg,EGP,38.6,38.6,38.6,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.8061561943525817,,
+2026-05-01,2026,National,national,,rice unpackaged,retail,kg,EGP,29.58,29.58,29.58,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",-0.30333670374116384,,
+2026-05-01,2026,National,national,,sugar,retail,kg,EGP,39.34,39.34,39.34,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-6.755155250059241,,
+2026-05-01,2026,National,national,,wheat,retail,kg,EGP,28.51,28.51,28.51,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",6.699101796407203,,
+2026-05-01,2026,National,national,,wheat flour,retail,kg,EGP,23.29,23.29,23.29,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",4.486316733961426,,
+2026-06-01,2026,National,national,,rice packaged,retail,kg,EGP,38.51,38.51,38.51,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-2.432227007854071,,
+2026-06-01,2026,National,national,,rice unpackaged,retail,kg,EGP,29.68,29.68,29.68,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",0.8152173913043459,,
+2026-06-01,2026,National,national,,sugar,retail,kg,EGP,39.35,39.35,39.35,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-7.017958412098291,,
+2026-06-01,2026,National,national,,wheat,retail,kg,EGP,28.66,28.66,28.66,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",5.991124260355041,,
+2026-06-01,2026,National,national,,wheat flour,retail,kg,EGP,23.56,23.56,23.56,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",5.555555555555558,,
+2026-07-01,2026,National,national,,rice packaged,retail,kg,EGP,38.71,38.71,38.71,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-1.5012722646310372,,
+2026-07-01,2026,National,national,,rice unpackaged,retail,kg,EGP,29.67,29.67,29.67,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",1.26279863481229,,
+2026-07-01,2026,National,national,,sugar,retail,kg,EGP,39.35,39.35,39.35,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-6.951998108299828,,
+2026-07-01,2026,National,national,,wheat,retail,kg,EGP,29.11,29.11,29.11,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",7.3377581120943836,,
+2026-07-01,2026,National,national,,wheat flour,retail,kg,EGP,23.59,23.59,23.59,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",5.312500000000009,,
+2026-08-01,2026,National,national,,rice packaged,retail,kg,EGP,38.85,38.85,38.85,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",-0.664791613398108,,
+2026-08-01,2026,National,national,,rice unpackaged,retail,kg,EGP,29.75,29.75,29.75,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",2.163461538461542,,
+2026-08-01,2026,National,national,,sugar,retail,kg,EGP,39.29,39.29,39.29,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-7.726632221700324,,
+2026-08-01,2026,National,national,,wheat,retail,kg,EGP,29.44,29.44,29.44,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",8.195516354281507,,
+2026-08-01,2026,National,national,,wheat flour,retail,kg,EGP,23.66,23.66,23.66,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",5.672175078159891,,
+2026-09-01,2026,National,national,,rice packaged,retail,kg,EGP,38.88,38.88,38.88,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",0.5430566330488773,,
+2026-09-01,2026,National,national,,rice unpackaged,retail,kg,EGP,29.62,29.62,29.62,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",1.7519752662315424,,
+2026-09-01,2026,National,national,,sugar,retail,kg,EGP,39.26,39.26,39.26,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-8.099250936329593,,
+2026-09-01,2026,National,national,,wheat,retail,kg,EGP,29.58,29.58,29.58,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",8.035062089116153,,
+2026-09-01,2026,National,national,,wheat flour,retail,kg,EGP,23.91,23.91,23.91,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",6.0310421286031035,,
+2026-10-01,2026,National,national,,rice packaged,retail,kg,EGP,39.07,39.07,39.07,1,0,1,"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",1.4015053205294503,,
+2026-10-01,2026,National,national,,rice unpackaged,retail,kg,EGP,29.71,29.71,29.71,1,0,1,"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",2.5897790055248615,,
+2026-10-01,2026,National,national,,sugar,retail,kg,EGP,39.97,39.97,39.97,1,0,1,"Egypt, RETAIL, National Average, Sugar, EGP/Kg",-5.731132075471701,,
+2026-10-01,2026,National,national,,wheat,retail,kg,EGP,29.64,29.64,29.64,1,0,1,"Egypt, RETAIL, National Average, Wheat, EGP/Kg",7.781818181818179,,
+2026-10-01,2026,National,national,,wheat flour,retail,kg,EGP,24.18,24.18,24.18,1,0,1,"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",6.896551724137923,,

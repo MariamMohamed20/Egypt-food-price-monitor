@@ -1,0 +1,6 @@
+commodity,unit,target_unit,unit_factor,note,rows,clean_rows,example_raw,example_std,density_applied
+rice packaged,Kg,kg,1.0,ok,142,118,39.07,39.07,False
+rice unpackaged,Kg,kg,1.0,ok,142,141,29.71,29.71,False
+sugar,Kg,kg,1.0,ok,142,141,39.97,39.97,False
+wheat,Kg,kg,1.0,ok,142,69,29.64,29.64,False
+wheat flour,Kg,kg,1.0,ok,142,141,24.18,24.18,False

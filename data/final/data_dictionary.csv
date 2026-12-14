@@ -1,0 +1,20 @@
+column,type,description,example
+month,"date (UTC, first day of month)","Month of the observation, 00:00 UTC",2024-05-01
+year,int,Calendar year of month (join key to World Bank),2024
+market,text,Market name parsed from the FAO series name; 'National' for country-level series,Cairo
+governorate,text,Governorate matched from the Wikipedia list; 'national' for national series,Cairo
+governorate_population,int,Population from Wikipedia (commas/footnotes removed); empty for national,9539673
+commodity,text,canonical commodity: wheat flour / wheat / rice packaged / rice unpackaged / bread / sugar / oil (wheat vs wheat flour and packaged vs unpackaged rice are different products and stay distinct),rice packaged
+price_type,text,retail or wholesale (never mixed),retail
+unit,text,Unit after conversion: kg (oil: litre),kg
+currency,text,Currency of the published price; the pipeline keeps EGP only,EGP
+price,float,"Aggregated price per unit (median unless config transform.aggregate says mean), EGP",39.1
+price_median,float,"Median of cleaned prices in the cell, EGP per unit",39.1
+price_mean,float,"Mean of cleaned prices in the cell, EGP per unit",39.1
+n_obs,int,Number of cleaned raw price rows used in this cell (extreme rows excluded from the price but counted in n_extreme),1
+n_extreme,int,"How many cleaned rows in this cell were flagged extreme (kept in the cleaned file, left out of the aggregate)",0
+n_series,int,Number of distinct source FAO series that feed this cell (1 for the national series of this export; more only when several markets share a commodity),1
+source_series,text,"Original FAO series names behind this cell, separated by ';' (traceability)",National - Rice (packaged) - Retail
+yoy_pct,float,Year-over-year % change vs the same month 12 calendar months earlier; empty if that month is missing,18.4
+inflation_pct,float,"Egypt inflation, consumer prices (annual %), World Bank FP.CPI.TOTL.ZG, by year; empty if not published yet",33.9
+fx_egp_per_usd,float,"Official exchange rate, EGP per US$, World Bank PA.NUS.FCRF, by year; empty if not published yet",47.1

@@ -1,0 +1,2593 @@
+commodity,horizon_months,model,origin,actual,forecast
+rice packaged,1,naive,2019-12,17.23,17.23
+rice packaged,1,naive,2020-01,17.23,17.23
+rice packaged,1,naive,2020-02,17.23,17.23
+rice packaged,1,naive,2020-03,17.23,17.23
+rice packaged,1,naive,2020-04,17.23,17.23
+rice packaged,1,naive,2020-05,17.34,17.23
+rice packaged,1,naive,2020-06,17.33,17.34
+rice packaged,1,naive,2020-07,17.2,17.33
+rice packaged,1,naive,2020-08,16.99,17.2
+rice packaged,1,naive,2020-09,16.79,16.99
+rice packaged,1,naive,2020-10,16.81,16.79
+rice packaged,1,naive,2020-11,16.81,16.81
+rice packaged,1,naive,2020-12,16.81,16.81
+rice packaged,1,naive,2021-01,16.75,16.81
+rice packaged,1,naive,2021-02,16.79,16.75
+rice packaged,1,naive,2021-03,16.79,16.79
+rice packaged,1,naive,2021-04,16.79,16.79
+rice packaged,1,naive,2021-05,16.76,16.79
+rice packaged,1,naive,2021-06,16.66,16.76
+rice packaged,1,naive,2021-07,16.66,16.66
+rice packaged,1,naive,2021-08,16.66,16.66
+rice packaged,1,naive,2021-09,14.51,16.66
+rice packaged,1,naive,2021-10,14.85,14.51
+rice packaged,1,naive,2021-11,14.93,14.85
+rice packaged,1,naive,2021-12,15.1,14.93
+rice packaged,1,naive,2022-01,15.49,15.1
+rice packaged,1,naive,2022-02,16.74,15.49
+rice packaged,1,naive,2022-03,16.87,16.74
+rice packaged,1,naive,2022-04,18.63,16.87
+rice packaged,1,naive,2022-05,19.01,18.63
+rice packaged,1,naive,2022-06,19.56,19.01
+rice packaged,1,naive,2022-07,20.34,19.56
+rice packaged,1,naive,2022-08,19.54,20.34
+rice packaged,1,naive,2022-09,19.14,19.54
+rice packaged,1,naive,2022-10,20.07,19.14
+rice packaged,1,naive,2022-11,21.22,20.07
+rice packaged,1,naive,2022-12,22.12,21.22
+rice packaged,1,naive,2023-01,24.44,22.12
+rice packaged,1,naive,2023-02,27.67,24.44
+rice packaged,1,naive,2023-03,31.74,27.67
+rice packaged,1,naive,2023-04,35.6,31.74
+rice packaged,1,naive,2023-05,36.25,35.6
+rice packaged,1,naive,2023-06,35.9,36.25
+rice packaged,1,naive,2023-07,34.57,35.9
+rice packaged,1,naive,2023-08,33.9,34.57
+rice packaged,1,naive,2023-09,33.87,33.9
+rice packaged,1,naive,2023-10,35.44,33.87
+rice packaged,1,naive,2023-11,38.63,35.44
+rice packaged,1,naive,2023-12,39.19,38.63
+rice packaged,1,naive,2024-01,41.89,39.19
+rice packaged,1,naive,2024-02,41.62,41.89
+rice packaged,1,naive,2024-03,40.15,41.62
+rice packaged,1,naive,2024-04,39.49,40.15
+rice packaged,1,naive,2024-05,38.83,39.49
+rice packaged,1,naive,2024-06,38.34,38.83
+rice packaged,1,naive,2024-07,37.59,38.34
+rice packaged,1,naive,2024-08,37.73,37.59
+rice packaged,1,naive,2024-09,38.13,37.73
+rice packaged,1,naive,2024-10,38.05,38.13
+rice packaged,1,naive,2024-11,37.84,38.05
+rice packaged,1,naive,2024-12,38.64,37.84
+rice packaged,1,naive,2025-01,38.83,38.64
+rice packaged,1,naive,2025-02,38.81,38.83
+rice packaged,1,naive,2025-03,39.04,38.81
+rice packaged,1,naive,2025-04,39.31,39.04
+rice packaged,1,naive,2025-05,39.47,39.31
+rice packaged,1,naive,2025-06,39.3,39.47
+rice packaged,1,naive,2025-07,39.11,39.3
+rice packaged,1,naive,2025-08,38.67,39.11
+rice packaged,1,naive,2025-09,38.53,38.67
+rice packaged,1,naive,2025-10,38.35,38.53
+rice packaged,1,naive,2025-11,38.2,38.35
+rice packaged,1,naive,2025-12,37.88,38.2
+rice packaged,1,naive,2026-01,37.73,37.88
+rice packaged,1,naive,2026-02,37.99,37.73
+rice packaged,1,naive,2026-03,38.33,37.99
+rice packaged,1,naive,2026-04,38.6,38.33
+rice packaged,1,naive,2026-05,38.51,38.6
+rice packaged,1,naive,2026-06,38.71,38.51
+rice packaged,1,naive,2026-07,38.85,38.71
+rice packaged,1,naive,2026-08,38.88,38.85
+rice packaged,1,naive,2026-09,39.07,38.88
+rice packaged,1,knn_regression,2019-12,17.23,17.23
+rice packaged,1,knn_regression,2020-01,17.23,17.23
+rice packaged,1,knn_regression,2020-02,17.23,17.23
+rice packaged,1,knn_regression,2020-03,17.23,17.23
+rice packaged,1,knn_regression,2020-04,17.23,17.23
+rice packaged,1,knn_regression,2020-05,17.34,17.23
+rice packaged,1,knn_regression,2020-06,17.33,17.23
+rice packaged,1,knn_regression,2020-07,17.2,17.255
+rice packaged,1,knn_regression,2020-08,16.99,17.23
+rice packaged,1,knn_regression,2020-09,16.79,17.18
+rice packaged,1,knn_regression,2020-10,16.81,17.109
+rice packaged,1,knn_regression,2020-11,16.81,17.02
+rice packaged,1,knn_regression,2020-12,16.81,16.939
+rice packaged,1,knn_regression,2021-01,16.75,16.837
+rice packaged,1,knn_regression,2021-02,16.79,16.806
+rice packaged,1,knn_regression,2021-03,16.79,16.804
+rice packaged,1,knn_regression,2021-04,16.79,16.788
+rice packaged,1,knn_regression,2021-05,16.76,16.787
+rice packaged,1,knn_regression,2021-06,16.66,16.785
+rice packaged,1,knn_regression,2021-07,16.66,16.754
+rice packaged,1,knn_regression,2021-08,16.66,16.728
+rice packaged,1,knn_regression,2021-09,14.51,16.701
+rice packaged,1,knn_regression,2021-10,14.85,16.392
+rice packaged,1,knn_regression,2021-11,14.93,15.541
+rice packaged,1,knn_regression,2021-12,15.1,14.95
+rice packaged,1,knn_regression,2022-01,15.49,15.27
+rice packaged,1,knn_regression,2022-02,16.74,15.923
+rice packaged,1,knn_regression,2022-03,16.87,16.546
+rice packaged,1,knn_regression,2022-04,18.63,16.578
+rice packaged,1,knn_regression,2022-05,19.01,17.421
+rice packaged,1,knn_regression,2022-06,19.56,17.651
+rice packaged,1,knn_regression,2022-07,20.34,18.05
+rice packaged,1,knn_regression,2022-08,19.54,19.239
+rice packaged,1,knn_regression,2022-09,19.14,19.162
+rice packaged,1,knn_regression,2022-10,20.07,19.295
+rice packaged,1,knn_regression,2022-11,21.22,19.748
+rice packaged,1,knn_regression,2022-12,22.12,20.017
+rice packaged,1,knn_regression,2023-01,24.44,20.603
+rice packaged,1,knn_regression,2023-02,27.67,21.818
+rice packaged,1,knn_regression,2023-03,31.74,23.654
+rice packaged,1,knn_regression,2023-04,35.6,26.698
+rice packaged,1,knn_regression,2023-05,36.25,30.449
+rice packaged,1,knn_regression,2023-06,35.9,33.243
+rice packaged,1,knn_regression,2023-07,34.57,34.858
+rice packaged,1,knn_regression,2023-08,33.9,34.915
+rice packaged,1,knn_regression,2023-09,33.87,34.64
+rice packaged,1,knn_regression,2023-10,35.44,34.474
+rice packaged,1,knn_regression,2023-11,38.63,34.823
+rice packaged,1,knn_regression,2023-12,39.19,35.788
+rice packaged,1,knn_regression,2024-01,41.89,36.526
+rice packaged,1,knn_regression,2024-02,41.62,37.891
+rice packaged,1,knn_regression,2024-03,40.15,39.529
+rice packaged,1,knn_regression,2024-04,39.49,39.411
+rice packaged,1,knn_regression,2024-05,38.83,39.83
+rice packaged,1,knn_regression,2024-06,38.34,40.04
+rice packaged,1,knn_regression,2024-07,37.59,39.408
+rice packaged,1,knn_regression,2024-08,37.73,38.106
+rice packaged,1,knn_regression,2024-09,38.13,37.911
+rice packaged,1,knn_regression,2024-10,38.05,38.471
+rice packaged,1,knn_regression,2024-11,37.84,38.254
+rice packaged,1,knn_regression,2024-12,38.64,37.917
+rice packaged,1,knn_regression,2025-01,38.83,38.098
+rice packaged,1,knn_regression,2025-02,38.81,38.322
+rice packaged,1,knn_regression,2025-03,39.04,38.336
+rice packaged,1,knn_regression,2025-04,39.31,38.693
+rice packaged,1,knn_regression,2025-05,39.47,38.88
+rice packaged,1,knn_regression,2025-06,39.3,39.017
+rice packaged,1,knn_regression,2025-07,39.11,39.17
+rice packaged,1,knn_regression,2025-08,38.67,39.117
+rice packaged,1,knn_regression,2025-09,38.53,38.644
+rice packaged,1,knn_regression,2025-10,38.35,38.663
+rice packaged,1,knn_regression,2025-11,38.2,38.465
+rice packaged,1,knn_regression,2025-12,37.88,38.338
+rice packaged,1,knn_regression,2026-01,37.73,38.141
+rice packaged,1,knn_regression,2026-02,37.99,38.17
+rice packaged,1,knn_regression,2026-03,38.33,38.125
+rice packaged,1,knn_regression,2026-04,38.6,38.263
+rice packaged,1,knn_regression,2026-05,38.51,38.464
+rice packaged,1,knn_regression,2026-06,38.71,38.452
+rice packaged,1,knn_regression,2026-07,38.85,38.649
+rice packaged,1,knn_regression,2026-08,38.88,38.894
+rice packaged,1,knn_regression,2026-09,39.07,39.086
+rice packaged,1,decision_tree_regression,2019-12,17.23,17.1
+rice packaged,1,decision_tree_regression,2020-01,17.23,17.119
+rice packaged,1,decision_tree_regression,2020-02,17.23,17.132
+rice packaged,1,decision_tree_regression,2020-03,17.23,17.143
+rice packaged,1,decision_tree_regression,2020-04,17.23,17.152
+rice packaged,1,decision_tree_regression,2020-05,17.34,17.159
+rice packaged,1,decision_tree_regression,2020-06,17.33,17.174
+rice packaged,1,decision_tree_regression,2020-07,17.2,17.186
+rice packaged,1,decision_tree_regression,2020-08,16.99,17.187
+rice packaged,1,decision_tree_regression,2020-09,16.79,17.174
+rice packaged,1,decision_tree_regression,2020-10,16.81,17.15
+rice packaged,1,decision_tree_regression,2020-11,16.81,17.13
+rice packaged,1,decision_tree_regression,2020-12,16.81,17.112
+rice packaged,1,decision_tree_regression,2021-01,16.75,17.096
+rice packaged,1,decision_tree_regression,2021-02,16.79,17.079
+rice packaged,1,decision_tree_regression,2021-03,16.79,17.065
+rice packaged,1,decision_tree_regression,2021-04,16.79,17.053
+rice packaged,1,decision_tree_regression,2021-05,16.76,17.041
+rice packaged,1,decision_tree_regression,2021-06,16.66,16.9
+rice packaged,1,decision_tree_regression,2021-07,16.66,16.883
+rice packaged,1,decision_tree_regression,2021-08,16.66,16.868
+rice packaged,1,decision_tree_regression,2021-09,14.51,16.855
+rice packaged,1,decision_tree_regression,2021-10,14.85,16.21
+rice packaged,1,decision_tree_regression,2021-11,14.93,15.36
+rice packaged,1,decision_tree_regression,2021-12,15.1,15.217
+rice packaged,1,decision_tree_regression,2022-01,15.49,15.36
+rice packaged,1,decision_tree_regression,2022-02,16.74,16.21
+rice packaged,1,decision_tree_regression,2022-03,16.87,16.298
+rice packaged,1,decision_tree_regression,2022-04,18.63,16.816
+rice packaged,1,decision_tree_regression,2022-05,19.01,17.145
+rice packaged,1,decision_tree_regression,2022-06,19.56,17.145
+rice packaged,1,decision_tree_regression,2022-07,20.34,19.285
+rice packaged,1,decision_tree_regression,2022-08,19.54,19.637
+rice packaged,1,decision_tree_regression,2022-09,19.14,19.94
+rice packaged,1,decision_tree_regression,2022-10,20.07,19.237
+rice packaged,1,decision_tree_regression,2022-11,21.22,19.94
+rice packaged,1,decision_tree_regression,2022-12,22.12,20.367
+rice packaged,1,decision_tree_regression,2023-01,24.44,21.67
+rice packaged,1,decision_tree_regression,2023-02,27.67,23.28
+rice packaged,1,decision_tree_regression,2023-03,31.74,26.055
+rice packaged,1,decision_tree_regression,2023-04,35.6,29.705
+rice packaged,1,decision_tree_regression,2023-05,36.25,33.67
+rice packaged,1,decision_tree_regression,2023-06,35.9,34.53
+rice packaged,1,decision_tree_regression,2023-07,34.57,36.075
+rice packaged,1,decision_tree_regression,2023-08,33.9,35.235
+rice packaged,1,decision_tree_regression,2023-09,33.87,34.235
+rice packaged,1,decision_tree_regression,2023-10,35.44,34.113
+rice packaged,1,decision_tree_regression,2023-11,38.63,36.075
+rice packaged,1,decision_tree_regression,2023-12,39.19,36.927
+rice packaged,1,decision_tree_regression,2024-01,41.89,35.005
+rice packaged,1,decision_tree_regression,2024-02,41.62,40.54
+rice packaged,1,decision_tree_regression,2024-03,40.15,40.9
+rice packaged,1,decision_tree_regression,2024-04,39.49,40.54
+rice packaged,1,decision_tree_regression,2024-05,38.83,39.82
+rice packaged,1,decision_tree_regression,2024-06,38.34,40.885
+rice packaged,1,decision_tree_regression,2024-07,37.59,40.885
+rice packaged,1,decision_tree_regression,2024-08,37.73,40.885
+rice packaged,1,decision_tree_regression,2024-09,38.13,37.66
+rice packaged,1,decision_tree_regression,2024-10,38.05,37.817
+rice packaged,1,decision_tree_regression,2024-11,37.84,37.875
+rice packaged,1,decision_tree_regression,2024-12,38.64,37.868
+rice packaged,1,decision_tree_regression,2025-01,38.83,38.189
+rice packaged,1,decision_tree_regression,2025-02,38.81,38.787
+rice packaged,1,decision_tree_regression,2025-03,39.04,38.793
+rice packaged,1,decision_tree_regression,2025-04,39.31,40.396
+rice packaged,1,decision_tree_regression,2025-05,39.47,40.396
+rice packaged,1,decision_tree_regression,2025-06,39.3,40.242
+rice packaged,1,decision_tree_regression,2025-07,39.11,40.107
+rice packaged,1,decision_tree_regression,2025-08,38.67,39.301
+rice packaged,1,decision_tree_regression,2025-09,38.53,39.252
+rice packaged,1,decision_tree_regression,2025-10,38.35,38.84
+rice packaged,1,decision_tree_regression,2025-11,38.2,38.047
+rice packaged,1,decision_tree_regression,2025-12,37.88,38.066
+rice packaged,1,decision_tree_regression,2026-01,37.73,38.046
+rice packaged,1,decision_tree_regression,2026-02,37.99,38.014
+rice packaged,1,decision_tree_regression,2026-03,38.33,38.012
+rice packaged,1,decision_tree_regression,2026-04,38.6,38.038
+rice packaged,1,decision_tree_regression,2026-05,38.51,38.84
+rice packaged,1,decision_tree_regression,2026-06,38.71,38.112
+rice packaged,1,decision_tree_regression,2026-07,38.85,38.754
+rice packaged,1,decision_tree_regression,2026-08,38.88,38.762
+rice packaged,1,decision_tree_regression,2026-09,39.07,38.771
+rice packaged,3,naive,2019-12,17.23,17.23
+rice packaged,3,naive,2020-01,17.23,17.23
+rice packaged,3,naive,2020-02,17.23,17.23
+rice packaged,3,naive,2020-03,17.34,17.23
+rice packaged,3,naive,2020-04,17.33,17.23
+rice packaged,3,naive,2020-05,17.2,17.23
+rice packaged,3,naive,2020-06,16.99,17.34
+rice packaged,3,naive,2020-07,16.79,17.33
+rice packaged,3,naive,2020-08,16.81,17.2
+rice packaged,3,naive,2020-09,16.81,16.99
+rice packaged,3,naive,2020-10,16.81,16.79
+rice packaged,3,naive,2020-11,16.75,16.81
+rice packaged,3,naive,2020-12,16.79,16.81
+rice packaged,3,naive,2021-01,16.79,16.81
+rice packaged,3,naive,2021-02,16.79,16.75
+rice packaged,3,naive,2021-03,16.76,16.79
+rice packaged,3,naive,2021-04,16.66,16.79
+rice packaged,3,naive,2021-05,16.66,16.79
+rice packaged,3,naive,2021-06,16.66,16.76
+rice packaged,3,naive,2021-07,14.51,16.66
+rice packaged,3,naive,2021-08,14.85,16.66
+rice packaged,3,naive,2021-09,14.93,16.66
+rice packaged,3,naive,2021-10,15.1,14.51
+rice packaged,3,naive,2021-11,15.49,14.85
+rice packaged,3,naive,2021-12,16.74,14.93
+rice packaged,3,naive,2022-01,16.87,15.1
+rice packaged,3,naive,2022-02,18.63,15.49
+rice packaged,3,naive,2022-03,19.01,16.74
+rice packaged,3,naive,2022-04,19.56,16.87
+rice packaged,3,naive,2022-05,20.34,18.63
+rice packaged,3,naive,2022-06,19.54,19.01
+rice packaged,3,naive,2022-07,19.14,19.56
+rice packaged,3,naive,2022-08,20.07,20.34
+rice packaged,3,naive,2022-09,21.22,19.54
+rice packaged,3,naive,2022-10,22.12,19.14
+rice packaged,3,naive,2022-11,24.44,20.07
+rice packaged,3,naive,2022-12,27.67,21.22
+rice packaged,3,naive,2023-01,31.74,22.12
+rice packaged,3,naive,2023-02,35.6,24.44
+rice packaged,3,naive,2023-03,36.25,27.67
+rice packaged,3,naive,2023-04,35.9,31.74
+rice packaged,3,naive,2023-05,34.57,35.6
+rice packaged,3,naive,2023-06,33.9,36.25
+rice packaged,3,naive,2023-07,33.87,35.9
+rice packaged,3,naive,2023-08,35.44,34.57
+rice packaged,3,naive,2023-09,38.63,33.9
+rice packaged,3,naive,2023-10,39.19,33.87
+rice packaged,3,naive,2023-11,41.89,35.44
+rice packaged,3,naive,2023-12,41.62,38.63
+rice packaged,3,naive,2024-01,40.15,39.19
+rice packaged,3,naive,2024-02,39.49,41.89
+rice packaged,3,naive,2024-03,38.83,41.62
+rice packaged,3,naive,2024-04,38.34,40.15
+rice packaged,3,naive,2024-05,37.59,39.49
+rice packaged,3,naive,2024-06,37.73,38.83
+rice packaged,3,naive,2024-07,38.13,38.34
+rice packaged,3,naive,2024-08,38.05,37.59
+rice packaged,3,naive,2024-09,37.84,37.73
+rice packaged,3,naive,2024-10,38.64,38.13
+rice packaged,3,naive,2024-11,38.83,38.05
+rice packaged,3,naive,2024-12,38.81,37.84
+rice packaged,3,naive,2025-01,39.04,38.64
+rice packaged,3,naive,2025-02,39.31,38.83
+rice packaged,3,naive,2025-03,39.47,38.81
+rice packaged,3,naive,2025-04,39.3,39.04
+rice packaged,3,naive,2025-05,39.11,39.31
+rice packaged,3,naive,2025-06,38.67,39.47
+rice packaged,3,naive,2025-07,38.53,39.3
+rice packaged,3,naive,2025-08,38.35,39.11
+rice packaged,3,naive,2025-09,38.2,38.67
+rice packaged,3,naive,2025-10,37.88,38.53
+rice packaged,3,naive,2025-11,37.73,38.35
+rice packaged,3,naive,2025-12,37.99,38.2
+rice packaged,3,naive,2026-01,38.33,37.88
+rice packaged,3,naive,2026-02,38.6,37.73
+rice packaged,3,naive,2026-03,38.51,37.99
+rice packaged,3,naive,2026-04,38.71,38.33
+rice packaged,3,naive,2026-05,38.85,38.6
+rice packaged,3,naive,2026-06,38.88,38.51
+rice packaged,3,naive,2026-07,39.07,38.71
+rice packaged,3,knn_regression,2019-12,17.23,17.23
+rice packaged,3,knn_regression,2020-01,17.23,17.23
+rice packaged,3,knn_regression,2020-02,17.23,17.23
+rice packaged,3,knn_regression,2020-03,17.34,17.23
+rice packaged,3,knn_regression,2020-04,17.33,17.23
+rice packaged,3,knn_regression,2020-05,17.2,17.23
+rice packaged,3,knn_regression,2020-06,16.99,17.23
+rice packaged,3,knn_regression,2020-07,16.79,17.23
+rice packaged,3,knn_regression,2020-08,16.81,17.23
+rice packaged,3,knn_regression,2020-09,16.81,17.23
+rice packaged,3,knn_regression,2020-10,16.81,17.23
+rice packaged,3,knn_regression,2020-11,16.75,17.23
+rice packaged,3,knn_regression,2020-12,16.79,17.041
+rice packaged,3,knn_regression,2021-01,16.79,16.869
+rice packaged,3,knn_regression,2021-02,16.79,16.808
+rice packaged,3,knn_regression,2021-03,16.76,16.794
+rice packaged,3,knn_regression,2021-04,16.66,16.787
+rice packaged,3,knn_regression,2021-05,16.66,16.787
+rice packaged,3,knn_regression,2021-06,16.66,16.782
+rice packaged,3,knn_regression,2021-07,14.51,16.762
+rice packaged,3,knn_regression,2021-08,14.85,16.733
+rice packaged,3,knn_regression,2021-09,14.93,16.702
+rice packaged,3,knn_regression,2021-10,15.1,16.39
+rice packaged,3,knn_regression,2021-11,15.49,15.847
+rice packaged,3,knn_regression,2021-12,16.74,15.352
+rice packaged,3,knn_regression,2022-01,16.87,16.061
+rice packaged,3,knn_regression,2022-02,18.63,16.353
+rice packaged,3,knn_regression,2022-03,19.01,16.166
+rice packaged,3,knn_regression,2022-04,19.56,16.318
+rice packaged,3,knn_regression,2022-05,20.34,16.935
+rice packaged,3,knn_regression,2022-06,19.54,16.935
+rice packaged,3,knn_regression,2022-07,19.14,16.934
+rice packaged,3,knn_regression,2022-08,20.07,18.436
+rice packaged,3,knn_regression,2022-09,21.22,19.152
+rice packaged,3,knn_regression,2022-10,22.12,19.56
+rice packaged,3,knn_regression,2022-11,24.44,19.735
+rice packaged,3,knn_regression,2022-12,27.67,20.045
+rice packaged,3,knn_regression,2023-01,31.74,20.376
+rice packaged,3,knn_regression,2023-02,35.6,21.509
+rice packaged,3,knn_regression,2023-03,36.25,23.099
+rice packaged,3,knn_regression,2023-04,35.9,25.867
+rice packaged,3,knn_regression,2023-05,34.57,29.368
+rice packaged,3,knn_regression,2023-06,33.9,32.524
+rice packaged,3,knn_regression,2023-07,33.87,34.758
+rice packaged,3,knn_regression,2023-08,35.44,35.079
+rice packaged,3,knn_regression,2023-09,38.63,34.988
+rice packaged,3,knn_regression,2023-10,39.19,34.654
+rice packaged,3,knn_regression,2023-11,41.89,34.475
+rice packaged,3,knn_regression,2023-12,41.62,34.908
+rice packaged,3,knn_regression,2024-01,40.15,34.948
+rice packaged,3,knn_regression,2024-02,39.49,36.599
+rice packaged,3,knn_regression,2024-03,38.83,38.819
+rice packaged,3,knn_regression,2024-04,38.34,39.347
+rice packaged,3,knn_regression,2024-05,37.59,40.18
+rice packaged,3,knn_regression,2024-06,37.73,40.497
+rice packaged,3,knn_regression,2024-07,38.13,40.192
+rice packaged,3,knn_regression,2024-08,38.05,38.951
+rice packaged,3,knn_regression,2024-09,37.84,38.074
+rice packaged,3,knn_regression,2024-10,38.64,38.351
+rice packaged,3,knn_regression,2024-11,38.83,37.96
+rice packaged,3,knn_regression,2024-12,38.81,37.925
+rice packaged,3,knn_regression,2025-01,39.04,38.104
+rice packaged,3,knn_regression,2025-02,39.31,38.108
+rice packaged,3,knn_regression,2025-03,39.47,38.133
+rice packaged,3,knn_regression,2025-04,39.3,38.354
+rice packaged,3,knn_regression,2025-05,39.11,38.399
+rice packaged,3,knn_regression,2025-06,38.67,38.629
+rice packaged,3,knn_regression,2025-07,38.53,38.955
+rice packaged,3,knn_regression,2025-08,38.35,39.278
+rice packaged,3,knn_regression,2025-09,38.2,39.005
+rice packaged,3,knn_regression,2025-10,37.88,39.192
+rice packaged,3,knn_regression,2025-11,37.73,38.904
+rice packaged,3,knn_regression,2025-12,37.99,38.467
+rice packaged,3,knn_regression,2026-01,38.33,38.217
+rice packaged,3,knn_regression,2026-02,38.6,38.125
+rice packaged,3,knn_regression,2026-03,38.51,38.066
+rice packaged,3,knn_regression,2026-04,38.71,38.028
+rice packaged,3,knn_regression,2026-05,38.85,38.151
+rice packaged,3,knn_regression,2026-06,38.88,38.115
+rice packaged,3,knn_regression,2026-07,39.07,38.762
+rice packaged,3,decision_tree_regression,2019-12,17.23,17.1
+rice packaged,3,decision_tree_regression,2020-01,17.23,17.119
+rice packaged,3,decision_tree_regression,2020-02,17.23,17.132
+rice packaged,3,decision_tree_regression,2020-03,17.34,17.143
+rice packaged,3,decision_tree_regression,2020-04,17.33,17.152
+rice packaged,3,decision_tree_regression,2020-05,17.2,17.159
+rice packaged,3,decision_tree_regression,2020-06,16.99,17.174
+rice packaged,3,decision_tree_regression,2020-07,16.79,17.186
+rice packaged,3,decision_tree_regression,2020-08,16.81,17.187
+rice packaged,3,decision_tree_regression,2020-09,16.81,17.174
+rice packaged,3,decision_tree_regression,2020-10,16.81,17.15
+rice packaged,3,decision_tree_regression,2020-11,16.75,17.13
+rice packaged,3,decision_tree_regression,2020-12,16.79,17.112
+rice packaged,3,decision_tree_regression,2021-01,16.79,17.096
+rice packaged,3,decision_tree_regression,2021-02,16.79,17.079
+rice packaged,3,decision_tree_regression,2021-03,16.76,17.065
+rice packaged,3,decision_tree_regression,2021-04,16.66,17.053
+rice packaged,3,decision_tree_regression,2021-05,16.66,17.041
+rice packaged,3,decision_tree_regression,2021-06,16.66,16.9
+rice packaged,3,decision_tree_regression,2021-07,14.51,16.883
+rice packaged,3,decision_tree_regression,2021-08,14.85,16.868
+rice packaged,3,decision_tree_regression,2021-09,14.93,16.855
+rice packaged,3,decision_tree_regression,2021-10,15.1,16.21
+rice packaged,3,decision_tree_regression,2021-11,15.49,15.36
+rice packaged,3,decision_tree_regression,2021-12,16.74,15.217
+rice packaged,3,decision_tree_regression,2022-01,16.87,15.36
+rice packaged,3,decision_tree_regression,2022-02,18.63,16.21
+rice packaged,3,decision_tree_regression,2022-03,19.01,16.79
+rice packaged,3,decision_tree_regression,2022-04,19.56,16.816
+rice packaged,3,decision_tree_regression,2022-05,20.34,17.145
+rice packaged,3,decision_tree_regression,2022-06,19.54,17.145
+rice packaged,3,decision_tree_regression,2022-07,19.14,19.285
+rice packaged,3,decision_tree_regression,2022-08,20.07,19.637
+rice packaged,3,decision_tree_regression,2022-09,21.22,19.94
+rice packaged,3,decision_tree_regression,2022-10,22.12,19.237
+rice packaged,3,decision_tree_regression,2022-11,24.44,19.94
+rice packaged,3,decision_tree_regression,2022-12,27.67,20.367
+rice packaged,3,decision_tree_regression,2023-01,31.74,21.67
+rice packaged,3,decision_tree_regression,2023-02,35.6,23.28
+rice packaged,3,decision_tree_regression,2023-03,36.25,26.055
+rice packaged,3,decision_tree_regression,2023-04,35.9,29.705
+rice packaged,3,decision_tree_regression,2023-05,34.57,33.67
+rice packaged,3,decision_tree_regression,2023-06,33.9,34.53
+rice packaged,3,decision_tree_regression,2023-07,33.87,36.075
+rice packaged,3,decision_tree_regression,2023-08,35.44,35.235
+rice packaged,3,decision_tree_regression,2023-09,38.63,34.235
+rice packaged,3,decision_tree_regression,2023-10,39.19,34.113
+rice packaged,3,decision_tree_regression,2023-11,41.89,34.113
+rice packaged,3,decision_tree_regression,2023-12,41.62,34.113
+rice packaged,3,decision_tree_regression,2024-01,40.15,33.885
+rice packaged,3,decision_tree_regression,2024-02,39.49,40.54
+rice packaged,3,decision_tree_regression,2024-03,38.83,40.9
+rice packaged,3,decision_tree_regression,2024-04,38.34,40.885
+rice packaged,3,decision_tree_regression,2024-05,37.59,39.82
+rice packaged,3,decision_tree_regression,2024-06,37.73,40.885
+rice packaged,3,decision_tree_regression,2024-07,38.13,40.885
+rice packaged,3,decision_tree_regression,2024-08,38.05,40.885
+rice packaged,3,decision_tree_regression,2024-09,37.84,37.66
+rice packaged,3,decision_tree_regression,2024-10,38.64,37.817
+rice packaged,3,decision_tree_regression,2024-11,38.83,37.875
+rice packaged,3,decision_tree_regression,2024-12,38.81,37.868
+rice packaged,3,decision_tree_regression,2025-01,39.04,38.189
+rice packaged,3,decision_tree_regression,2025-02,39.31,38.787
+rice packaged,3,decision_tree_regression,2025-03,39.47,38.793
+rice packaged,3,decision_tree_regression,2025-04,39.3,40.396
+rice packaged,3,decision_tree_regression,2025-05,39.11,40.396
+rice packaged,3,decision_tree_regression,2025-06,38.67,40.242
+rice packaged,3,decision_tree_regression,2025-07,38.53,40.107
+rice packaged,3,decision_tree_regression,2025-08,38.35,39.301
+rice packaged,3,decision_tree_regression,2025-09,38.2,39.252
+rice packaged,3,decision_tree_regression,2025-10,37.88,38.84
+rice packaged,3,decision_tree_regression,2025-11,37.73,38.047
+rice packaged,3,decision_tree_regression,2025-12,37.99,38.066
+rice packaged,3,decision_tree_regression,2026-01,38.33,38.046
+rice packaged,3,decision_tree_regression,2026-02,38.6,38.014
+rice packaged,3,decision_tree_regression,2026-03,38.51,38.012
+rice packaged,3,decision_tree_regression,2026-04,38.71,38.038
+rice packaged,3,decision_tree_regression,2026-05,38.85,38.84
+rice packaged,3,decision_tree_regression,2026-06,38.88,38.112
+rice packaged,3,decision_tree_regression,2026-07,39.07,38.754
+rice unpackaged,1,naive,2017-12,7.8,7.8
+rice unpackaged,1,naive,2018-01,8.35,7.8
+rice unpackaged,1,naive,2018-02,8.35,8.35
+rice unpackaged,1,naive,2018-03,8.55,8.35
+rice unpackaged,1,naive,2018-04,9.55,8.55
+rice unpackaged,1,naive,2018-05,10.3,9.55
+rice unpackaged,1,naive,2018-06,10.3,10.3
+rice unpackaged,1,naive,2018-07,10.15,10.3
+rice unpackaged,1,naive,2018-08,10.9,10.15
+rice unpackaged,1,naive,2018-09,10.73,10.9
+rice unpackaged,1,naive,2018-10,10.89,10.73
+rice unpackaged,1,naive,2018-11,11.13,10.89
+rice unpackaged,1,naive,2018-12,11.23,11.13
+rice unpackaged,1,naive,2019-01,11.23,11.23
+rice unpackaged,1,naive,2019-02,11.23,11.23
+rice unpackaged,1,naive,2019-03,11.08,11.23
+rice unpackaged,1,naive,2019-04,11.08,11.08
+rice unpackaged,1,naive,2019-05,10.79,11.08
+rice unpackaged,1,naive,2019-06,10.32,10.79
+rice unpackaged,1,naive,2019-07,9.92,10.32
+rice unpackaged,1,naive,2019-08,9.92,9.92
+rice unpackaged,1,naive,2019-09,9.92,9.92
+rice unpackaged,1,naive,2019-10,9.92,9.92
+rice unpackaged,1,naive,2019-11,9.92,9.92
+rice unpackaged,1,naive,2019-12,9.92,9.92
+rice unpackaged,1,naive,2020-01,9.92,9.92
+rice unpackaged,1,naive,2020-02,9.92,9.92
+rice unpackaged,1,naive,2020-03,9.92,9.92
+rice unpackaged,1,naive,2020-04,9.92,9.92
+rice unpackaged,1,naive,2020-05,9.96,9.92
+rice unpackaged,1,naive,2020-06,9.88,9.96
+rice unpackaged,1,naive,2020-07,9.77,9.88
+rice unpackaged,1,naive,2020-08,9.68,9.77
+rice unpackaged,1,naive,2020-09,9.53,9.68
+rice unpackaged,1,naive,2020-10,9.52,9.53
+rice unpackaged,1,naive,2020-11,9.49,9.52
+rice unpackaged,1,naive,2020-12,9.49,9.49
+rice unpackaged,1,naive,2021-01,9.49,9.49
+rice unpackaged,1,naive,2021-02,9.51,9.49
+rice unpackaged,1,naive,2021-03,9.51,9.51
+rice unpackaged,1,naive,2021-04,9.51,9.51
+rice unpackaged,1,naive,2021-05,9.49,9.51
+rice unpackaged,1,naive,2021-06,9.09,9.49
+rice unpackaged,1,naive,2021-07,9.09,9.09
+rice unpackaged,1,naive,2021-08,9.09,9.09
+rice unpackaged,1,naive,2021-09,8.71,9.09
+rice unpackaged,1,naive,2021-10,9.07,8.71
+rice unpackaged,1,naive,2021-11,9.21,9.07
+rice unpackaged,1,naive,2021-12,9.42,9.21
+rice unpackaged,1,naive,2022-01,9.76,9.42
+rice unpackaged,1,naive,2022-02,11.11,9.76
+rice unpackaged,1,naive,2022-03,11.52,11.11
+rice unpackaged,1,naive,2022-04,14.59,11.52
+rice unpackaged,1,naive,2022-05,15.32,14.59
+rice unpackaged,1,naive,2022-06,15.49,15.32
+rice unpackaged,1,naive,2022-07,16.57,15.49
+rice unpackaged,1,naive,2022-08,15.67,16.57
+rice unpackaged,1,naive,2022-09,15.74,15.67
+rice unpackaged,1,naive,2022-10,16.75,15.74
+rice unpackaged,1,naive,2022-11,17.41,16.75
+rice unpackaged,1,naive,2022-12,18.12,17.41
+rice unpackaged,1,naive,2023-01,20.9,18.12
+rice unpackaged,1,naive,2023-02,23.04,20.9
+rice unpackaged,1,naive,2023-03,26.48,23.04
+rice unpackaged,1,naive,2023-04,29.33,26.48
+rice unpackaged,1,naive,2023-05,28.97,29.33
+rice unpackaged,1,naive,2023-06,28.11,28.97
+rice unpackaged,1,naive,2023-07,26.1,28.11
+rice unpackaged,1,naive,2023-08,25.32,26.1
+rice unpackaged,1,naive,2023-09,24.64,25.32
+rice unpackaged,1,naive,2023-10,27.06,24.64
+rice unpackaged,1,naive,2023-11,29.6,27.06
+rice unpackaged,1,naive,2023-12,30.39,29.6
+rice unpackaged,1,naive,2024-01,33.6,30.39
+rice unpackaged,1,naive,2024-02,33.23,33.6
+rice unpackaged,1,naive,2024-03,30.38,33.23
+rice unpackaged,1,naive,2024-04,29.3,30.38
+rice unpackaged,1,naive,2024-05,29.2,29.3
+rice unpackaged,1,naive,2024-06,28.65,29.2
+rice unpackaged,1,naive,2024-07,27.85,28.65
+rice unpackaged,1,naive,2024-08,27.82,27.85
+rice unpackaged,1,naive,2024-09,28.09,27.82
+rice unpackaged,1,naive,2024-10,28.26,28.09
+rice unpackaged,1,naive,2024-11,28.1,28.26
+rice unpackaged,1,naive,2024-12,28.99,28.1
+rice unpackaged,1,naive,2025-01,29.24,28.99
+rice unpackaged,1,naive,2025-02,29.45,29.24
+rice unpackaged,1,naive,2025-03,29.69,29.45
+rice unpackaged,1,naive,2025-04,29.67,29.69
+rice unpackaged,1,naive,2025-05,29.44,29.67
+rice unpackaged,1,naive,2025-06,29.3,29.44
+rice unpackaged,1,naive,2025-07,29.12,29.3
+rice unpackaged,1,naive,2025-08,29.11,29.12
+rice unpackaged,1,naive,2025-09,28.96,29.11
+rice unpackaged,1,naive,2025-10,28.99,28.96
+rice unpackaged,1,naive,2025-11,28.69,28.99
+rice unpackaged,1,naive,2025-12,28.41,28.69
+rice unpackaged,1,naive,2026-01,28.61,28.41
+rice unpackaged,1,naive,2026-02,28.91,28.61
+rice unpackaged,1,naive,2026-03,29.36,28.91
+rice unpackaged,1,naive,2026-04,29.58,29.36
+rice unpackaged,1,naive,2026-05,29.68,29.58
+rice unpackaged,1,naive,2026-06,29.67,29.68
+rice unpackaged,1,naive,2026-07,29.75,29.67
+rice unpackaged,1,naive,2026-08,29.62,29.75
+rice unpackaged,1,naive,2026-09,29.71,29.62
+rice unpackaged,1,knn_regression,2017-12,7.8,7.8
+rice unpackaged,1,knn_regression,2018-01,8.35,7.8
+rice unpackaged,1,knn_regression,2018-02,8.35,7.91
+rice unpackaged,1,knn_regression,2018-03,8.55,7.944
+rice unpackaged,1,knn_regression,2018-04,9.55,8.143
+rice unpackaged,1,knn_regression,2018-05,10.3,8.577
+rice unpackaged,1,knn_regression,2018-06,10.3,9.203
+rice unpackaged,1,knn_regression,2018-07,10.15,9.686
+rice unpackaged,1,knn_regression,2018-08,10.9,9.973
+rice unpackaged,1,knn_regression,2018-09,10.73,10.42
+rice unpackaged,1,knn_regression,2018-10,10.89,10.556
+rice unpackaged,1,knn_regression,2018-11,11.13,10.692
+rice unpackaged,1,knn_regression,2018-12,11.23,10.9
+rice unpackaged,1,knn_regression,2019-01,11.23,11.076
+rice unpackaged,1,knn_regression,2019-02,11.23,11.139
+rice unpackaged,1,knn_regression,2019-03,11.08,11.205
+rice unpackaged,1,knn_regression,2019-04,11.08,11.166
+rice unpackaged,1,knn_regression,2019-05,10.79,11.136
+rice unpackaged,1,knn_regression,2019-06,10.32,11.069
+rice unpackaged,1,knn_regression,2019-07,9.92,10.867
+rice unpackaged,1,knn_regression,2019-08,9.92,10.67
+rice unpackaged,1,knn_regression,2019-09,9.92,10.402
+rice unpackaged,1,knn_regression,2019-10,9.92,10.28
+rice unpackaged,1,knn_regression,2019-11,9.92,9.92
+rice unpackaged,1,knn_regression,2019-12,9.92,9.92
+rice unpackaged,1,knn_regression,2020-01,9.92,9.92
+rice unpackaged,1,knn_regression,2020-02,9.92,9.92
+rice unpackaged,1,knn_regression,2020-03,9.92,9.92
+rice unpackaged,1,knn_regression,2020-04,9.92,9.92
+rice unpackaged,1,knn_regression,2020-05,9.96,9.92
+rice unpackaged,1,knn_regression,2020-06,9.88,9.92
+rice unpackaged,1,knn_regression,2020-07,9.77,9.92
+rice unpackaged,1,knn_regression,2020-08,9.68,9.887
+rice unpackaged,1,knn_regression,2020-09,9.53,9.821
+rice unpackaged,1,knn_regression,2020-10,9.52,9.713
+rice unpackaged,1,knn_regression,2020-11,9.49,9.64
+rice unpackaged,1,knn_regression,2020-12,9.49,9.563
+rice unpackaged,1,knn_regression,2021-01,9.49,9.501
+rice unpackaged,1,knn_regression,2021-02,9.51,9.493
+rice unpackaged,1,knn_regression,2021-03,9.51,9.5
+rice unpackaged,1,knn_regression,2021-04,9.51,9.502
+rice unpackaged,1,knn_regression,2021-05,9.49,9.503
+rice unpackaged,1,knn_regression,2021-06,9.09,9.497
+rice unpackaged,1,knn_regression,2021-07,9.09,9.417
+rice unpackaged,1,knn_regression,2021-08,9.09,9.319
+rice unpackaged,1,knn_regression,2021-09,8.71,9.298
+rice unpackaged,1,knn_regression,2021-10,9.07,9.071
+rice unpackaged,1,knn_regression,2021-11,9.21,9.126
+rice unpackaged,1,knn_regression,2021-12,9.42,9.197
+rice unpackaged,1,knn_regression,2022-01,9.76,9.283
+rice unpackaged,1,knn_regression,2022-02,11.11,9.426
+rice unpackaged,1,knn_regression,2022-03,11.52,10.223
+rice unpackaged,1,knn_regression,2022-04,14.59,11.039
+rice unpackaged,1,knn_regression,2022-05,15.32,11.848
+rice unpackaged,1,knn_regression,2022-06,15.49,12.388
+rice unpackaged,1,knn_regression,2022-07,16.57,13.435
+rice unpackaged,1,knn_regression,2022-08,15.67,15.284
+rice unpackaged,1,knn_regression,2022-09,15.74,15.629
+rice unpackaged,1,knn_regression,2022-10,16.75,15.856
+rice unpackaged,1,knn_regression,2022-11,17.41,15.972
+rice unpackaged,1,knn_regression,2022-12,18.12,16.478
+rice unpackaged,1,knn_regression,2023-01,20.9,16.991
+rice unpackaged,1,knn_regression,2023-02,23.04,18.226
+rice unpackaged,1,knn_regression,2023-03,26.48,19.936
+rice unpackaged,1,knn_regression,2023-04,29.33,22.474
+rice unpackaged,1,knn_regression,2023-05,28.97,25.422
+rice unpackaged,1,knn_regression,2023-06,28.11,27.195
+rice unpackaged,1,knn_regression,2023-07,26.1,27.887
+rice unpackaged,1,knn_regression,2023-08,25.32,27.352
+rice unpackaged,1,knn_regression,2023-09,24.64,26.891
+rice unpackaged,1,knn_regression,2023-10,27.06,26.566
+rice unpackaged,1,knn_regression,2023-11,29.6,27.047
+rice unpackaged,1,knn_regression,2023-12,30.39,28.329
+rice unpackaged,1,knn_regression,2024-01,33.6,27.876
+rice unpackaged,1,knn_regression,2024-02,33.23,29.188
+rice unpackaged,1,knn_regression,2024-03,30.38,30.282
+rice unpackaged,1,knn_regression,2024-04,29.3,29.925
+rice unpackaged,1,knn_regression,2024-05,29.2,28.795
+rice unpackaged,1,knn_regression,2024-06,28.65,28.019
+rice unpackaged,1,knn_regression,2024-07,27.85,27.535
+rice unpackaged,1,knn_regression,2024-08,27.82,26.812
+rice unpackaged,1,knn_regression,2024-09,28.09,27.104
+rice unpackaged,1,knn_regression,2024-10,28.26,27.682
+rice unpackaged,1,knn_regression,2024-11,28.1,27.936
+rice unpackaged,1,knn_regression,2024-12,28.99,27.927
+rice unpackaged,1,knn_regression,2025-01,29.24,28.304
+rice unpackaged,1,knn_regression,2025-02,29.45,28.56
+rice unpackaged,1,knn_regression,2025-03,29.69,28.307
+rice unpackaged,1,knn_regression,2025-04,29.67,28.81
+rice unpackaged,1,knn_regression,2025-05,29.44,29.296
+rice unpackaged,1,knn_regression,2025-06,29.3,29.216
+rice unpackaged,1,knn_regression,2025-07,29.12,29.356
+rice unpackaged,1,knn_regression,2025-08,29.11,29.09
+rice unpackaged,1,knn_regression,2025-09,28.96,29.058
+rice unpackaged,1,knn_regression,2025-10,28.99,28.88
+rice unpackaged,1,knn_regression,2025-11,28.69,28.923
+rice unpackaged,1,knn_regression,2025-12,28.41,28.307
+rice unpackaged,1,knn_regression,2026-01,28.61,27.775
+rice unpackaged,1,knn_regression,2026-02,28.91,28.768
+rice unpackaged,1,knn_regression,2026-03,29.36,28.96
+rice unpackaged,1,knn_regression,2026-04,29.58,29.267
+rice unpackaged,1,knn_regression,2026-05,29.68,29.553
+rice unpackaged,1,knn_regression,2026-06,29.67,29.482
+rice unpackaged,1,knn_regression,2026-07,29.75,29.452
+rice unpackaged,1,knn_regression,2026-08,29.62,29.595
+rice unpackaged,1,knn_regression,2026-09,29.71,29.575
+rice unpackaged,1,decision_tree_regression,2017-12,7.8,7.8
+rice unpackaged,1,decision_tree_regression,2018-01,8.35,7.8
+rice unpackaged,1,decision_tree_regression,2018-02,8.35,7.91
+rice unpackaged,1,decision_tree_regression,2018-03,8.55,7.983
+rice unpackaged,1,decision_tree_regression,2018-04,9.55,8.45
+rice unpackaged,1,decision_tree_regression,2018-05,10.3,9.05
+rice unpackaged,1,decision_tree_regression,2018-06,10.3,9.925
+rice unpackaged,1,decision_tree_regression,2018-07,10.15,10.05
+rice unpackaged,1,decision_tree_regression,2018-08,10.9,10.225
+rice unpackaged,1,decision_tree_regression,2018-09,10.73,10.45
+rice unpackaged,1,decision_tree_regression,2018-10,10.89,10.815
+rice unpackaged,1,decision_tree_regression,2018-11,11.13,10.84
+rice unpackaged,1,decision_tree_regression,2018-12,11.23,11.01
+rice unpackaged,1,decision_tree_regression,2019-01,11.23,11.18
+rice unpackaged,1,decision_tree_regression,2019-02,11.23,11.197
+rice unpackaged,1,decision_tree_regression,2019-03,11.08,11.23
+rice unpackaged,1,decision_tree_regression,2019-04,11.08,11.147
+rice unpackaged,1,decision_tree_regression,2019-05,10.79,11.08
+rice unpackaged,1,decision_tree_regression,2019-06,10.32,11.0
+rice unpackaged,1,decision_tree_regression,2019-07,9.92,10.703
+rice unpackaged,1,decision_tree_regression,2019-08,9.92,10.12
+rice unpackaged,1,decision_tree_regression,2019-09,9.92,9.923
+rice unpackaged,1,decision_tree_regression,2019-10,9.92,9.92
+rice unpackaged,1,decision_tree_regression,2019-11,9.92,9.92
+rice unpackaged,1,decision_tree_regression,2019-12,9.92,9.92
+rice unpackaged,1,decision_tree_regression,2020-01,9.92,9.92
+rice unpackaged,1,decision_tree_regression,2020-02,9.92,9.92
+rice unpackaged,1,decision_tree_regression,2020-03,9.92,9.968
+rice unpackaged,1,decision_tree_regression,2020-04,9.92,9.962
+rice unpackaged,1,decision_tree_regression,2020-05,9.96,9.958
+rice unpackaged,1,decision_tree_regression,2020-06,9.88,9.958
+rice unpackaged,1,decision_tree_regression,2020-07,9.77,9.952
+rice unpackaged,1,decision_tree_regression,2020-08,9.68,9.938
+rice unpackaged,1,decision_tree_regression,2020-09,9.53,9.919
+rice unpackaged,1,decision_tree_regression,2020-10,9.52,9.893
+rice unpackaged,1,decision_tree_regression,2020-11,9.49,9.207
+rice unpackaged,1,decision_tree_regression,2020-12,9.49,9.505
+rice unpackaged,1,decision_tree_regression,2021-01,9.49,9.5
+rice unpackaged,1,decision_tree_regression,2021-02,9.51,9.498
+rice unpackaged,1,decision_tree_regression,2021-03,9.51,9.5
+rice unpackaged,1,decision_tree_regression,2021-04,9.51,9.502
+rice unpackaged,1,decision_tree_regression,2021-05,9.49,9.503
+rice unpackaged,1,decision_tree_regression,2021-06,9.09,9.507
+rice unpackaged,1,decision_tree_regression,2021-07,9.09,9.465
+rice unpackaged,1,decision_tree_regression,2021-08,9.09,9.431
+rice unpackaged,1,decision_tree_regression,2021-09,8.71,9.402
+rice unpackaged,1,decision_tree_regression,2021-10,9.07,9.11
+rice unpackaged,1,decision_tree_regression,2021-11,9.21,9.102
+rice unpackaged,1,decision_tree_regression,2021-12,9.42,9.23
+rice unpackaged,1,decision_tree_regression,2022-01,9.76,9.328
+rice unpackaged,1,decision_tree_regression,2022-02,11.11,9.893
+rice unpackaged,1,decision_tree_regression,2022-03,11.52,11.192
+rice unpackaged,1,decision_tree_regression,2022-04,14.59,11.258
+rice unpackaged,1,decision_tree_regression,2022-05,15.32,11.062
+rice unpackaged,1,decision_tree_regression,2022-06,15.49,14.955
+rice unpackaged,1,decision_tree_regression,2022-07,16.57,15.133
+rice unpackaged,1,decision_tree_regression,2022-08,15.67,16.03
+rice unpackaged,1,decision_tree_regression,2022-09,15.74,16.12
+rice unpackaged,1,decision_tree_regression,2022-10,16.75,15.705
+rice unpackaged,1,decision_tree_regression,2022-11,17.41,16.245
+rice unpackaged,1,decision_tree_regression,2022-12,18.12,17.08
+rice unpackaged,1,decision_tree_regression,2023-01,20.9,17.427
+rice unpackaged,1,decision_tree_regression,2023-02,23.04,19.51
+rice unpackaged,1,decision_tree_regression,2023-03,26.48,21.97
+rice unpackaged,1,decision_tree_regression,2023-04,29.33,23.473
+rice unpackaged,1,decision_tree_regression,2023-05,28.97,26.283
+rice unpackaged,1,decision_tree_regression,2023-06,28.11,29.15
+rice unpackaged,1,decision_tree_regression,2023-07,26.1,28.803
+rice unpackaged,1,decision_tree_regression,2023-08,25.32,27.105
+rice unpackaged,1,decision_tree_regression,2023-09,24.64,24.947
+rice unpackaged,1,decision_tree_regression,2023-10,27.06,24.98
+rice unpackaged,1,decision_tree_regression,2023-11,29.6,27.105
+rice unpackaged,1,decision_tree_regression,2023-12,30.39,29.002
+rice unpackaged,1,decision_tree_regression,2024-01,33.6,29.28
+rice unpackaged,1,decision_tree_regression,2024-02,33.23,31.995
+rice unpackaged,1,decision_tree_regression,2024-03,30.38,33.415
+rice unpackaged,1,decision_tree_regression,2024-04,29.3,31.805
+rice unpackaged,1,decision_tree_regression,2024-05,29.2,27.837
+rice unpackaged,1,decision_tree_regression,2024-06,28.65,28.178
+rice unpackaged,1,decision_tree_regression,2024-07,27.85,28.272
+rice unpackaged,1,decision_tree_regression,2024-08,27.82,28.202
+rice unpackaged,1,decision_tree_regression,2024-09,28.09,28.147
+rice unpackaged,1,decision_tree_regression,2024-10,28.26,28.14
+rice unpackaged,1,decision_tree_regression,2024-11,28.1,28.153
+rice unpackaged,1,decision_tree_regression,2024-12,28.99,28.148
+rice unpackaged,1,decision_tree_regression,2025-01,29.24,28.225
+rice unpackaged,1,decision_tree_regression,2025-02,29.45,28.309
+rice unpackaged,1,decision_tree_regression,2025-03,29.69,29.314
+rice unpackaged,1,decision_tree_regression,2025-04,29.67,29.361
+rice unpackaged,1,decision_tree_regression,2025-05,29.44,29.396
+rice unpackaged,1,decision_tree_regression,2025-06,29.3,29.4
+rice unpackaged,1,decision_tree_regression,2025-07,29.12,29.391
+rice unpackaged,1,decision_tree_regression,2025-08,29.11,29.368
+rice unpackaged,1,decision_tree_regression,2025-09,28.96,29.348
+rice unpackaged,1,decision_tree_regression,2025-10,28.99,28.225
+rice unpackaged,1,decision_tree_regression,2025-11,28.69,29.321
+rice unpackaged,1,decision_tree_regression,2025-12,28.41,28.295
+rice unpackaged,1,decision_tree_regression,2026-01,28.61,28.304
+rice unpackaged,1,decision_tree_regression,2026-02,28.91,28.328
+rice unpackaged,1,decision_tree_regression,2026-03,29.36,28.369
+rice unpackaged,1,decision_tree_regression,2026-04,29.58,29.202
+rice unpackaged,1,decision_tree_regression,2026-05,29.68,29.465
+rice unpackaged,1,decision_tree_regression,2026-06,29.67,29.482
+rice unpackaged,1,decision_tree_regression,2026-07,29.75,29.497
+rice unpackaged,1,decision_tree_regression,2026-08,29.62,29.515
+rice unpackaged,1,decision_tree_regression,2026-09,29.71,29.522
+rice unpackaged,3,naive,2017-12,8.35,7.8
+rice unpackaged,3,naive,2018-01,8.55,7.8
+rice unpackaged,3,naive,2018-02,9.55,8.35
+rice unpackaged,3,naive,2018-03,10.3,8.35
+rice unpackaged,3,naive,2018-04,10.3,8.55
+rice unpackaged,3,naive,2018-05,10.15,9.55
+rice unpackaged,3,naive,2018-06,10.9,10.3
+rice unpackaged,3,naive,2018-07,10.73,10.3
+rice unpackaged,3,naive,2018-08,10.89,10.15
+rice unpackaged,3,naive,2018-09,11.13,10.9
+rice unpackaged,3,naive,2018-10,11.23,10.73
+rice unpackaged,3,naive,2018-11,11.23,10.89
+rice unpackaged,3,naive,2018-12,11.23,11.13
+rice unpackaged,3,naive,2019-01,11.08,11.23
+rice unpackaged,3,naive,2019-02,11.08,11.23
+rice unpackaged,3,naive,2019-03,10.79,11.23
+rice unpackaged,3,naive,2019-04,10.32,11.08
+rice unpackaged,3,naive,2019-05,9.92,11.08
+rice unpackaged,3,naive,2019-06,9.92,10.79
+rice unpackaged,3,naive,2019-07,9.92,10.32
+rice unpackaged,3,naive,2019-08,9.92,9.92
+rice unpackaged,3,naive,2019-09,9.92,9.92
+rice unpackaged,3,naive,2019-10,9.92,9.92
+rice unpackaged,3,naive,2019-11,9.92,9.92
+rice unpackaged,3,naive,2019-12,9.92,9.92
+rice unpackaged,3,naive,2020-01,9.92,9.92
+rice unpackaged,3,naive,2020-02,9.92,9.92
+rice unpackaged,3,naive,2020-03,9.96,9.92
+rice unpackaged,3,naive,2020-04,9.88,9.92
+rice unpackaged,3,naive,2020-05,9.77,9.92
+rice unpackaged,3,naive,2020-06,9.68,9.96
+rice unpackaged,3,naive,2020-07,9.53,9.88
+rice unpackaged,3,naive,2020-08,9.52,9.77
+rice unpackaged,3,naive,2020-09,9.49,9.68
+rice unpackaged,3,naive,2020-10,9.49,9.53
+rice unpackaged,3,naive,2020-11,9.49,9.52
+rice unpackaged,3,naive,2020-12,9.51,9.49
+rice unpackaged,3,naive,2021-01,9.51,9.49
+rice unpackaged,3,naive,2021-02,9.51,9.49
+rice unpackaged,3,naive,2021-03,9.49,9.51
+rice unpackaged,3,naive,2021-04,9.09,9.51
+rice unpackaged,3,naive,2021-05,9.09,9.51
+rice unpackaged,3,naive,2021-06,9.09,9.49
+rice unpackaged,3,naive,2021-07,8.71,9.09
+rice unpackaged,3,naive,2021-08,9.07,9.09
+rice unpackaged,3,naive,2021-09,9.21,9.09
+rice unpackaged,3,naive,2021-10,9.42,8.71
+rice unpackaged,3,naive,2021-11,9.76,9.07
+rice unpackaged,3,naive,2021-12,11.11,9.21
+rice unpackaged,3,naive,2022-01,11.52,9.42
+rice unpackaged,3,naive,2022-02,14.59,9.76
+rice unpackaged,3,naive,2022-03,15.32,11.11
+rice unpackaged,3,naive,2022-04,15.49,11.52
+rice unpackaged,3,naive,2022-05,16.57,14.59
+rice unpackaged,3,naive,2022-06,15.67,15.32
+rice unpackaged,3,naive,2022-07,15.74,15.49
+rice unpackaged,3,naive,2022-08,16.75,16.57
+rice unpackaged,3,naive,2022-09,17.41,15.67
+rice unpackaged,3,naive,2022-10,18.12,15.74
+rice unpackaged,3,naive,2022-11,20.9,16.75
+rice unpackaged,3,naive,2022-12,23.04,17.41
+rice unpackaged,3,naive,2023-01,26.48,18.12
+rice unpackaged,3,naive,2023-02,29.33,20.9
+rice unpackaged,3,naive,2023-03,28.97,23.04
+rice unpackaged,3,naive,2023-04,28.11,26.48
+rice unpackaged,3,naive,2023-05,26.1,29.33
+rice unpackaged,3,naive,2023-06,25.32,28.97
+rice unpackaged,3,naive,2023-07,24.64,28.11
+rice unpackaged,3,naive,2023-08,27.06,26.1
+rice unpackaged,3,naive,2023-09,29.6,25.32
+rice unpackaged,3,naive,2023-10,30.39,24.64
+rice unpackaged,3,naive,2023-11,33.6,27.06
+rice unpackaged,3,naive,2023-12,33.23,29.6
+rice unpackaged,3,naive,2024-01,30.38,30.39
+rice unpackaged,3,naive,2024-02,29.3,33.6
+rice unpackaged,3,naive,2024-03,29.2,33.23
+rice unpackaged,3,naive,2024-04,28.65,30.38
+rice unpackaged,3,naive,2024-05,27.85,29.3
+rice unpackaged,3,naive,2024-06,27.82,29.2
+rice unpackaged,3,naive,2024-07,28.09,28.65
+rice unpackaged,3,naive,2024-08,28.26,27.85
+rice unpackaged,3,naive,2024-09,28.1,27.82
+rice unpackaged,3,naive,2024-10,28.99,28.09
+rice unpackaged,3,naive,2024-11,29.24,28.26
+rice unpackaged,3,naive,2024-12,29.45,28.1
+rice unpackaged,3,naive,2025-01,29.69,28.99
+rice unpackaged,3,naive,2025-02,29.67,29.24
+rice unpackaged,3,naive,2025-03,29.44,29.45
+rice unpackaged,3,naive,2025-04,29.3,29.69
+rice unpackaged,3,naive,2025-05,29.12,29.67
+rice unpackaged,3,naive,2025-06,29.11,29.44
+rice unpackaged,3,naive,2025-07,28.96,29.3
+rice unpackaged,3,naive,2025-08,28.99,29.12
+rice unpackaged,3,naive,2025-09,28.69,29.11
+rice unpackaged,3,naive,2025-10,28.41,28.96
+rice unpackaged,3,naive,2025-11,28.61,28.99
+rice unpackaged,3,naive,2025-12,28.91,28.69
+rice unpackaged,3,naive,2026-01,29.36,28.41
+rice unpackaged,3,naive,2026-02,29.58,28.61
+rice unpackaged,3,naive,2026-03,29.68,28.91
+rice unpackaged,3,naive,2026-04,29.67,29.36
+rice unpackaged,3,naive,2026-05,29.75,29.58
+rice unpackaged,3,naive,2026-06,29.62,29.68
+rice unpackaged,3,naive,2026-07,29.71,29.67
+rice unpackaged,3,knn_regression,2017-12,8.35,7.8
+rice unpackaged,3,knn_regression,2018-01,8.55,7.8
+rice unpackaged,3,knn_regression,2018-02,9.55,7.91
+rice unpackaged,3,knn_regression,2018-03,10.3,7.91
+rice unpackaged,3,knn_regression,2018-04,10.3,8.07
+rice unpackaged,3,knn_regression,2018-05,10.15,8.545
+rice unpackaged,3,knn_regression,2018-06,10.9,9.05
+rice unpackaged,3,knn_regression,2018-07,10.73,9.574
+rice unpackaged,3,knn_regression,2018-08,10.89,9.967
+rice unpackaged,3,knn_regression,2018-09,11.13,10.482
+rice unpackaged,3,knn_regression,2018-10,11.23,10.614
+rice unpackaged,3,knn_regression,2018-11,11.23,10.695
+rice unpackaged,3,knn_regression,2018-12,11.23,10.933
+rice unpackaged,3,knn_regression,2019-01,11.08,11.052
+rice unpackaged,3,knn_regression,2019-02,11.08,11.126
+rice unpackaged,3,knn_regression,2019-03,10.79,11.204
+rice unpackaged,3,knn_regression,2019-04,10.32,11.187
+rice unpackaged,3,knn_regression,2019-05,9.92,11.17
+rice unpackaged,3,knn_regression,2019-06,9.92,11.16
+rice unpackaged,3,knn_regression,2019-07,9.92,11.019
+rice unpackaged,3,knn_regression,2019-08,9.92,10.779
+rice unpackaged,3,knn_regression,2019-09,9.92,10.555
+rice unpackaged,3,knn_regression,2019-10,9.92,10.499
+rice unpackaged,3,knn_regression,2019-11,9.92,9.92
+rice unpackaged,3,knn_regression,2019-12,9.92,9.92
+rice unpackaged,3,knn_regression,2020-01,9.92,9.92
+rice unpackaged,3,knn_regression,2020-02,9.92,9.92
+rice unpackaged,3,knn_regression,2020-03,9.96,9.92
+rice unpackaged,3,knn_regression,2020-04,9.88,9.92
+rice unpackaged,3,knn_regression,2020-05,9.77,9.92
+rice unpackaged,3,knn_regression,2020-06,9.68,9.92
+rice unpackaged,3,knn_regression,2020-07,9.53,9.92
+rice unpackaged,3,knn_regression,2020-08,9.52,9.92
+rice unpackaged,3,knn_regression,2020-09,9.49,9.92
+rice unpackaged,3,knn_regression,2020-10,9.49,9.779
+rice unpackaged,3,knn_regression,2020-11,9.49,9.674
+rice unpackaged,3,knn_regression,2020-12,9.51,9.574
+rice unpackaged,3,knn_regression,2021-01,9.51,9.504
+rice unpackaged,3,knn_regression,2021-02,9.51,9.493
+rice unpackaged,3,knn_regression,2021-03,9.49,9.496
+rice unpackaged,3,knn_regression,2021-04,9.09,9.499
+rice unpackaged,3,knn_regression,2021-05,9.09,9.502
+rice unpackaged,3,knn_regression,2021-06,9.09,9.505
+rice unpackaged,3,knn_regression,2021-07,8.71,9.424
+rice unpackaged,3,knn_regression,2021-08,9.07,9.424
+rice unpackaged,3,knn_regression,2021-09,9.21,9.424
+rice unpackaged,3,knn_regression,2021-10,9.42,9.246
+rice unpackaged,3,knn_regression,2021-11,9.76,8.887
+rice unpackaged,3,knn_regression,2021-12,11.11,8.988
+rice unpackaged,3,knn_regression,2022-01,11.52,9.424
+rice unpackaged,3,knn_regression,2022-02,14.59,9.425
+rice unpackaged,3,knn_regression,2022-03,15.32,10.377
+rice unpackaged,3,knn_regression,2022-04,15.49,10.92
+rice unpackaged,3,knn_regression,2022-05,16.57,10.904
+rice unpackaged,3,knn_regression,2022-06,15.67,10.906
+rice unpackaged,3,knn_regression,2022-07,15.74,12.912
+rice unpackaged,3,knn_regression,2022-08,16.75,14.946
+rice unpackaged,3,knn_regression,2022-09,17.41,15.712
+rice unpackaged,3,knn_regression,2022-10,18.12,15.861
+rice unpackaged,3,knn_regression,2022-11,20.9,16.357
+rice unpackaged,3,knn_regression,2022-12,23.04,16.482
+rice unpackaged,3,knn_regression,2023-01,26.48,16.81
+rice unpackaged,3,knn_regression,2023-02,29.33,18.017
+rice unpackaged,3,knn_regression,2023-03,28.97,19.588
+rice unpackaged,3,knn_regression,2023-04,28.11,21.64
+rice unpackaged,3,knn_regression,2023-05,26.1,24.554
+rice unpackaged,3,knn_regression,2023-06,25.32,26.848
+rice unpackaged,3,knn_regression,2023-07,24.64,27.941
+rice unpackaged,3,knn_regression,2023-08,27.06,27.877
+rice unpackaged,3,knn_regression,2023-09,29.6,27.627
+rice unpackaged,3,knn_regression,2023-10,30.39,27.398
+rice unpackaged,3,knn_regression,2023-11,33.6,26.093
+rice unpackaged,3,knn_regression,2023-12,33.23,25.939
+rice unpackaged,3,knn_regression,2024-01,30.38,25.888
+rice unpackaged,3,knn_regression,2024-02,29.3,27.327
+rice unpackaged,3,knn_regression,2024-03,29.2,29.076
+rice unpackaged,3,knn_regression,2024-04,28.65,28.923
+rice unpackaged,3,knn_regression,2024-05,27.85,26.439
+rice unpackaged,3,knn_regression,2024-06,27.82,25.683
+rice unpackaged,3,knn_regression,2024-07,28.09,25.776
+rice unpackaged,3,knn_regression,2024-08,28.26,25.917
+rice unpackaged,3,knn_regression,2024-09,28.1,25.883
+rice unpackaged,3,knn_regression,2024-10,28.99,27.186
+rice unpackaged,3,knn_regression,2024-11,29.24,27.886
+rice unpackaged,3,knn_regression,2024-12,29.45,27.984
+rice unpackaged,3,knn_regression,2025-01,29.69,27.751
+rice unpackaged,3,knn_regression,2025-02,29.67,27.653
+rice unpackaged,3,knn_regression,2025-03,29.44,27.659
+rice unpackaged,3,knn_regression,2025-04,29.3,27.317
+rice unpackaged,3,knn_regression,2025-05,29.12,28.13
+rice unpackaged,3,knn_regression,2025-06,29.11,28.989
+rice unpackaged,3,knn_regression,2025-07,28.96,29.309
+rice unpackaged,3,knn_regression,2025-08,28.99,29.047
+rice unpackaged,3,knn_regression,2025-09,28.69,29.033
+rice unpackaged,3,knn_regression,2025-10,28.41,27.776
+rice unpackaged,3,knn_regression,2025-11,28.61,28.899
+rice unpackaged,3,knn_regression,2025-12,28.91,27.95
+rice unpackaged,3,knn_regression,2026-01,29.36,28.387
+rice unpackaged,3,knn_regression,2026-02,29.58,28.795
+rice unpackaged,3,knn_regression,2026-03,29.68,28.598
+rice unpackaged,3,knn_regression,2026-04,29.67,29.141
+rice unpackaged,3,knn_regression,2026-05,29.75,29.306
+rice unpackaged,3,knn_regression,2026-06,29.62,29.158
+rice unpackaged,3,knn_regression,2026-07,29.71,29.164
+rice unpackaged,3,decision_tree_regression,2017-12,8.35,7.8
+rice unpackaged,3,decision_tree_regression,2018-01,8.55,7.8
+rice unpackaged,3,decision_tree_regression,2018-02,9.55,7.91
+rice unpackaged,3,decision_tree_regression,2018-03,10.3,7.983
+rice unpackaged,3,decision_tree_regression,2018-04,10.3,8.45
+rice unpackaged,3,decision_tree_regression,2018-05,10.15,9.05
+rice unpackaged,3,decision_tree_regression,2018-06,10.9,9.925
+rice unpackaged,3,decision_tree_regression,2018-07,10.73,10.05
+rice unpackaged,3,decision_tree_regression,2018-08,10.89,10.225
+rice unpackaged,3,decision_tree_regression,2018-09,11.13,10.45
+rice unpackaged,3,decision_tree_regression,2018-10,11.23,10.815
+rice unpackaged,3,decision_tree_regression,2018-11,11.23,10.84
+rice unpackaged,3,decision_tree_regression,2018-12,11.23,11.01
+rice unpackaged,3,decision_tree_regression,2019-01,11.08,11.18
+rice unpackaged,3,decision_tree_regression,2019-02,11.08,11.197
+rice unpackaged,3,decision_tree_regression,2019-03,10.79,11.23
+rice unpackaged,3,decision_tree_regression,2019-04,10.32,11.147
+rice unpackaged,3,decision_tree_regression,2019-05,9.92,11.205
+rice unpackaged,3,decision_tree_regression,2019-06,9.92,11.0
+rice unpackaged,3,decision_tree_regression,2019-07,9.92,10.703
+rice unpackaged,3,decision_tree_regression,2019-08,9.92,10.93
+rice unpackaged,3,decision_tree_regression,2019-09,9.92,9.923
+rice unpackaged,3,decision_tree_regression,2019-10,9.92,9.92
+rice unpackaged,3,decision_tree_regression,2019-11,9.92,9.92
+rice unpackaged,3,decision_tree_regression,2019-12,9.92,9.92
+rice unpackaged,3,decision_tree_regression,2020-01,9.92,9.92
+rice unpackaged,3,decision_tree_regression,2020-02,9.92,9.92
+rice unpackaged,3,decision_tree_regression,2020-03,9.96,9.968
+rice unpackaged,3,decision_tree_regression,2020-04,9.88,9.962
+rice unpackaged,3,decision_tree_regression,2020-05,9.77,9.958
+rice unpackaged,3,decision_tree_regression,2020-06,9.68,9.958
+rice unpackaged,3,decision_tree_regression,2020-07,9.53,9.952
+rice unpackaged,3,decision_tree_regression,2020-08,9.52,9.938
+rice unpackaged,3,decision_tree_regression,2020-09,9.49,9.919
+rice unpackaged,3,decision_tree_regression,2020-10,9.49,9.893
+rice unpackaged,3,decision_tree_regression,2020-11,9.49,9.207
+rice unpackaged,3,decision_tree_regression,2020-12,9.51,9.505
+rice unpackaged,3,decision_tree_regression,2021-01,9.51,9.5
+rice unpackaged,3,decision_tree_regression,2021-02,9.51,9.498
+rice unpackaged,3,decision_tree_regression,2021-03,9.49,9.5
+rice unpackaged,3,decision_tree_regression,2021-04,9.09,9.502
+rice unpackaged,3,decision_tree_regression,2021-05,9.09,9.503
+rice unpackaged,3,decision_tree_regression,2021-06,9.09,9.507
+rice unpackaged,3,decision_tree_regression,2021-07,8.71,9.465
+rice unpackaged,3,decision_tree_regression,2021-08,9.07,9.431
+rice unpackaged,3,decision_tree_regression,2021-09,9.21,9.402
+rice unpackaged,3,decision_tree_regression,2021-10,9.42,9.11
+rice unpackaged,3,decision_tree_regression,2021-11,9.76,9.102
+rice unpackaged,3,decision_tree_regression,2021-12,11.11,9.23
+rice unpackaged,3,decision_tree_regression,2022-01,11.52,9.328
+rice unpackaged,3,decision_tree_regression,2022-02,14.59,9.893
+rice unpackaged,3,decision_tree_regression,2022-03,15.32,11.192
+rice unpackaged,3,decision_tree_regression,2022-04,15.49,11.258
+rice unpackaged,3,decision_tree_regression,2022-05,16.57,11.062
+rice unpackaged,3,decision_tree_regression,2022-06,15.67,14.955
+rice unpackaged,3,decision_tree_regression,2022-07,15.74,15.133
+rice unpackaged,3,decision_tree_regression,2022-08,16.75,16.03
+rice unpackaged,3,decision_tree_regression,2022-09,17.41,16.12
+rice unpackaged,3,decision_tree_regression,2022-10,18.12,15.705
+rice unpackaged,3,decision_tree_regression,2022-11,20.9,16.245
+rice unpackaged,3,decision_tree_regression,2022-12,23.04,17.08
+rice unpackaged,3,decision_tree_regression,2023-01,26.48,17.427
+rice unpackaged,3,decision_tree_regression,2023-02,29.33,19.51
+rice unpackaged,3,decision_tree_regression,2023-03,28.97,21.97
+rice unpackaged,3,decision_tree_regression,2023-04,28.11,23.473
+rice unpackaged,3,decision_tree_regression,2023-05,26.1,26.283
+rice unpackaged,3,decision_tree_regression,2023-06,25.32,29.15
+rice unpackaged,3,decision_tree_regression,2023-07,24.64,28.803
+rice unpackaged,3,decision_tree_regression,2023-08,27.06,27.105
+rice unpackaged,3,decision_tree_regression,2023-09,29.6,24.947
+rice unpackaged,3,decision_tree_regression,2023-10,30.39,24.98
+rice unpackaged,3,decision_tree_regression,2023-11,33.6,27.105
+rice unpackaged,3,decision_tree_regression,2023-12,33.23,25.353
+rice unpackaged,3,decision_tree_regression,2024-01,30.38,25.353
+rice unpackaged,3,decision_tree_regression,2024-02,29.3,31.995
+rice unpackaged,3,decision_tree_regression,2024-03,29.2,33.415
+rice unpackaged,3,decision_tree_regression,2024-04,28.65,31.805
+rice unpackaged,3,decision_tree_regression,2024-05,27.85,27.837
+rice unpackaged,3,decision_tree_regression,2024-06,27.82,28.178
+rice unpackaged,3,decision_tree_regression,2024-07,28.09,28.272
+rice unpackaged,3,decision_tree_regression,2024-08,28.26,28.202
+rice unpackaged,3,decision_tree_regression,2024-09,28.1,28.147
+rice unpackaged,3,decision_tree_regression,2024-10,28.99,28.14
+rice unpackaged,3,decision_tree_regression,2024-11,29.24,28.153
+rice unpackaged,3,decision_tree_regression,2024-12,29.45,28.148
+rice unpackaged,3,decision_tree_regression,2025-01,29.69,28.225
+rice unpackaged,3,decision_tree_regression,2025-02,29.67,28.309
+rice unpackaged,3,decision_tree_regression,2025-03,29.44,29.314
+rice unpackaged,3,decision_tree_regression,2025-04,29.3,29.361
+rice unpackaged,3,decision_tree_regression,2025-05,29.12,29.396
+rice unpackaged,3,decision_tree_regression,2025-06,29.11,29.4
+rice unpackaged,3,decision_tree_regression,2025-07,28.96,29.391
+rice unpackaged,3,decision_tree_regression,2025-08,28.99,29.368
+rice unpackaged,3,decision_tree_regression,2025-09,28.69,29.348
+rice unpackaged,3,decision_tree_regression,2025-10,28.41,28.225
+rice unpackaged,3,decision_tree_regression,2025-11,28.61,29.321
+rice unpackaged,3,decision_tree_regression,2025-12,28.91,28.295
+rice unpackaged,3,decision_tree_regression,2026-01,29.36,28.304
+rice unpackaged,3,decision_tree_regression,2026-02,29.58,28.328
+rice unpackaged,3,decision_tree_regression,2026-03,29.68,28.369
+rice unpackaged,3,decision_tree_regression,2026-04,29.67,29.202
+rice unpackaged,3,decision_tree_regression,2026-05,29.75,29.465
+rice unpackaged,3,decision_tree_regression,2026-06,29.62,29.482
+rice unpackaged,3,decision_tree_regression,2026-07,29.71,29.497
+sugar,1,naive,2017-12,14.0,14.0
+sugar,1,naive,2018-01,14.0,14.0
+sugar,1,naive,2018-02,14.0,14.0
+sugar,1,naive,2018-03,14.0,14.0
+sugar,1,naive,2018-04,14.0,14.0
+sugar,1,naive,2018-05,14.0,14.0
+sugar,1,naive,2018-06,14.0,14.0
+sugar,1,naive,2018-07,14.0,14.0
+sugar,1,naive,2018-08,14.0,14.0
+sugar,1,naive,2018-09,14.0,14.0
+sugar,1,naive,2018-10,14.0,14.0
+sugar,1,naive,2018-11,14.11,14.0
+sugar,1,naive,2018-12,14.11,14.11
+sugar,1,naive,2019-01,14.11,14.11
+sugar,1,naive,2019-02,14.01,14.11
+sugar,1,naive,2019-03,14.01,14.01
+sugar,1,naive,2019-04,14.01,14.01
+sugar,1,naive,2019-05,14.01,14.01
+sugar,1,naive,2019-06,14.01,14.01
+sugar,1,naive,2019-07,14.01,14.01
+sugar,1,naive,2019-08,14.01,14.01
+sugar,1,naive,2019-09,14.1,14.01
+sugar,1,naive,2019-10,14.0,14.1
+sugar,1,naive,2019-11,14.01,14.0
+sugar,1,naive,2019-12,14.01,14.01
+sugar,1,naive,2020-01,14.01,14.01
+sugar,1,naive,2020-02,14.01,14.01
+sugar,1,naive,2020-03,14.01,14.01
+sugar,1,naive,2020-04,14.01,14.01
+sugar,1,naive,2020-05,14.01,14.01
+sugar,1,naive,2020-06,14.01,14.01
+sugar,1,naive,2020-07,13.98,14.01
+sugar,1,naive,2020-08,13.97,13.98
+sugar,1,naive,2020-09,13.93,13.97
+sugar,1,naive,2020-10,13.93,13.93
+sugar,1,naive,2020-11,13.94,13.93
+sugar,1,naive,2020-12,13.94,13.94
+sugar,1,naive,2021-01,13.97,13.94
+sugar,1,naive,2021-02,13.92,13.97
+sugar,1,naive,2021-03,13.95,13.92
+sugar,1,naive,2021-04,13.92,13.95
+sugar,1,naive,2021-05,13.92,13.92
+sugar,1,naive,2021-06,13.92,13.92
+sugar,1,naive,2021-07,13.83,13.92
+sugar,1,naive,2021-08,13.83,13.83
+sugar,1,naive,2021-09,13.03,13.83
+sugar,1,naive,2021-10,11.39,13.03
+sugar,1,naive,2021-11,11.51,11.39
+sugar,1,naive,2021-12,11.86,11.51
+sugar,1,naive,2022-01,12.09,11.86
+sugar,1,naive,2022-02,12.62,12.09
+sugar,1,naive,2022-03,12.68,12.62
+sugar,1,naive,2022-04,13.17,12.68
+sugar,1,naive,2022-05,13.77,13.17
+sugar,1,naive,2022-06,13.95,13.77
+sugar,1,naive,2022-07,14.54,13.95
+sugar,1,naive,2022-08,14.76,14.54
+sugar,1,naive,2022-09,15.72,14.76
+sugar,1,naive,2022-10,17.35,15.72
+sugar,1,naive,2022-11,18.55,17.35
+sugar,1,naive,2022-12,19.97,18.55
+sugar,1,naive,2023-01,21.46,19.97
+sugar,1,naive,2023-02,22.09,21.46
+sugar,1,naive,2023-03,22.7,22.09
+sugar,1,naive,2023-04,23.42,22.7
+sugar,1,naive,2023-05,24.04,23.42
+sugar,1,naive,2023-06,25.61,24.04
+sugar,1,naive,2023-07,26.82,25.61
+sugar,1,naive,2023-08,28.74,26.82
+sugar,1,naive,2023-09,30.91,28.74
+sugar,1,naive,2023-10,39.82,30.91
+sugar,1,naive,2023-11,42.01,39.82
+sugar,1,naive,2023-12,41.39,42.01
+sugar,1,naive,2024-01,43.73,41.39
+sugar,1,naive,2024-02,46.1,43.73
+sugar,1,naive,2024-03,45.64,46.1
+sugar,1,naive,2024-04,44.64,45.64
+sugar,1,naive,2024-05,43.0,44.64
+sugar,1,naive,2024-06,42.87,43.0
+sugar,1,naive,2024-07,42.2,42.87
+sugar,1,naive,2024-08,41.91,42.2
+sugar,1,naive,2024-09,42.73,41.91
+sugar,1,naive,2024-10,41.56,42.73
+sugar,1,naive,2024-11,41.63,41.56
+sugar,1,naive,2024-12,41.47,41.63
+sugar,1,naive,2025-01,41.48,41.47
+sugar,1,naive,2025-02,41.56,41.48
+sugar,1,naive,2025-03,42.45,41.56
+sugar,1,naive,2025-04,42.19,42.45
+sugar,1,naive,2025-05,42.32,42.19
+sugar,1,naive,2025-06,42.29,42.32
+sugar,1,naive,2025-07,42.58,42.29
+sugar,1,naive,2025-08,42.72,42.58
+sugar,1,naive,2025-09,42.4,42.72
+sugar,1,naive,2025-10,41.6,42.4
+sugar,1,naive,2025-11,39.74,41.6
+sugar,1,naive,2025-12,40.1,39.74
+sugar,1,naive,2026-01,39.27,40.1
+sugar,1,naive,2026-02,38.99,39.27
+sugar,1,naive,2026-03,39.37,38.99
+sugar,1,naive,2026-04,39.34,39.37
+sugar,1,naive,2026-05,39.35,39.34
+sugar,1,naive,2026-06,39.35,39.35
+sugar,1,naive,2026-07,39.29,39.35
+sugar,1,naive,2026-08,39.26,39.29
+sugar,1,naive,2026-09,39.97,39.26
+sugar,1,knn_regression,2017-12,14.0,13.916
+sugar,1,knn_regression,2018-01,14.0,14.0
+sugar,1,knn_regression,2018-02,14.0,14.0
+sugar,1,knn_regression,2018-03,14.0,14.0
+sugar,1,knn_regression,2018-04,14.0,14.0
+sugar,1,knn_regression,2018-05,14.0,14.0
+sugar,1,knn_regression,2018-06,14.0,14.0
+sugar,1,knn_regression,2018-07,14.0,14.0
+sugar,1,knn_regression,2018-08,14.0,14.0
+sugar,1,knn_regression,2018-09,14.0,14.0
+sugar,1,knn_regression,2018-10,14.0,14.0
+sugar,1,knn_regression,2018-11,14.11,14.0
+sugar,1,knn_regression,2018-12,14.11,14.0
+sugar,1,knn_regression,2019-01,14.11,14.029
+sugar,1,knn_regression,2019-02,14.01,14.055
+sugar,1,knn_regression,2019-03,14.01,14.023
+sugar,1,knn_regression,2019-04,14.01,14.002
+sugar,1,knn_regression,2019-05,14.01,14.0
+sugar,1,knn_regression,2019-06,14.01,14.01
+sugar,1,knn_regression,2019-07,14.01,14.01
+sugar,1,knn_regression,2019-08,14.01,14.01
+sugar,1,knn_regression,2019-09,14.1,14.01
+sugar,1,knn_regression,2019-10,14.0,14.067
+sugar,1,knn_regression,2019-11,14.01,14.028
+sugar,1,knn_regression,2019-12,14.01,14.01
+sugar,1,knn_regression,2020-01,14.01,14.028
+sugar,1,knn_regression,2020-02,14.01,14.028
+sugar,1,knn_regression,2020-03,14.01,14.028
+sugar,1,knn_regression,2020-04,14.01,14.028
+sugar,1,knn_regression,2020-05,14.01,14.028
+sugar,1,knn_regression,2020-06,14.01,14.028
+sugar,1,knn_regression,2020-07,13.98,14.028
+sugar,1,knn_regression,2020-08,13.97,14.0
+sugar,1,knn_regression,2020-09,13.93,13.993
+sugar,1,knn_regression,2020-10,13.93,13.975
+sugar,1,knn_regression,2020-11,13.94,13.956
+sugar,1,knn_regression,2020-12,13.94,13.952
+sugar,1,knn_regression,2021-01,13.97,13.942
+sugar,1,knn_regression,2021-02,13.92,13.946
+sugar,1,knn_regression,2021-03,13.95,13.942
+sugar,1,knn_regression,2021-04,13.92,13.94
+sugar,1,knn_regression,2021-05,13.92,13.948
+sugar,1,knn_regression,2021-06,13.92,13.939
+sugar,1,knn_regression,2021-07,13.83,13.938
+sugar,1,knn_regression,2021-08,13.83,13.909
+sugar,1,knn_regression,2021-09,13.03,13.881
+sugar,1,knn_regression,2021-10,11.39,13.693
+sugar,1,knn_regression,2021-11,11.51,13.104
+sugar,1,knn_regression,2021-12,11.86,12.916
+sugar,1,knn_regression,2022-01,12.09,13.111
+sugar,1,knn_regression,2022-02,12.62,12.428
+sugar,1,knn_regression,2022-03,12.68,12.505
+sugar,1,knn_regression,2022-04,13.17,12.707
+sugar,1,knn_regression,2022-05,13.77,12.972
+sugar,1,knn_regression,2022-06,13.95,13.724
+sugar,1,knn_regression,2022-07,14.54,13.708
+sugar,1,knn_regression,2022-08,14.76,14.05
+sugar,1,knn_regression,2022-09,15.72,14.042
+sugar,1,knn_regression,2022-10,17.35,14.269
+sugar,1,knn_regression,2022-11,18.55,15.457
+sugar,1,knn_regression,2022-12,19.97,16.646
+sugar,1,knn_regression,2023-01,21.46,17.806
+sugar,1,knn_regression,2023-02,22.09,19.473
+sugar,1,knn_regression,2023-03,22.7,20.856
+sugar,1,knn_regression,2023-04,23.42,21.818
+sugar,1,knn_regression,2023-05,24.04,22.732
+sugar,1,knn_regression,2023-06,25.61,23.369
+sugar,1,knn_regression,2023-07,26.82,24.18
+sugar,1,knn_regression,2023-08,28.74,25.216
+sugar,1,knn_regression,2023-09,30.91,26.567
+sugar,1,knn_regression,2023-10,39.82,28.35
+sugar,1,knn_regression,2023-11,42.01,31.645
+sugar,1,knn_regression,2023-12,41.39,35.658
+sugar,1,knn_regression,2024-01,43.73,38.251
+sugar,1,knn_regression,2024-02,46.1,41.938
+sugar,1,knn_regression,2024-03,45.64,44.126
+sugar,1,knn_regression,2024-04,44.64,44.777
+sugar,1,knn_regression,2024-05,43.0,44.772
+sugar,1,knn_regression,2024-06,42.87,44.275
+sugar,1,knn_regression,2024-07,42.2,44.183
+sugar,1,knn_regression,2024-08,41.91,43.911
+sugar,1,knn_regression,2024-09,42.73,42.927
+sugar,1,knn_regression,2024-10,41.56,43.5
+sugar,1,knn_regression,2024-11,41.63,42.832
+sugar,1,knn_regression,2024-12,41.47,42.546
+sugar,1,knn_regression,2025-01,41.48,42.106
+sugar,1,knn_regression,2025-02,41.56,41.594
+sugar,1,knn_regression,2025-03,42.45,41.527
+sugar,1,knn_regression,2025-04,42.19,42.386
+sugar,1,knn_regression,2025-05,42.32,41.844
+sugar,1,knn_regression,2025-06,42.29,42.022
+sugar,1,knn_regression,2025-07,42.58,42.14
+sugar,1,knn_regression,2025-08,42.72,42.266
+sugar,1,knn_regression,2025-09,42.4,42.381
+sugar,1,knn_regression,2025-10,41.6,42.37
+sugar,1,knn_regression,2025-11,39.74,42.136
+sugar,1,knn_regression,2025-12,40.1,41.347
+sugar,1,knn_regression,2026-01,39.27,41.383
+sugar,1,knn_regression,2026-02,38.99,41.257
+sugar,1,knn_regression,2026-03,39.37,40.114
+sugar,1,knn_regression,2026-04,39.34,39.946
+sugar,1,knn_regression,2026-05,39.35,39.546
+sugar,1,knn_regression,2026-06,39.35,39.294
+sugar,1,knn_regression,2026-07,39.29,39.339
+sugar,1,knn_regression,2026-08,39.26,39.324
+sugar,1,knn_regression,2026-09,39.97,39.301
+sugar,1,decision_tree_regression,2017-12,14.0,14.0
+sugar,1,decision_tree_regression,2018-01,14.0,14.0
+sugar,1,decision_tree_regression,2018-02,14.0,14.0
+sugar,1,decision_tree_regression,2018-03,14.0,14.0
+sugar,1,decision_tree_regression,2018-04,14.0,14.0
+sugar,1,decision_tree_regression,2018-05,14.0,14.0
+sugar,1,decision_tree_regression,2018-06,14.0,14.0
+sugar,1,decision_tree_regression,2018-07,14.0,14.0
+sugar,1,decision_tree_regression,2018-08,14.0,14.0
+sugar,1,decision_tree_regression,2018-09,14.0,14.0
+sugar,1,decision_tree_regression,2018-10,14.0,14.0
+sugar,1,decision_tree_regression,2018-11,14.11,14.0
+sugar,1,decision_tree_regression,2018-12,14.11,14.008
+sugar,1,decision_tree_regression,2019-01,14.11,14.015
+sugar,1,decision_tree_regression,2019-02,14.01,14.021
+sugar,1,decision_tree_regression,2019-03,14.01,14.02
+sugar,1,decision_tree_regression,2019-04,14.01,14.019
+sugar,1,decision_tree_regression,2019-05,14.01,14.019
+sugar,1,decision_tree_regression,2019-06,14.01,14.018
+sugar,1,decision_tree_regression,2019-07,14.01,14.018
+sugar,1,decision_tree_regression,2019-08,14.01,14.018
+sugar,1,decision_tree_regression,2019-09,14.1,14.017
+sugar,1,decision_tree_regression,2019-10,14.0,14.021
+sugar,1,decision_tree_regression,2019-11,14.01,14.02
+sugar,1,decision_tree_regression,2019-12,14.01,14.02
+sugar,1,decision_tree_regression,2020-01,14.01,14.019
+sugar,1,decision_tree_regression,2020-02,14.01,14.019
+sugar,1,decision_tree_regression,2020-03,14.01,14.019
+sugar,1,decision_tree_regression,2020-04,14.01,14.018
+sugar,1,decision_tree_regression,2020-05,14.01,14.018
+sugar,1,decision_tree_regression,2020-06,14.01,14.018
+sugar,1,decision_tree_regression,2020-07,13.98,14.018
+sugar,1,decision_tree_regression,2020-08,13.97,14.016
+sugar,1,decision_tree_regression,2020-09,13.93,14.015
+sugar,1,decision_tree_regression,2020-10,13.93,14.013
+sugar,1,decision_tree_regression,2020-11,13.94,14.011
+sugar,1,decision_tree_regression,2020-12,13.94,14.009
+sugar,1,decision_tree_regression,2021-01,13.97,14.007
+sugar,1,decision_tree_regression,2021-02,13.92,14.006
+sugar,1,decision_tree_regression,2021-03,13.95,14.004
+sugar,1,decision_tree_regression,2021-04,13.92,14.003
+sugar,1,decision_tree_regression,2021-05,13.92,14.001
+sugar,1,decision_tree_regression,2021-06,13.92,13.999
+sugar,1,decision_tree_regression,2021-07,13.83,13.997
+sugar,1,decision_tree_regression,2021-08,13.83,13.993
+sugar,1,decision_tree_regression,2021-09,13.03,13.917
+sugar,1,decision_tree_regression,2021-10,11.39,13.43
+sugar,1,decision_tree_regression,2021-11,11.51,13.825
+sugar,1,decision_tree_regression,2021-12,11.86,13.825
+sugar,1,decision_tree_regression,2022-01,12.09,12.505
+sugar,1,decision_tree_regression,2022-02,12.62,11.812
+sugar,1,decision_tree_regression,2022-03,12.68,11.974
+sugar,1,decision_tree_regression,2022-04,13.17,12.092
+sugar,1,decision_tree_regression,2022-05,13.77,14.5
+sugar,1,decision_tree_regression,2022-06,13.95,13.4
+sugar,1,decision_tree_regression,2022-07,14.54,13.583
+sugar,1,decision_tree_regression,2022-08,14.76,14.005
+sugar,1,decision_tree_regression,2022-09,15.72,13.984
+sugar,1,decision_tree_regression,2022-10,17.35,15.24
+sugar,1,decision_tree_regression,2022-11,18.55,16.535
+sugar,1,decision_tree_regression,2022-12,19.97,17.207
+sugar,1,decision_tree_regression,2023-01,21.46,18.623
+sugar,1,decision_tree_regression,2023-02,22.09,20.715
+sugar,1,decision_tree_regression,2023-03,22.7,21.173
+sugar,1,decision_tree_regression,2023-04,23.42,22.083
+sugar,1,decision_tree_regression,2023-05,24.04,23.06
+sugar,1,decision_tree_regression,2023-06,25.61,23.73
+sugar,1,decision_tree_regression,2023-07,26.82,24.825
+sugar,1,decision_tree_regression,2023-08,28.74,26.215
+sugar,1,decision_tree_regression,2023-09,30.91,27.057
+sugar,1,decision_tree_regression,2023-10,39.82,29.825
+sugar,1,decision_tree_regression,2023-11,42.01,35.365
+sugar,1,decision_tree_regression,2023-12,41.39,40.915
+sugar,1,decision_tree_regression,2024-01,43.73,41.073
+sugar,1,decision_tree_regression,2024-02,46.1,42.56
+sugar,1,decision_tree_regression,2024-03,45.64,44.915
+sugar,1,decision_tree_regression,2024-04,44.64,45.157
+sugar,1,decision_tree_regression,2024-05,43.0,45.37
+sugar,1,decision_tree_regression,2024-06,42.87,43.82
+sugar,1,decision_tree_regression,2024-07,42.2,45.028
+sugar,1,decision_tree_regression,2024-08,41.91,42.933
+sugar,1,decision_tree_regression,2024-09,42.73,42.677
+sugar,1,decision_tree_regression,2024-10,41.56,42.688
+sugar,1,decision_tree_regression,2024-11,41.63,42.688
+sugar,1,decision_tree_regression,2024-12,41.47,41.195
+sugar,1,decision_tree_regression,2025-01,41.48,41.25
+sugar,1,decision_tree_regression,2025-02,41.56,41.288
+sugar,1,decision_tree_regression,2025-03,42.45,41.327
+sugar,1,decision_tree_regression,2025-04,42.19,41.468
+sugar,1,decision_tree_regression,2025-05,42.32,42.512
+sugar,1,decision_tree_regression,2025-06,42.29,42.484
+sugar,1,decision_tree_regression,2025-07,42.58,42.46
+sugar,1,decision_tree_regression,2025-08,42.72,42.473
+sugar,1,decision_tree_regression,2025-09,42.4,42.498
+sugar,1,decision_tree_regression,2025-10,41.6,42.489
+sugar,1,decision_tree_regression,2025-11,39.74,42.415
+sugar,1,decision_tree_regression,2025-12,40.1,42.104
+sugar,1,decision_tree_regression,2026-01,39.27,42.04
+sugar,1,decision_tree_regression,2026-02,38.99,40.3
+sugar,1,decision_tree_regression,2026-03,39.37,40.038
+sugar,1,decision_tree_regression,2026-04,39.34,39.927
+sugar,1,decision_tree_regression,2026-05,39.35,39.843
+sugar,1,decision_tree_regression,2026-06,39.35,39.403
+sugar,1,decision_tree_regression,2026-07,39.29,39.396
+sugar,1,decision_tree_regression,2026-08,39.26,39.382
+sugar,1,decision_tree_regression,2026-09,39.97,39.369
+sugar,3,naive,2017-12,14.0,14.0
+sugar,3,naive,2018-01,14.0,14.0
+sugar,3,naive,2018-02,14.0,14.0
+sugar,3,naive,2018-03,14.0,14.0
+sugar,3,naive,2018-04,14.0,14.0
+sugar,3,naive,2018-05,14.0,14.0
+sugar,3,naive,2018-06,14.0,14.0
+sugar,3,naive,2018-07,14.0,14.0
+sugar,3,naive,2018-08,14.0,14.0
+sugar,3,naive,2018-09,14.11,14.0
+sugar,3,naive,2018-10,14.11,14.0
+sugar,3,naive,2018-11,14.11,14.0
+sugar,3,naive,2018-12,14.01,14.11
+sugar,3,naive,2019-01,14.01,14.11
+sugar,3,naive,2019-02,14.01,14.11
+sugar,3,naive,2019-03,14.01,14.01
+sugar,3,naive,2019-04,14.01,14.01
+sugar,3,naive,2019-05,14.01,14.01
+sugar,3,naive,2019-06,14.01,14.01
+sugar,3,naive,2019-07,14.1,14.01
+sugar,3,naive,2019-08,14.0,14.01
+sugar,3,naive,2019-09,14.01,14.01
+sugar,3,naive,2019-10,14.01,14.1
+sugar,3,naive,2019-11,14.01,14.0
+sugar,3,naive,2019-12,14.01,14.01
+sugar,3,naive,2020-01,14.01,14.01
+sugar,3,naive,2020-02,14.01,14.01
+sugar,3,naive,2020-03,14.01,14.01
+sugar,3,naive,2020-04,14.01,14.01
+sugar,3,naive,2020-05,13.98,14.01
+sugar,3,naive,2020-06,13.97,14.01
+sugar,3,naive,2020-07,13.93,14.01
+sugar,3,naive,2020-08,13.93,13.98
+sugar,3,naive,2020-09,13.94,13.97
+sugar,3,naive,2020-10,13.94,13.93
+sugar,3,naive,2020-11,13.97,13.93
+sugar,3,naive,2020-12,13.92,13.94
+sugar,3,naive,2021-01,13.95,13.94
+sugar,3,naive,2021-02,13.92,13.97
+sugar,3,naive,2021-03,13.92,13.92
+sugar,3,naive,2021-04,13.92,13.95
+sugar,3,naive,2021-05,13.83,13.92
+sugar,3,naive,2021-06,13.83,13.92
+sugar,3,naive,2021-07,13.03,13.92
+sugar,3,naive,2021-08,11.39,13.83
+sugar,3,naive,2021-09,11.51,13.83
+sugar,3,naive,2021-10,11.86,13.03
+sugar,3,naive,2021-11,12.09,11.39
+sugar,3,naive,2021-12,12.62,11.51
+sugar,3,naive,2022-01,12.68,11.86
+sugar,3,naive,2022-02,13.17,12.09
+sugar,3,naive,2022-03,13.77,12.62
+sugar,3,naive,2022-04,13.95,12.68
+sugar,3,naive,2022-05,14.54,13.17
+sugar,3,naive,2022-06,14.76,13.77
+sugar,3,naive,2022-07,15.72,13.95
+sugar,3,naive,2022-08,17.35,14.54
+sugar,3,naive,2022-09,18.55,14.76
+sugar,3,naive,2022-10,19.97,15.72
+sugar,3,naive,2022-11,21.46,17.35
+sugar,3,naive,2022-12,22.09,18.55
+sugar,3,naive,2023-01,22.7,19.97
+sugar,3,naive,2023-02,23.42,21.46
+sugar,3,naive,2023-03,24.04,22.09
+sugar,3,naive,2023-04,25.61,22.7
+sugar,3,naive,2023-05,26.82,23.42
+sugar,3,naive,2023-06,28.74,24.04
+sugar,3,naive,2023-07,30.91,25.61
+sugar,3,naive,2023-08,39.82,26.82
+sugar,3,naive,2023-09,42.01,28.74
+sugar,3,naive,2023-10,41.39,30.91
+sugar,3,naive,2023-11,43.73,39.82
+sugar,3,naive,2023-12,46.1,42.01
+sugar,3,naive,2024-01,45.64,41.39
+sugar,3,naive,2024-02,44.64,43.73
+sugar,3,naive,2024-03,43.0,46.1
+sugar,3,naive,2024-04,42.87,45.64
+sugar,3,naive,2024-05,42.2,44.64
+sugar,3,naive,2024-06,41.91,43.0
+sugar,3,naive,2024-07,42.73,42.87
+sugar,3,naive,2024-08,41.56,42.2
+sugar,3,naive,2024-09,41.63,41.91
+sugar,3,naive,2024-10,41.47,42.73
+sugar,3,naive,2024-11,41.48,41.56
+sugar,3,naive,2024-12,41.56,41.63
+sugar,3,naive,2025-01,42.45,41.47
+sugar,3,naive,2025-02,42.19,41.48
+sugar,3,naive,2025-03,42.32,41.56
+sugar,3,naive,2025-04,42.29,42.45
+sugar,3,naive,2025-05,42.58,42.19
+sugar,3,naive,2025-06,42.72,42.32
+sugar,3,naive,2025-07,42.4,42.29
+sugar,3,naive,2025-08,41.6,42.58
+sugar,3,naive,2025-09,39.74,42.72
+sugar,3,naive,2025-10,40.1,42.4
+sugar,3,naive,2025-11,39.27,41.6
+sugar,3,naive,2025-12,38.99,39.74
+sugar,3,naive,2026-01,39.37,40.1
+sugar,3,naive,2026-02,39.34,39.27
+sugar,3,naive,2026-03,39.35,38.99
+sugar,3,naive,2026-04,39.35,39.37
+sugar,3,naive,2026-05,39.29,39.34
+sugar,3,naive,2026-06,39.26,39.35
+sugar,3,naive,2026-07,39.97,39.35
+sugar,3,knn_regression,2017-12,14.0,13.918
+sugar,3,knn_regression,2018-01,14.0,14.0
+sugar,3,knn_regression,2018-02,14.0,14.0
+sugar,3,knn_regression,2018-03,14.0,14.0
+sugar,3,knn_regression,2018-04,14.0,14.0
+sugar,3,knn_regression,2018-05,14.0,14.0
+sugar,3,knn_regression,2018-06,14.0,14.0
+sugar,3,knn_regression,2018-07,14.0,14.0
+sugar,3,knn_regression,2018-08,14.0,14.0
+sugar,3,knn_regression,2018-09,14.11,14.0
+sugar,3,knn_regression,2018-10,14.11,14.0
+sugar,3,knn_regression,2018-11,14.11,14.0
+sugar,3,knn_regression,2018-12,14.01,14.0
+sugar,3,knn_regression,2019-01,14.01,14.0
+sugar,3,knn_regression,2019-02,14.01,14.0
+sugar,3,knn_regression,2019-03,14.01,14.0
+sugar,3,knn_regression,2019-04,14.01,14.0
+sugar,3,knn_regression,2019-05,14.01,14.0
+sugar,3,knn_regression,2019-06,14.01,14.01
+sugar,3,knn_regression,2019-07,14.1,14.01
+sugar,3,knn_regression,2019-08,14.0,14.01
+sugar,3,knn_regression,2019-09,14.01,14.01
+sugar,3,knn_regression,2019-10,14.01,14.01
+sugar,3,knn_regression,2019-11,14.01,14.028
+sugar,3,knn_regression,2019-12,14.01,14.028
+sugar,3,knn_regression,2020-01,14.01,14.028
+sugar,3,knn_regression,2020-02,14.01,14.028
+sugar,3,knn_regression,2020-03,14.01,14.028
+sugar,3,knn_regression,2020-04,14.01,14.028
+sugar,3,knn_regression,2020-05,13.98,14.028
+sugar,3,knn_regression,2020-06,13.97,14.028
+sugar,3,knn_regression,2020-07,13.93,14.028
+sugar,3,knn_regression,2020-08,13.93,14.0
+sugar,3,knn_regression,2020-09,13.94,14.0
+sugar,3,knn_regression,2020-10,13.94,14.0
+sugar,3,knn_regression,2020-11,13.97,13.968
+sugar,3,knn_regression,2020-12,13.92,13.953
+sugar,3,knn_regression,2021-01,13.95,13.942
+sugar,3,knn_regression,2021-02,13.92,13.942
+sugar,3,knn_regression,2021-03,13.92,13.95
+sugar,3,knn_regression,2021-04,13.92,13.944
+sugar,3,knn_regression,2021-05,13.83,13.95
+sugar,3,knn_regression,2021-06,13.83,13.947
+sugar,3,knn_regression,2021-07,13.03,13.944
+sugar,3,knn_regression,2021-08,11.39,13.913
+sugar,3,knn_regression,2021-09,11.51,13.894
+sugar,3,knn_regression,2021-10,11.86,13.704
+sugar,3,knn_regression,2021-11,12.09,14.038
+sugar,3,knn_regression,2021-12,12.62,14.3
+sugar,3,knn_regression,2022-01,12.68,13.61
+sugar,3,knn_regression,2022-02,13.17,12.302
+sugar,3,knn_regression,2022-03,13.77,11.939
+sugar,3,knn_regression,2022-04,13.95,12.098
+sugar,3,knn_regression,2022-05,14.54,13.067
+sugar,3,knn_regression,2022-06,14.76,13.649
+sugar,3,knn_regression,2022-07,15.72,13.633
+sugar,3,knn_regression,2022-08,17.35,14.004
+sugar,3,knn_regression,2022-09,18.55,14.005
+sugar,3,knn_regression,2022-10,19.97,14.192
+sugar,3,knn_regression,2022-11,21.46,13.9
+sugar,3,knn_regression,2022-12,22.09,15.895
+sugar,3,knn_regression,2023-01,22.7,17.26
+sugar,3,knn_regression,2023-02,23.42,19.019
+sugar,3,knn_regression,2023-03,24.04,20.55
+sugar,3,knn_regression,2023-04,25.61,21.619
+sugar,3,knn_regression,2023-05,26.82,22.541
+sugar,3,knn_regression,2023-06,28.74,23.209
+sugar,3,knn_regression,2023-07,30.91,24.006
+sugar,3,knn_regression,2023-08,39.82,24.94
+sugar,3,knn_regression,2023-09,42.01,26.181
+sugar,3,knn_regression,2023-10,41.39,27.854
+sugar,3,knn_regression,2023-11,43.73,31.138
+sugar,3,knn_regression,2023-12,46.1,34.664
+sugar,3,knn_regression,2024-01,45.64,37.844
+sugar,3,knn_regression,2024-02,44.64,41.755
+sugar,3,knn_regression,2024-03,43.0,43.969
+sugar,3,knn_regression,2024-04,42.87,44.725
+sugar,3,knn_regression,2024-05,42.2,44.833
+sugar,3,knn_regression,2024-06,41.91,44.783
+sugar,3,knn_regression,2024-07,42.73,44.623
+sugar,3,knn_regression,2024-08,41.56,44.564
+sugar,3,knn_regression,2024-09,41.63,44.213
+sugar,3,knn_regression,2024-10,41.47,43.571
+sugar,3,knn_regression,2024-11,41.48,42.973
+sugar,3,knn_regression,2024-12,41.56,42.543
+sugar,3,knn_regression,2025-01,42.45,42.48
+sugar,3,knn_regression,2025-02,42.19,41.587
+sugar,3,knn_regression,2025-03,42.32,41.526
+sugar,3,knn_regression,2025-04,42.29,41.972
+sugar,3,knn_regression,2025-05,42.58,41.762
+sugar,3,knn_regression,2025-06,42.72,41.979
+sugar,3,knn_regression,2025-07,42.4,42.153
+sugar,3,knn_regression,2025-08,41.6,42.273
+sugar,3,knn_regression,2025-09,39.74,42.449
+sugar,3,knn_regression,2025-10,40.1,42.43
+sugar,3,knn_regression,2025-11,39.27,42.238
+sugar,3,knn_regression,2025-12,38.99,42.59
+sugar,3,knn_regression,2026-01,39.37,42.399
+sugar,3,knn_regression,2026-02,39.34,42.615
+sugar,3,knn_regression,2026-03,39.35,40.989
+sugar,3,knn_regression,2026-04,39.35,40.193
+sugar,3,knn_regression,2026-05,39.29,39.528
+sugar,3,knn_regression,2026-06,39.26,39.298
+sugar,3,knn_regression,2026-07,39.97,39.342
+sugar,3,decision_tree_regression,2017-12,14.0,14.0
+sugar,3,decision_tree_regression,2018-01,14.0,14.0
+sugar,3,decision_tree_regression,2018-02,14.0,14.0
+sugar,3,decision_tree_regression,2018-03,14.0,14.0
+sugar,3,decision_tree_regression,2018-04,14.0,14.0
+sugar,3,decision_tree_regression,2018-05,14.0,14.0
+sugar,3,decision_tree_regression,2018-06,14.0,14.0
+sugar,3,decision_tree_regression,2018-07,14.0,14.0
+sugar,3,decision_tree_regression,2018-08,14.0,14.0
+sugar,3,decision_tree_regression,2018-09,14.11,14.0
+sugar,3,decision_tree_regression,2018-10,14.11,14.0
+sugar,3,decision_tree_regression,2018-11,14.11,14.0
+sugar,3,decision_tree_regression,2018-12,14.01,14.008
+sugar,3,decision_tree_regression,2019-01,14.01,14.015
+sugar,3,decision_tree_regression,2019-02,14.01,14.021
+sugar,3,decision_tree_regression,2019-03,14.01,14.02
+sugar,3,decision_tree_regression,2019-04,14.01,14.019
+sugar,3,decision_tree_regression,2019-05,14.01,14.019
+sugar,3,decision_tree_regression,2019-06,14.01,14.018
+sugar,3,decision_tree_regression,2019-07,14.1,14.018
+sugar,3,decision_tree_regression,2019-08,14.0,14.018
+sugar,3,decision_tree_regression,2019-09,14.01,14.017
+sugar,3,decision_tree_regression,2019-10,14.01,14.021
+sugar,3,decision_tree_regression,2019-11,14.01,14.02
+sugar,3,decision_tree_regression,2019-12,14.01,14.02
+sugar,3,decision_tree_regression,2020-01,14.01,14.019
+sugar,3,decision_tree_regression,2020-02,14.01,14.019
+sugar,3,decision_tree_regression,2020-03,14.01,14.019
+sugar,3,decision_tree_regression,2020-04,14.01,14.018
+sugar,3,decision_tree_regression,2020-05,13.98,14.018
+sugar,3,decision_tree_regression,2020-06,13.97,14.018
+sugar,3,decision_tree_regression,2020-07,13.93,14.018
+sugar,3,decision_tree_regression,2020-08,13.93,14.016
+sugar,3,decision_tree_regression,2020-09,13.94,14.015
+sugar,3,decision_tree_regression,2020-10,13.94,14.013
+sugar,3,decision_tree_regression,2020-11,13.97,14.011
+sugar,3,decision_tree_regression,2020-12,13.92,14.009
+sugar,3,decision_tree_regression,2021-01,13.95,14.007
+sugar,3,decision_tree_regression,2021-02,13.92,14.006
+sugar,3,decision_tree_regression,2021-03,13.92,14.004
+sugar,3,decision_tree_regression,2021-04,13.92,14.003
+sugar,3,decision_tree_regression,2021-05,13.83,14.001
+sugar,3,decision_tree_regression,2021-06,13.83,13.999
+sugar,3,decision_tree_regression,2021-07,13.03,13.997
+sugar,3,decision_tree_regression,2021-08,11.39,13.993
+sugar,3,decision_tree_regression,2021-09,11.51,13.917
+sugar,3,decision_tree_regression,2021-10,11.86,14.5
+sugar,3,decision_tree_regression,2021-11,12.09,14.5
+sugar,3,decision_tree_regression,2021-12,12.62,14.5
+sugar,3,decision_tree_regression,2022-01,12.68,11.45
+sugar,3,decision_tree_regression,2022-02,13.17,11.812
+sugar,3,decision_tree_regression,2022-03,13.77,11.974
+sugar,3,decision_tree_regression,2022-04,13.95,12.092
+sugar,3,decision_tree_regression,2022-05,14.54,14.5
+sugar,3,decision_tree_regression,2022-06,14.76,13.4
+sugar,3,decision_tree_regression,2022-07,15.72,13.583
+sugar,3,decision_tree_regression,2022-08,17.35,14.005
+sugar,3,decision_tree_regression,2022-09,18.55,13.984
+sugar,3,decision_tree_regression,2022-10,19.97,15.24
+sugar,3,decision_tree_regression,2022-11,21.46,16.535
+sugar,3,decision_tree_regression,2022-12,22.09,17.207
+sugar,3,decision_tree_regression,2023-01,22.7,18.623
+sugar,3,decision_tree_regression,2023-02,23.42,20.715
+sugar,3,decision_tree_regression,2023-03,24.04,21.173
+sugar,3,decision_tree_regression,2023-04,25.61,22.083
+sugar,3,decision_tree_regression,2023-05,26.82,23.06
+sugar,3,decision_tree_regression,2023-06,28.74,23.73
+sugar,3,decision_tree_regression,2023-07,30.91,24.825
+sugar,3,decision_tree_regression,2023-08,39.82,26.215
+sugar,3,decision_tree_regression,2023-09,42.01,27.057
+sugar,3,decision_tree_regression,2023-10,41.39,29.825
+sugar,3,decision_tree_regression,2023-11,43.73,35.365
+sugar,3,decision_tree_regression,2023-12,46.1,40.915
+sugar,3,decision_tree_regression,2024-01,45.64,41.073
+sugar,3,decision_tree_regression,2024-02,44.64,42.56
+sugar,3,decision_tree_regression,2024-03,43.0,44.915
+sugar,3,decision_tree_regression,2024-04,42.87,45.157
+sugar,3,decision_tree_regression,2024-05,42.2,45.37
+sugar,3,decision_tree_regression,2024-06,41.91,43.82
+sugar,3,decision_tree_regression,2024-07,42.73,45.028
+sugar,3,decision_tree_regression,2024-08,41.56,42.933
+sugar,3,decision_tree_regression,2024-09,41.63,42.677
+sugar,3,decision_tree_regression,2024-10,41.47,42.688
+sugar,3,decision_tree_regression,2024-11,41.48,42.688
+sugar,3,decision_tree_regression,2024-12,41.56,41.195
+sugar,3,decision_tree_regression,2025-01,42.45,41.25
+sugar,3,decision_tree_regression,2025-02,42.19,41.288
+sugar,3,decision_tree_regression,2025-03,42.32,41.327
+sugar,3,decision_tree_regression,2025-04,42.29,41.468
+sugar,3,decision_tree_regression,2025-05,42.58,42.512
+sugar,3,decision_tree_regression,2025-06,42.72,42.484
+sugar,3,decision_tree_regression,2025-07,42.4,42.46
+sugar,3,decision_tree_regression,2025-08,41.6,42.473
+sugar,3,decision_tree_regression,2025-09,39.74,42.498
+sugar,3,decision_tree_regression,2025-10,40.1,42.489
+sugar,3,decision_tree_regression,2025-11,39.27,42.415
+sugar,3,decision_tree_regression,2025-12,38.99,42.104
+sugar,3,decision_tree_regression,2026-01,39.37,42.04
+sugar,3,decision_tree_regression,2026-02,39.34,40.3
+sugar,3,decision_tree_regression,2026-03,39.35,40.038
+sugar,3,decision_tree_regression,2026-04,39.35,39.927
+sugar,3,decision_tree_regression,2026-05,39.29,39.843
+sugar,3,decision_tree_regression,2026-06,39.26,39.403
+sugar,3,decision_tree_regression,2026-07,39.97,39.396
+wheat,1,naive,2023-09,22.49,22.48
+wheat,1,naive,2023-10,22.91,22.49
+wheat,1,naive,2023-11,23.25,22.91
+wheat,1,naive,2023-12,24.25,23.25
+wheat,1,naive,2024-01,29.25,24.25
+wheat,1,naive,2024-02,29.15,29.25
+wheat,1,naive,2024-03,27.68,29.15
+wheat,1,naive,2024-04,27.28,27.68
+wheat,1,naive,2024-05,27.19,27.28
+wheat,1,naive,2024-06,26.55,27.19
+wheat,1,naive,2024-07,26.59,26.55
+wheat,1,naive,2024-08,26.42,26.59
+wheat,1,naive,2024-09,26.25,26.42
+wheat,1,naive,2024-10,26.37,26.25
+wheat,1,naive,2024-11,26.42,26.37
+wheat,1,naive,2024-12,26.25,26.42
+wheat,1,naive,2025-01,26.62,26.25
+wheat,1,naive,2025-02,26.65,26.62
+wheat,1,naive,2025-03,26.81,26.65
+wheat,1,naive,2025-04,26.72,26.81
+wheat,1,naive,2025-05,27.04,26.72
+wheat,1,naive,2025-06,27.12,27.04
+wheat,1,naive,2025-07,27.21,27.12
+wheat,1,naive,2025-08,27.38,27.21
+wheat,1,naive,2025-09,27.5,27.38
+wheat,1,naive,2025-10,27.68,27.5
+wheat,1,naive,2025-11,27.64,27.68
+wheat,1,naive,2025-12,27.63,27.64
+wheat,1,naive,2026-01,26.81,27.63
+wheat,1,naive,2026-02,27.41,26.81
+wheat,1,naive,2026-03,27.99,27.41
+wheat,1,naive,2026-04,28.51,27.99
+wheat,1,naive,2026-05,28.66,28.51
+wheat,1,naive,2026-06,29.11,28.66
+wheat,1,naive,2026-07,29.44,29.11
+wheat,1,naive,2026-08,29.58,29.44
+wheat,1,naive,2026-09,29.64,29.58
+wheat,1,knn_regression,2023-09,22.49,22.344
+wheat,1,knn_regression,2023-10,22.91,22.406
+wheat,1,knn_regression,2023-11,23.25,22.568
+wheat,1,knn_regression,2023-12,24.25,22.815
+wheat,1,knn_regression,2024-01,29.25,23.257
+wheat,1,knn_regression,2024-02,29.15,24.743
+wheat,1,knn_regression,2024-03,27.68,26.341
+wheat,1,knn_regression,2024-04,27.28,27.035
+wheat,1,knn_regression,2024-05,27.19,27.482
+wheat,1,knn_regression,2024-06,26.55,27.681
+wheat,1,knn_regression,2024-07,26.59,27.049
+wheat,1,knn_regression,2024-08,26.42,26.779
+wheat,1,knn_regression,2024-09,26.25,26.615
+wheat,1,knn_regression,2024-10,26.37,26.392
+wheat,1,knn_regression,2024-11,26.42,26.37
+wheat,1,knn_regression,2024-12,26.25,26.381
+wheat,1,knn_regression,2025-01,26.62,26.333
+wheat,1,knn_regression,2025-02,26.65,26.377
+wheat,1,knn_regression,2025-03,26.81,26.424
+wheat,1,knn_regression,2025-04,26.72,26.483
+wheat,1,knn_regression,2025-05,27.04,26.599
+wheat,1,knn_regression,2025-06,27.12,26.703
+wheat,1,knn_regression,2025-07,27.21,26.91
+wheat,1,knn_regression,2025-08,27.38,26.963
+wheat,1,knn_regression,2025-09,27.5,27.106
+wheat,1,knn_regression,2025-10,27.68,27.248
+wheat,1,knn_regression,2025-11,27.64,27.361
+wheat,1,knn_regression,2025-12,27.63,27.445
+wheat,1,knn_regression,2026-01,26.81,27.483
+wheat,1,knn_regression,2026-02,27.41,26.971
+wheat,1,knn_regression,2026-03,27.99,27.294
+wheat,1,knn_regression,2026-04,28.51,27.575
+wheat,1,knn_regression,2026-05,28.66,27.653
+wheat,1,knn_regression,2026-06,29.11,27.759
+wheat,1,knn_regression,2026-07,29.44,28.224
+wheat,1,knn_regression,2026-08,29.58,28.723
+wheat,1,knn_regression,2026-09,29.64,29.107
+wheat,1,decision_tree_regression,2023-09,22.49,22.337
+wheat,1,decision_tree_regression,2023-10,22.91,22.443
+wheat,1,decision_tree_regression,2023-11,23.25,22.56
+wheat,1,decision_tree_regression,2023-12,24.25,23.08
+wheat,1,decision_tree_regression,2024-01,29.25,23.75
+wheat,1,decision_tree_regression,2024-02,29.15,26.75
+wheat,1,decision_tree_regression,2024-03,27.68,29.2
+wheat,1,decision_tree_regression,2024-04,27.28,28.693
+wheat,1,decision_tree_regression,2024-05,27.19,27.48
+wheat,1,decision_tree_regression,2024-06,26.55,27.383
+wheat,1,decision_tree_regression,2024-07,26.59,26.87
+wheat,1,decision_tree_regression,2024-08,26.42,26.57
+wheat,1,decision_tree_regression,2024-09,26.25,26.52
+wheat,1,decision_tree_regression,2024-10,26.37,26.452
+wheat,1,decision_tree_regression,2024-11,26.42,26.436
+wheat,1,decision_tree_regression,2024-12,26.25,26.433
+wheat,1,decision_tree_regression,2025-01,26.62,26.407
+wheat,1,decision_tree_regression,2025-02,26.65,26.434
+wheat,1,decision_tree_regression,2025-03,26.81,26.458
+wheat,1,decision_tree_regression,2025-04,26.72,26.493
+wheat,1,decision_tree_regression,2025-05,27.04,26.514
+wheat,1,decision_tree_regression,2025-06,27.12,26.558
+wheat,1,decision_tree_regression,2025-07,27.21,26.601
+wheat,1,decision_tree_regression,2025-08,27.38,27.067
+wheat,1,decision_tree_regression,2025-09,27.5,27.098
+wheat,1,decision_tree_regression,2025-10,27.68,27.135
+wheat,1,decision_tree_regression,2025-11,27.64,27.452
+wheat,1,decision_tree_regression,2025-12,27.63,27.479
+wheat,1,decision_tree_regression,2026-01,26.81,27.498
+wheat,1,decision_tree_regression,2026-02,27.41,26.644
+wheat,1,decision_tree_regression,2026-03,27.99,27.256
+wheat,1,decision_tree_regression,2026-04,28.51,27.302
+wheat,1,decision_tree_regression,2026-05,28.66,27.572
+wheat,1,decision_tree_regression,2026-06,29.11,27.662
+wheat,1,decision_tree_regression,2026-07,29.44,28.885
+wheat,1,decision_tree_regression,2026-08,29.58,29.275
+wheat,1,decision_tree_regression,2026-09,29.64,29.377
+wheat,3,naive,2023-09,23.25,22.48
+wheat,3,naive,2023-10,24.25,22.49
+wheat,3,naive,2023-11,29.25,22.91
+wheat,3,naive,2023-12,29.15,23.25
+wheat,3,naive,2024-01,27.68,24.25
+wheat,3,naive,2024-02,27.28,29.25
+wheat,3,naive,2024-03,27.19,29.15
+wheat,3,naive,2024-04,26.55,27.68
+wheat,3,naive,2024-05,26.59,27.28
+wheat,3,naive,2024-06,26.42,27.19
+wheat,3,naive,2024-07,26.25,26.55
+wheat,3,naive,2024-08,26.37,26.59
+wheat,3,naive,2024-09,26.42,26.42
+wheat,3,naive,2024-10,26.25,26.25
+wheat,3,naive,2024-11,26.62,26.37
+wheat,3,naive,2024-12,26.65,26.42
+wheat,3,naive,2025-01,26.81,26.25
+wheat,3,naive,2025-02,26.72,26.62
+wheat,3,naive,2025-03,27.04,26.65
+wheat,3,naive,2025-04,27.12,26.81
+wheat,3,naive,2025-05,27.21,26.72
+wheat,3,naive,2025-06,27.38,27.04
+wheat,3,naive,2025-07,27.5,27.12
+wheat,3,naive,2025-08,27.68,27.21
+wheat,3,naive,2025-09,27.64,27.38
+wheat,3,naive,2025-10,27.63,27.5
+wheat,3,naive,2025-11,26.81,27.68
+wheat,3,naive,2025-12,27.41,27.64
+wheat,3,naive,2026-01,27.99,27.63
+wheat,3,naive,2026-02,28.51,26.81
+wheat,3,naive,2026-03,28.66,27.41
+wheat,3,naive,2026-04,29.11,27.99
+wheat,3,naive,2026-05,29.44,28.51
+wheat,3,naive,2026-06,29.58,28.66
+wheat,3,naive,2026-07,29.64,29.11
+wheat,3,knn_regression,2023-09,23.25,22.317
+wheat,3,knn_regression,2023-10,24.25,22.391
+wheat,3,knn_regression,2023-11,29.25,22.56
+wheat,3,knn_regression,2023-12,29.15,22.771
+wheat,3,knn_regression,2024-01,27.68,23.157
+wheat,3,knn_regression,2024-02,27.28,24.577
+wheat,3,knn_regression,2024-03,27.19,25.98
+wheat,3,knn_regression,2024-04,26.55,27.041
+wheat,3,knn_regression,2024-05,26.59,27.597
+wheat,3,knn_regression,2024-06,26.42,27.741
+wheat,3,knn_regression,2024-07,26.25,27.194
+wheat,3,knn_regression,2024-08,26.37,26.814
+wheat,3,knn_regression,2024-09,26.42,26.627
+wheat,3,knn_regression,2024-10,26.25,26.413
+wheat,3,knn_regression,2024-11,26.62,26.362
+wheat,3,knn_regression,2024-12,26.65,26.378
+wheat,3,knn_regression,2025-01,26.81,26.295
+wheat,3,knn_regression,2025-02,26.72,26.381
+wheat,3,knn_regression,2025-03,27.04,26.418
+wheat,3,knn_regression,2025-04,27.12,26.394
+wheat,3,knn_regression,2025-05,27.21,26.473
+wheat,3,knn_regression,2025-06,27.38,26.609
+wheat,3,knn_regression,2025-07,27.5,26.769
+wheat,3,knn_regression,2025-08,27.68,26.858
+wheat,3,knn_regression,2025-09,27.64,26.944
+wheat,3,knn_regression,2025-10,27.63,26.939
+wheat,3,knn_regression,2025-11,26.81,26.81
+wheat,3,knn_regression,2025-12,27.41,27.183
+wheat,3,knn_regression,2026-01,27.99,27.377
+wheat,3,knn_regression,2026-02,28.51,27.087
+wheat,3,knn_regression,2026-03,28.66,27.444
+wheat,3,knn_regression,2026-04,29.11,27.129
+wheat,3,knn_regression,2026-05,29.44,27.105
+wheat,3,knn_regression,2026-06,29.58,27.118
+wheat,3,knn_regression,2026-07,29.64,27.541
+wheat,3,decision_tree_regression,2023-09,23.25,22.337
+wheat,3,decision_tree_regression,2023-10,24.25,22.443
+wheat,3,decision_tree_regression,2023-11,29.25,22.56
+wheat,3,decision_tree_regression,2023-12,29.15,23.08
+wheat,3,decision_tree_regression,2024-01,27.68,23.75
+wheat,3,decision_tree_regression,2024-02,27.28,26.75
+wheat,3,decision_tree_regression,2024-03,27.19,29.2
+wheat,3,decision_tree_regression,2024-04,26.55,28.693
+wheat,3,decision_tree_regression,2024-05,26.59,27.48
+wheat,3,decision_tree_regression,2024-06,26.42,27.383
+wheat,3,decision_tree_regression,2024-07,26.25,26.87
+wheat,3,decision_tree_regression,2024-08,26.37,26.57
+wheat,3,decision_tree_regression,2024-09,26.42,26.52
+wheat,3,decision_tree_regression,2024-10,26.25,26.452
+wheat,3,decision_tree_regression,2024-11,26.62,26.436
+wheat,3,decision_tree_regression,2024-12,26.65,26.433
+wheat,3,decision_tree_regression,2025-01,26.81,26.407
+wheat,3,decision_tree_regression,2025-02,26.72,26.434
+wheat,3,decision_tree_regression,2025-03,27.04,26.458
+wheat,3,decision_tree_regression,2025-04,27.12,26.493
+wheat,3,decision_tree_regression,2025-05,27.21,26.514
+wheat,3,decision_tree_regression,2025-06,27.38,26.558
+wheat,3,decision_tree_regression,2025-07,27.5,26.601
+wheat,3,decision_tree_regression,2025-08,27.68,27.067
+wheat,3,decision_tree_regression,2025-09,27.64,27.098
+wheat,3,decision_tree_regression,2025-10,27.63,27.135
+wheat,3,decision_tree_regression,2025-11,26.81,27.452
+wheat,3,decision_tree_regression,2025-12,27.41,27.479
+wheat,3,decision_tree_regression,2026-01,27.99,27.498
+wheat,3,decision_tree_regression,2026-02,28.51,26.644
+wheat,3,decision_tree_regression,2026-03,28.66,27.256
+wheat,3,decision_tree_regression,2026-04,29.11,27.302
+wheat,3,decision_tree_regression,2026-05,29.44,27.572
+wheat,3,decision_tree_regression,2026-06,29.58,27.662
+wheat,3,decision_tree_regression,2026-07,29.64,28.885
+wheat flour,1,naive,2017-12,6.93,6.93
+wheat flour,1,naive,2018-01,6.93,6.93
+wheat flour,1,naive,2018-02,6.93,6.93
+wheat flour,1,naive,2018-03,6.93,6.93
+wheat flour,1,naive,2018-04,6.93,6.93
+wheat flour,1,naive,2018-05,6.93,6.93
+wheat flour,1,naive,2018-06,6.93,6.93
+wheat flour,1,naive,2018-07,6.93,6.93
+wheat flour,1,naive,2018-08,7.33,6.93
+wheat flour,1,naive,2018-09,7.16,7.33
+wheat flour,1,naive,2018-10,7.32,7.16
+wheat flour,1,naive,2018-11,7.36,7.32
+wheat flour,1,naive,2018-12,7.4,7.36
+wheat flour,1,naive,2019-01,7.51,7.4
+wheat flour,1,naive,2019-02,7.58,7.51
+wheat flour,1,naive,2019-03,7.66,7.58
+wheat flour,1,naive,2019-04,7.78,7.66
+wheat flour,1,naive,2019-05,7.82,7.78
+wheat flour,1,naive,2019-06,7.67,7.82
+wheat flour,1,naive,2019-07,7.67,7.67
+wheat flour,1,naive,2019-08,7.67,7.67
+wheat flour,1,naive,2019-09,7.67,7.67
+wheat flour,1,naive,2019-10,6.67,7.67
+wheat flour,1,naive,2019-11,6.67,6.67
+wheat flour,1,naive,2019-12,6.67,6.67
+wheat flour,1,naive,2020-01,6.67,6.67
+wheat flour,1,naive,2020-02,6.67,6.67
+wheat flour,1,naive,2020-03,6.67,6.67
+wheat flour,1,naive,2020-04,6.67,6.67
+wheat flour,1,naive,2020-05,6.61,6.67
+wheat flour,1,naive,2020-06,6.54,6.61
+wheat flour,1,naive,2020-07,6.66,6.54
+wheat flour,1,naive,2020-08,6.6,6.66
+wheat flour,1,naive,2020-09,6.59,6.6
+wheat flour,1,naive,2020-10,6.62,6.59
+wheat flour,1,naive,2020-11,6.71,6.62
+wheat flour,1,naive,2020-12,6.71,6.71
+wheat flour,1,naive,2021-01,7.6,6.71
+wheat flour,1,naive,2021-02,7.66,7.6
+wheat flour,1,naive,2021-03,7.66,7.66
+wheat flour,1,naive,2021-04,7.66,7.66
+wheat flour,1,naive,2021-05,7.64,7.66
+wheat flour,1,naive,2021-06,7.66,7.64
+wheat flour,1,naive,2021-07,7.75,7.66
+wheat flour,1,naive,2021-08,7.82,7.75
+wheat flour,1,naive,2021-09,7.95,7.82
+wheat flour,1,naive,2021-10,8.53,7.95
+wheat flour,1,naive,2021-11,8.63,8.53
+wheat flour,1,naive,2021-12,8.77,8.63
+wheat flour,1,naive,2022-01,8.81,8.77
+wheat flour,1,naive,2022-02,10.52,8.81
+wheat flour,1,naive,2022-03,11.07,10.52
+wheat flour,1,naive,2022-04,11.43,11.07
+wheat flour,1,naive,2022-05,11.69,11.43
+wheat flour,1,naive,2022-06,11.82,11.69
+wheat flour,1,naive,2022-07,12.2,11.82
+wheat flour,1,naive,2022-08,12.91,12.2
+wheat flour,1,naive,2022-09,13.21,12.91
+wheat flour,1,naive,2022-10,14.77,13.21
+wheat flour,1,naive,2022-11,16.84,14.77
+wheat flour,1,naive,2022-12,18.3,16.84
+wheat flour,1,naive,2023-01,18.54,18.3
+wheat flour,1,naive,2023-02,18.83,18.54
+wheat flour,1,naive,2023-03,19.21,18.83
+wheat flour,1,naive,2023-04,19.43,19.21
+wheat flour,1,naive,2023-05,19.43,19.43
+wheat flour,1,naive,2023-06,19.46,19.43
+wheat flour,1,naive,2023-07,19.7,19.46
+wheat flour,1,naive,2023-08,19.44,19.7
+wheat flour,1,naive,2023-09,25.88,19.44
+wheat flour,1,naive,2023-10,19.61,25.88
+wheat flour,1,naive,2023-11,19.92,19.61
+wheat flour,1,naive,2023-12,21.24,19.92
+wheat flour,1,naive,2024-01,26.23,21.24
+wheat flour,1,naive,2024-02,26.65,26.23
+wheat flour,1,naive,2024-03,23.71,26.65
+wheat flour,1,naive,2024-04,22.74,23.71
+wheat flour,1,naive,2024-05,22.09,22.74
+wheat flour,1,naive,2024-06,21.69,22.09
+wheat flour,1,naive,2024-07,21.89,21.69
+wheat flour,1,naive,2024-08,21.69,21.89
+wheat flour,1,naive,2024-09,21.9,21.69
+wheat flour,1,naive,2024-10,21.67,21.9
+wheat flour,1,naive,2024-11,21.96,21.67
+wheat flour,1,naive,2024-12,22.17,21.96
+wheat flour,1,naive,2025-01,22.13,22.17
+wheat flour,1,naive,2025-02,22.24,22.13
+wheat flour,1,naive,2025-03,22.23,22.24
+wheat flour,1,naive,2025-04,22.29,22.23
+wheat flour,1,naive,2025-05,22.32,22.29
+wheat flour,1,naive,2025-06,22.4,22.32
+wheat flour,1,naive,2025-07,22.39,22.4
+wheat flour,1,naive,2025-08,22.55,22.39
+wheat flour,1,naive,2025-09,22.62,22.55
+wheat flour,1,naive,2025-10,22.79,22.62
+wheat flour,1,naive,2025-11,22.48,22.79
+wheat flour,1,naive,2025-12,22.42,22.48
+wheat flour,1,naive,2026-01,22.52,22.42
+wheat flour,1,naive,2026-02,22.8,22.52
+wheat flour,1,naive,2026-03,23.23,22.8
+wheat flour,1,naive,2026-04,23.29,23.23
+wheat flour,1,naive,2026-05,23.56,23.29
+wheat flour,1,naive,2026-06,23.59,23.56
+wheat flour,1,naive,2026-07,23.66,23.59
+wheat flour,1,naive,2026-08,23.91,23.66
+wheat flour,1,naive,2026-09,24.18,23.91
+wheat flour,1,knn_regression,2017-12,6.93,6.93
+wheat flour,1,knn_regression,2018-01,6.93,6.93
+wheat flour,1,knn_regression,2018-02,6.93,6.93
+wheat flour,1,knn_regression,2018-03,6.93,6.93
+wheat flour,1,knn_regression,2018-04,6.93,6.93
+wheat flour,1,knn_regression,2018-05,6.93,6.93
+wheat flour,1,knn_regression,2018-06,6.93,6.93
+wheat flour,1,knn_regression,2018-07,6.93,6.93
+wheat flour,1,knn_regression,2018-08,7.33,6.93
+wheat flour,1,knn_regression,2018-09,7.16,6.93
+wheat flour,1,knn_regression,2018-10,7.32,6.978
+wheat flour,1,knn_regression,2018-11,7.36,7.074
+wheat flour,1,knn_regression,2018-12,7.4,7.209
+wheat flour,1,knn_regression,2019-01,7.51,7.311
+wheat flour,1,knn_regression,2019-02,7.58,7.414
+wheat flour,1,knn_regression,2019-03,7.66,7.487
+wheat flour,1,knn_regression,2019-04,7.78,7.557
+wheat flour,1,knn_regression,2019-05,7.82,7.654
+wheat flour,1,knn_regression,2019-06,7.67,7.732
+wheat flour,1,knn_regression,2019-07,7.67,7.715
+wheat flour,1,knn_regression,2019-08,7.67,7.715
+wheat flour,1,knn_regression,2019-09,7.67,7.725
+wheat flour,1,knn_regression,2019-10,6.67,7.67
+wheat flour,1,knn_regression,2019-11,6.67,7.435
+wheat flour,1,knn_regression,2019-12,6.67,6.93
+wheat flour,1,knn_regression,2020-01,6.67,6.93
+wheat flour,1,knn_regression,2020-02,6.67,6.67
+wheat flour,1,knn_regression,2020-03,6.67,6.67
+wheat flour,1,knn_regression,2020-04,6.67,6.67
+wheat flour,1,knn_regression,2020-05,6.61,6.67
+wheat flour,1,knn_regression,2020-06,6.54,6.658
+wheat flour,1,knn_regression,2020-07,6.66,6.623
+wheat flour,1,knn_regression,2020-08,6.6,6.658
+wheat flour,1,knn_regression,2020-09,6.59,6.641
+wheat flour,1,knn_regression,2020-10,6.62,6.618
+wheat flour,1,knn_regression,2020-11,6.71,6.603
+wheat flour,1,knn_regression,2020-12,6.71,6.664
+wheat flour,1,knn_regression,2021-01,7.6,6.658
+wheat flour,1,knn_regression,2021-02,7.66,7.001
+wheat flour,1,knn_regression,2021-03,7.66,7.487
+wheat flour,1,knn_regression,2021-04,7.66,7.43
+wheat flour,1,knn_regression,2021-05,7.64,7.279
+wheat flour,1,knn_regression,2021-06,7.66,7.437
+wheat flour,1,knn_regression,2021-07,7.75,7.471
+wheat flour,1,knn_regression,2021-08,7.82,7.521
+wheat flour,1,knn_regression,2021-09,7.95,7.615
+wheat flour,1,knn_regression,2021-10,8.53,7.789
+wheat flour,1,knn_regression,2021-11,8.63,7.993
+wheat flour,1,knn_regression,2021-12,8.77,8.185
+wheat flour,1,knn_regression,2022-01,8.81,8.398
+wheat flour,1,knn_regression,2022-02,10.52,8.694
+wheat flour,1,knn_regression,2022-03,11.07,9.147
+wheat flour,1,knn_regression,2022-04,11.43,9.8
+wheat flour,1,knn_regression,2022-05,11.69,10.446
+wheat flour,1,knn_regression,2022-06,11.82,11.241
+wheat flour,1,knn_regression,2022-07,12.2,11.64
+wheat flour,1,knn_regression,2022-08,12.91,11.919
+wheat flour,1,knn_regression,2022-09,13.21,12.265
+wheat flour,1,knn_regression,2022-10,14.77,12.628
+wheat flour,1,knn_regression,2022-11,16.84,13.306
+wheat flour,1,knn_regression,2022-12,18.3,14.539
+wheat flour,1,knn_regression,2023-01,18.54,16.027
+wheat flour,1,knn_regression,2023-02,18.83,17.2
+wheat flour,1,knn_regression,2023-03,19.21,18.214
+wheat flour,1,knn_regression,2023-04,19.43,18.952
+wheat flour,1,knn_regression,2023-05,19.43,19.21
+wheat flour,1,knn_regression,2023-06,19.46,19.313
+wheat flour,1,knn_regression,2023-07,19.7,19.404
+wheat flour,1,knn_regression,2023-08,19.44,19.539
+wheat flour,1,knn_regression,2023-09,25.88,19.528
+wheat flour,1,knn_regression,2023-10,19.61,20.773
+wheat flour,1,knn_regression,2023-11,19.92,20.835
+wheat flour,1,knn_regression,2023-12,21.24,20.819
+wheat flour,1,knn_regression,2024-01,26.23,20.802
+wheat flour,1,knn_regression,2024-02,26.65,21.465
+wheat flour,1,knn_regression,2024-03,23.71,22.737
+wheat flour,1,knn_regression,2024-04,22.74,23.417
+wheat flour,1,knn_regression,2024-05,22.09,23.575
+wheat flour,1,knn_regression,2024-06,21.69,23.471
+wheat flour,1,knn_regression,2024-07,21.89,22.88
+wheat flour,1,knn_regression,2024-08,21.69,22.532
+wheat flour,1,knn_regression,2024-09,21.9,22.395
+wheat flour,1,knn_regression,2024-10,21.67,21.931
+wheat flour,1,knn_regression,2024-11,21.96,21.878
+wheat flour,1,knn_regression,2024-12,22.17,21.73
+wheat flour,1,knn_regression,2025-01,22.13,21.887
+wheat flour,1,knn_regression,2025-02,22.24,21.934
+wheat flour,1,knn_regression,2025-03,22.23,22.041
+wheat flour,1,knn_regression,2025-04,22.29,22.172
+wheat flour,1,knn_regression,2025-05,22.32,22.21
+wheat flour,1,knn_regression,2025-06,22.4,22.282
+wheat flour,1,knn_regression,2025-07,22.39,22.325
+wheat flour,1,knn_regression,2025-08,22.55,22.353
+wheat flour,1,knn_regression,2025-09,22.62,22.416
+wheat flour,1,knn_regression,2025-10,22.79,22.496
+wheat flour,1,knn_regression,2025-11,22.48,22.605
+wheat flour,1,knn_regression,2025-12,22.42,22.58
+wheat flour,1,knn_regression,2026-01,22.52,22.566
+wheat flour,1,knn_regression,2026-02,22.8,22.596
+wheat flour,1,knn_regression,2026-03,23.23,22.644
+wheat flour,1,knn_regression,2026-04,23.29,22.727
+wheat flour,1,knn_regression,2026-05,23.56,22.897
+wheat flour,1,knn_regression,2026-06,23.59,23.135
+wheat flour,1,knn_regression,2026-07,23.66,23.337
+wheat flour,1,knn_regression,2026-08,23.91,23.507
+wheat flour,1,knn_regression,2026-09,24.18,23.715
+wheat flour,1,decision_tree_regression,2017-12,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-01,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-02,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-03,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-04,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-05,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-06,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-07,6.93,6.93
+wheat flour,1,decision_tree_regression,2018-08,7.33,6.93
+wheat flour,1,decision_tree_regression,2018-09,7.16,6.952
+wheat flour,1,decision_tree_regression,2018-10,7.32,6.963
+wheat flour,1,decision_tree_regression,2018-11,7.36,7.24
+wheat flour,1,decision_tree_regression,2018-12,7.4,7.28
+wheat flour,1,decision_tree_regression,2019-01,7.51,7.38
+wheat flour,1,decision_tree_regression,2019-02,7.58,7.423
+wheat flour,1,decision_tree_regression,2019-03,7.66,7.545
+wheat flour,1,decision_tree_regression,2019-04,7.78,7.583
+wheat flour,1,decision_tree_regression,2019-05,7.82,7.673
+wheat flour,1,decision_tree_regression,2019-06,7.67,7.8
+wheat flour,1,decision_tree_regression,2019-07,7.67,7.757
+wheat flour,1,decision_tree_regression,2019-08,7.67,7.735
+wheat flour,1,decision_tree_regression,2019-09,7.67,7.722
+wheat flour,1,decision_tree_regression,2019-10,6.67,7.713
+wheat flour,1,decision_tree_regression,2019-11,6.67,7.439
+wheat flour,1,decision_tree_regression,2019-12,6.67,6.51
+wheat flour,1,decision_tree_regression,2020-01,6.67,6.67
+wheat flour,1,decision_tree_regression,2020-02,6.67,6.67
+wheat flour,1,decision_tree_regression,2020-03,6.67,6.67
+wheat flour,1,decision_tree_regression,2020-04,6.67,6.67
+wheat flour,1,decision_tree_regression,2020-05,6.61,6.67
+wheat flour,1,decision_tree_regression,2020-06,6.54,6.661
+wheat flour,1,decision_tree_regression,2020-07,6.66,6.467
+wheat flour,1,decision_tree_regression,2020-08,6.6,6.648
+wheat flour,1,decision_tree_regression,2020-09,6.59,6.643
+wheat flour,1,decision_tree_regression,2020-10,6.62,6.638
+wheat flour,1,decision_tree_regression,2020-11,6.71,6.637
+wheat flour,1,decision_tree_regression,2020-12,6.71,6.642
+wheat flour,1,decision_tree_regression,2021-01,7.6,6.647
+wheat flour,1,decision_tree_regression,2021-02,7.66,7.24
+wheat flour,1,decision_tree_regression,2021-03,7.66,7.669
+wheat flour,1,decision_tree_regression,2021-04,7.66,7.668
+wheat flour,1,decision_tree_regression,2021-05,7.64,7.667
+wheat flour,1,decision_tree_regression,2021-06,7.66,7.664
+wheat flour,1,decision_tree_regression,2021-07,7.75,7.664
+wheat flour,1,decision_tree_regression,2021-08,7.82,7.671
+wheat flour,1,decision_tree_regression,2021-09,7.95,7.682
+wheat flour,1,decision_tree_regression,2021-10,8.53,7.42
+wheat flour,1,decision_tree_regression,2021-11,8.63,8.1
+wheat flour,1,decision_tree_regression,2021-12,8.77,8.58
+wheat flour,1,decision_tree_regression,2022-01,8.81,8.643
+wheat flour,1,decision_tree_regression,2022-02,10.52,8.79
+wheat flour,1,decision_tree_regression,2022-03,11.07,9.665
+wheat flour,1,decision_tree_regression,2022-04,11.43,10.795
+wheat flour,1,decision_tree_regression,2022-05,11.69,11.007
+wheat flour,1,decision_tree_regression,2022-06,11.82,11.56
+wheat flour,1,decision_tree_regression,2022-07,12.2,11.647
+wheat flour,1,decision_tree_regression,2022-08,12.91,12.01
+wheat flour,1,decision_tree_regression,2022-09,13.21,12.555
+wheat flour,1,decision_tree_regression,2022-10,14.77,12.773
+wheat flour,1,decision_tree_regression,2022-11,16.84,13.63
+wheat flour,1,decision_tree_regression,2022-12,18.3,15.805
+wheat flour,1,decision_tree_regression,2023-01,18.54,16.637
+wheat flour,1,decision_tree_regression,2023-02,18.83,18.42
+wheat flour,1,decision_tree_regression,2023-03,19.21,18.685
+wheat flour,1,decision_tree_regression,2023-04,19.43,18.86
+wheat flour,1,decision_tree_regression,2023-05,19.43,19.32
+wheat flour,1,decision_tree_regression,2023-06,19.46,19.357
+wheat flour,1,decision_tree_regression,2023-07,19.7,19.382
+wheat flour,1,decision_tree_regression,2023-08,19.44,19.446
+wheat flour,1,decision_tree_regression,2023-09,25.88,19.445
+wheat flour,1,decision_tree_regression,2023-10,19.61,19.446
+wheat flour,1,decision_tree_regression,2023-11,19.92,19.445
+wheat flour,1,decision_tree_regression,2023-12,21.24,22.9
+wheat flour,1,decision_tree_regression,2024-01,26.23,22.347
+wheat flour,1,decision_tree_regression,2024-02,26.65,23.735
+wheat flour,1,decision_tree_regression,2024-03,23.71,26.44
+wheat flour,1,decision_tree_regression,2024-04,22.74,21.815
+wheat flour,1,decision_tree_regression,2024-05,22.09,22.123
+wheat flour,1,decision_tree_regression,2024-06,21.69,21.005
+wheat flour,1,decision_tree_regression,2024-07,21.89,20.805
+wheat flour,1,decision_tree_regression,2024-08,21.69,21.398
+wheat flour,1,decision_tree_regression,2024-09,21.9,21.456
+wheat flour,1,decision_tree_regression,2024-10,21.67,21.53
+wheat flour,1,decision_tree_regression,2024-11,21.96,21.55
+wheat flour,1,decision_tree_regression,2024-12,22.17,21.601
+wheat flour,1,decision_tree_regression,2025-01,22.13,21.664
+wheat flour,1,decision_tree_regression,2025-02,22.24,21.711
+wheat flour,1,decision_tree_regression,2025-03,22.23,21.759
+wheat flour,1,decision_tree_regression,2025-04,22.29,21.798
+wheat flour,1,decision_tree_regression,2025-05,22.32,21.836
+wheat flour,1,decision_tree_regression,2025-06,22.4,21.871
+wheat flour,1,decision_tree_regression,2025-07,22.39,21.906
+wheat flour,1,decision_tree_regression,2025-08,22.55,22.454
+wheat flour,1,decision_tree_regression,2025-09,22.62,22.463
+wheat flour,1,decision_tree_regression,2025-10,22.79,22.476
+wheat flour,1,decision_tree_regression,2025-11,22.48,22.5
+wheat flour,1,decision_tree_regression,2025-12,22.42,22.499
+wheat flour,1,decision_tree_regression,2026-01,22.52,22.493
+wheat flour,1,decision_tree_regression,2026-02,22.8,22.495
+wheat flour,1,decision_tree_regression,2026-03,23.23,22.513
+wheat flour,1,decision_tree_regression,2026-04,23.29,22.553
+wheat flour,1,decision_tree_regression,2026-05,23.56,22.592
+wheat flour,1,decision_tree_regression,2026-06,23.59,22.64
+wheat flour,1,decision_tree_regression,2026-07,23.66,23.353
+wheat flour,1,decision_tree_regression,2026-08,23.91,23.397
+wheat flour,1,decision_tree_regression,2026-09,24.18,23.461
+wheat flour,3,naive,2017-12,6.93,6.93
+wheat flour,3,naive,2018-01,6.93,6.93
+wheat flour,3,naive,2018-02,6.93,6.93
+wheat flour,3,naive,2018-03,6.93,6.93
+wheat flour,3,naive,2018-04,6.93,6.93
+wheat flour,3,naive,2018-05,6.93,6.93
+wheat flour,3,naive,2018-06,7.33,6.93
+wheat flour,3,naive,2018-07,7.16,6.93
+wheat flour,3,naive,2018-08,7.32,6.93
+wheat flour,3,naive,2018-09,7.36,7.33
+wheat flour,3,naive,2018-10,7.4,7.16
+wheat flour,3,naive,2018-11,7.51,7.32
+wheat flour,3,naive,2018-12,7.58,7.36
+wheat flour,3,naive,2019-01,7.66,7.4
+wheat flour,3,naive,2019-02,7.78,7.51
+wheat flour,3,naive,2019-03,7.82,7.58
+wheat flour,3,naive,2019-04,7.67,7.66
+wheat flour,3,naive,2019-05,7.67,7.78
+wheat flour,3,naive,2019-06,7.67,7.82
+wheat flour,3,naive,2019-07,7.67,7.67
+wheat flour,3,naive,2019-08,6.67,7.67
+wheat flour,3,naive,2019-09,6.67,7.67
+wheat flour,3,naive,2019-10,6.67,7.67
+wheat flour,3,naive,2019-11,6.67,6.67
+wheat flour,3,naive,2019-12,6.67,6.67
+wheat flour,3,naive,2020-01,6.67,6.67
+wheat flour,3,naive,2020-02,6.67,6.67
+wheat flour,3,naive,2020-03,6.61,6.67
+wheat flour,3,naive,2020-04,6.54,6.67
+wheat flour,3,naive,2020-05,6.66,6.67
+wheat flour,3,naive,2020-06,6.6,6.61
+wheat flour,3,naive,2020-07,6.59,6.54
+wheat flour,3,naive,2020-08,6.62,6.66
+wheat flour,3,naive,2020-09,6.71,6.6
+wheat flour,3,naive,2020-10,6.71,6.59
+wheat flour,3,naive,2020-11,7.6,6.62
+wheat flour,3,naive,2020-12,7.66,6.71
+wheat flour,3,naive,2021-01,7.66,6.71
+wheat flour,3,naive,2021-02,7.66,7.6
+wheat flour,3,naive,2021-03,7.64,7.66
+wheat flour,3,naive,2021-04,7.66,7.66
+wheat flour,3,naive,2021-05,7.75,7.66
+wheat flour,3,naive,2021-06,7.82,7.64
+wheat flour,3,naive,2021-07,7.95,7.66
+wheat flour,3,naive,2021-08,8.53,7.75
+wheat flour,3,naive,2021-09,8.63,7.82
+wheat flour,3,naive,2021-10,8.77,7.95
+wheat flour,3,naive,2021-11,8.81,8.53
+wheat flour,3,naive,2021-12,10.52,8.63
+wheat flour,3,naive,2022-01,11.07,8.77
+wheat flour,3,naive,2022-02,11.43,8.81
+wheat flour,3,naive,2022-03,11.69,10.52
+wheat flour,3,naive,2022-04,11.82,11.07
+wheat flour,3,naive,2022-05,12.2,11.43
+wheat flour,3,naive,2022-06,12.91,11.69
+wheat flour,3,naive,2022-07,13.21,11.82
+wheat flour,3,naive,2022-08,14.77,12.2
+wheat flour,3,naive,2022-09,16.84,12.91
+wheat flour,3,naive,2022-10,18.3,13.21
+wheat flour,3,naive,2022-11,18.54,14.77
+wheat flour,3,naive,2022-12,18.83,16.84
+wheat flour,3,naive,2023-01,19.21,18.3
+wheat flour,3,naive,2023-02,19.43,18.54
+wheat flour,3,naive,2023-03,19.43,18.83
+wheat flour,3,naive,2023-04,19.46,19.21
+wheat flour,3,naive,2023-05,19.7,19.43
+wheat flour,3,naive,2023-06,19.44,19.43
+wheat flour,3,naive,2023-07,25.88,19.46
+wheat flour,3,naive,2023-08,19.61,19.7
+wheat flour,3,naive,2023-09,19.92,19.44
+wheat flour,3,naive,2023-10,21.24,25.88
+wheat flour,3,naive,2023-11,26.23,19.61
+wheat flour,3,naive,2023-12,26.65,19.92
+wheat flour,3,naive,2024-01,23.71,21.24
+wheat flour,3,naive,2024-02,22.74,26.23
+wheat flour,3,naive,2024-03,22.09,26.65
+wheat flour,3,naive,2024-04,21.69,23.71
+wheat flour,3,naive,2024-05,21.89,22.74
+wheat flour,3,naive,2024-06,21.69,22.09
+wheat flour,3,naive,2024-07,21.9,21.69
+wheat flour,3,naive,2024-08,21.67,21.89
+wheat flour,3,naive,2024-09,21.96,21.69
+wheat flour,3,naive,2024-10,22.17,21.9
+wheat flour,3,naive,2024-11,22.13,21.67
+wheat flour,3,naive,2024-12,22.24,21.96
+wheat flour,3,naive,2025-01,22.23,22.17
+wheat flour,3,naive,2025-02,22.29,22.13
+wheat flour,3,naive,2025-03,22.32,22.24
+wheat flour,3,naive,2025-04,22.4,22.23
+wheat flour,3,naive,2025-05,22.39,22.29
+wheat flour,3,naive,2025-06,22.55,22.32
+wheat flour,3,naive,2025-07,22.62,22.4
+wheat flour,3,naive,2025-08,22.79,22.39
+wheat flour,3,naive,2025-09,22.48,22.55
+wheat flour,3,naive,2025-10,22.42,22.62
+wheat flour,3,naive,2025-11,22.52,22.79
+wheat flour,3,naive,2025-12,22.8,22.48
+wheat flour,3,naive,2026-01,23.23,22.42
+wheat flour,3,naive,2026-02,23.29,22.52
+wheat flour,3,naive,2026-03,23.56,22.8
+wheat flour,3,naive,2026-04,23.59,23.23
+wheat flour,3,naive,2026-05,23.66,23.29
+wheat flour,3,naive,2026-06,23.91,23.56
+wheat flour,3,naive,2026-07,24.18,23.59
+wheat flour,3,knn_regression,2017-12,6.93,6.93
+wheat flour,3,knn_regression,2018-01,6.93,6.93
+wheat flour,3,knn_regression,2018-02,6.93,6.93
+wheat flour,3,knn_regression,2018-03,6.93,6.93
+wheat flour,3,knn_regression,2018-04,6.93,6.93
+wheat flour,3,knn_regression,2018-05,6.93,6.93
+wheat flour,3,knn_regression,2018-06,7.33,6.93
+wheat flour,3,knn_regression,2018-07,7.16,6.93
+wheat flour,3,knn_regression,2018-08,7.32,6.93
+wheat flour,3,knn_regression,2018-09,7.36,6.93
+wheat flour,3,knn_regression,2018-10,7.4,6.93
+wheat flour,3,knn_regression,2018-11,7.51,6.93
+wheat flour,3,knn_regression,2018-12,7.58,7.235
+wheat flour,3,knn_regression,2019-01,7.66,7.303
+wheat flour,3,knn_regression,2019-02,7.78,7.399
+wheat flour,3,knn_regression,2019-03,7.82,7.469
+wheat flour,3,knn_regression,2019-04,7.67,7.535
+wheat flour,3,knn_regression,2019-05,7.67,7.625
+wheat flour,3,knn_regression,2019-06,7.67,7.712
+wheat flour,3,knn_regression,2019-07,7.67,7.729
+wheat flour,3,knn_regression,2019-08,6.67,7.727
+wheat flour,3,knn_regression,2019-09,6.67,7.72
+wheat flour,3,knn_regression,2019-10,6.67,7.67
+wheat flour,3,knn_regression,2019-11,6.67,7.378
+wheat flour,3,knn_regression,2019-12,6.67,6.93
+wheat flour,3,knn_regression,2020-01,6.67,6.93
+wheat flour,3,knn_regression,2020-02,6.67,6.67
+wheat flour,3,knn_regression,2020-03,6.61,6.67
+wheat flour,3,knn_regression,2020-04,6.54,6.67
+wheat flour,3,knn_regression,2020-05,6.66,6.67
+wheat flour,3,knn_regression,2020-06,6.6,6.658
+wheat flour,3,knn_regression,2020-07,6.59,6.632
+wheat flour,3,knn_regression,2020-08,6.62,6.658
+wheat flour,3,knn_regression,2020-09,6.71,6.658
+wheat flour,3,knn_regression,2020-10,6.71,6.598
+wheat flour,3,knn_regression,2020-11,7.6,6.606
+wheat flour,3,knn_regression,2020-12,7.66,6.658
+wheat flour,3,knn_regression,2021-01,7.66,6.658
+wheat flour,3,knn_regression,2021-02,7.66,7.312
+wheat flour,3,knn_regression,2021-03,7.64,7.471
+wheat flour,3,knn_regression,2021-04,7.66,7.481
+wheat flour,3,knn_regression,2021-05,7.75,7.579
+wheat flour,3,knn_regression,2021-06,7.82,7.666
+wheat flour,3,knn_regression,2021-07,7.95,7.682
+wheat flour,3,knn_regression,2021-08,8.53,7.678
+wheat flour,3,knn_regression,2021-09,8.63,7.677
+wheat flour,3,knn_regression,2021-10,8.77,7.714
+wheat flour,3,knn_regression,2021-11,8.81,7.904
+wheat flour,3,knn_regression,2021-12,10.52,8.058
+wheat flour,3,knn_regression,2022-01,11.07,8.324
+wheat flour,3,knn_regression,2022-02,11.43,8.645
+wheat flour,3,knn_regression,2022-03,11.69,9.168
+wheat flour,3,knn_regression,2022-04,11.82,9.683
+wheat flour,3,knn_regression,2022-05,12.2,10.28
+wheat flour,3,knn_regression,2022-06,12.91,11.086
+wheat flour,3,knn_regression,2022-07,13.21,11.584
+wheat flour,3,knn_regression,2022-08,14.77,11.868
+wheat flour,3,knn_regression,2022-09,16.84,12.206
+wheat flour,3,knn_regression,2022-10,18.3,12.524
+wheat flour,3,knn_regression,2022-11,18.54,13.175
+wheat flour,3,knn_regression,2022-12,18.83,14.265
+wheat flour,3,knn_regression,2023-01,19.21,15.568
+wheat flour,3,knn_regression,2023-02,19.43,16.887
+wheat flour,3,knn_regression,2023-03,19.43,18.104
+wheat flour,3,knn_regression,2023-04,19.46,18.852
+wheat flour,3,knn_regression,2023-05,19.7,19.149
+wheat flour,3,knn_regression,2023-06,19.44,19.292
+wheat flour,3,knn_regression,2023-07,25.88,19.399
+wheat flour,3,knn_regression,2023-08,19.61,19.54
+wheat flour,3,knn_regression,2023-09,19.92,19.551
+wheat flour,3,knn_regression,2023-10,21.24,20.823
+wheat flour,3,knn_regression,2023-11,26.23,20.895
+wheat flour,3,knn_regression,2023-12,26.65,20.904
+wheat flour,3,knn_regression,2024-01,23.71,20.886
+wheat flour,3,knn_regression,2024-02,22.74,22.214
+wheat flour,3,knn_regression,2024-03,22.09,22.587
+wheat flour,3,knn_regression,2024-04,21.69,23.592
+wheat flour,3,knn_regression,2024-05,21.89,23.881
+wheat flour,3,knn_regression,2024-06,21.69,23.831
+wheat flour,3,knn_regression,2024-07,21.9,23.199
+wheat flour,3,knn_regression,2024-08,21.67,22.803
+wheat flour,3,knn_regression,2024-09,21.96,22.494
+wheat flour,3,knn_regression,2024-10,22.17,21.983
+wheat flour,3,knn_regression,2024-11,22.13,21.876
+wheat flour,3,knn_regression,2024-12,22.24,21.738
+wheat flour,3,knn_regression,2025-01,22.23,21.845
+wheat flour,3,knn_regression,2025-02,22.29,21.854
+wheat flour,3,knn_regression,2025-03,22.32,21.993
+wheat flour,3,knn_regression,2025-04,22.4,22.164
+wheat flour,3,knn_regression,2025-05,22.39,22.199
+wheat flour,3,knn_regression,2025-06,22.55,22.277
+wheat flour,3,knn_regression,2025-07,22.62,22.316
+wheat flour,3,knn_regression,2025-08,22.79,22.347
+wheat flour,3,knn_regression,2025-09,22.48,22.412
+wheat flour,3,knn_regression,2025-10,22.42,22.483
+wheat flour,3,knn_regression,2025-11,22.52,22.578
+wheat flour,3,knn_regression,2025-12,22.8,22.626
+wheat flour,3,knn_regression,2026-01,23.23,22.689
+wheat flour,3,knn_regression,2026-02,23.29,22.583
+wheat flour,3,knn_regression,2026-03,23.56,22.571
+wheat flour,3,knn_regression,2026-04,23.59,22.385
+wheat flour,3,knn_regression,2026-05,23.66,22.337
+wheat flour,3,knn_regression,2026-06,23.91,22.723
+wheat flour,3,knn_regression,2026-07,24.18,23.141
+wheat flour,3,decision_tree_regression,2017-12,6.93,6.93
+wheat flour,3,decision_tree_regression,2018-01,6.93,6.93
+wheat flour,3,decision_tree_regression,2018-02,6.93,6.93
+wheat flour,3,decision_tree_regression,2018-03,6.93,6.93
+wheat flour,3,decision_tree_regression,2018-04,6.93,6.93
+wheat flour,3,decision_tree_regression,2018-05,6.93,6.93
+wheat flour,3,decision_tree_regression,2018-06,7.33,6.93
+wheat flour,3,decision_tree_regression,2018-07,7.16,6.93
+wheat flour,3,decision_tree_regression,2018-08,7.32,6.93
+wheat flour,3,decision_tree_regression,2018-09,7.36,6.952
+wheat flour,3,decision_tree_regression,2018-10,7.4,6.963
+wheat flour,3,decision_tree_regression,2018-11,7.51,7.24
+wheat flour,3,decision_tree_regression,2018-12,7.58,7.28
+wheat flour,3,decision_tree_regression,2019-01,7.66,7.38
+wheat flour,3,decision_tree_regression,2019-02,7.78,7.423
+wheat flour,3,decision_tree_regression,2019-03,7.82,7.545
+wheat flour,3,decision_tree_regression,2019-04,7.67,7.583
+wheat flour,3,decision_tree_regression,2019-05,7.67,7.673
+wheat flour,3,decision_tree_regression,2019-06,7.67,7.8
+wheat flour,3,decision_tree_regression,2019-07,7.67,7.757
+wheat flour,3,decision_tree_regression,2019-08,6.67,7.735
+wheat flour,3,decision_tree_regression,2019-09,6.67,7.722
+wheat flour,3,decision_tree_regression,2019-10,6.67,7.713
+wheat flour,3,decision_tree_regression,2019-11,6.67,7.439
+wheat flour,3,decision_tree_regression,2019-12,6.67,6.51
+wheat flour,3,decision_tree_regression,2020-01,6.67,6.67
+wheat flour,3,decision_tree_regression,2020-02,6.67,6.67
+wheat flour,3,decision_tree_regression,2020-03,6.61,6.67
+wheat flour,3,decision_tree_regression,2020-04,6.54,6.67
+wheat flour,3,decision_tree_regression,2020-05,6.66,6.67
+wheat flour,3,decision_tree_regression,2020-06,6.6,6.661
+wheat flour,3,decision_tree_regression,2020-07,6.59,6.467
+wheat flour,3,decision_tree_regression,2020-08,6.62,6.648
+wheat flour,3,decision_tree_regression,2020-09,6.71,6.643
+wheat flour,3,decision_tree_regression,2020-10,6.71,6.638
+wheat flour,3,decision_tree_regression,2020-11,7.6,6.637
+wheat flour,3,decision_tree_regression,2020-12,7.66,6.642
+wheat flour,3,decision_tree_regression,2021-01,7.66,6.647
+wheat flour,3,decision_tree_regression,2021-02,7.66,7.38
+wheat flour,3,decision_tree_regression,2021-03,7.64,7.669
+wheat flour,3,decision_tree_regression,2021-04,7.66,7.668
+wheat flour,3,decision_tree_regression,2021-05,7.75,7.667
+wheat flour,3,decision_tree_regression,2021-06,7.82,7.664
+wheat flour,3,decision_tree_regression,2021-07,7.95,7.664
+wheat flour,3,decision_tree_regression,2021-08,8.53,7.42
+wheat flour,3,decision_tree_regression,2021-09,8.63,7.42
+wheat flour,3,decision_tree_regression,2021-10,8.77,7.42
+wheat flour,3,decision_tree_regression,2021-11,8.81,8.1
+wheat flour,3,decision_tree_regression,2021-12,10.52,8.58
+wheat flour,3,decision_tree_regression,2022-01,11.07,8.643
+wheat flour,3,decision_tree_regression,2022-02,11.43,8.79
+wheat flour,3,decision_tree_regression,2022-03,11.69,9.665
+wheat flour,3,decision_tree_regression,2022-04,11.82,10.795
+wheat flour,3,decision_tree_regression,2022-05,12.2,11.007
+wheat flour,3,decision_tree_regression,2022-06,12.91,11.56
+wheat flour,3,decision_tree_regression,2022-07,13.21,11.647
+wheat flour,3,decision_tree_regression,2022-08,14.77,12.01
+wheat flour,3,decision_tree_regression,2022-09,16.84,12.555
+wheat flour,3,decision_tree_regression,2022-10,18.3,12.773
+wheat flour,3,decision_tree_regression,2022-11,18.54,13.63
+wheat flour,3,decision_tree_regression,2022-12,18.83,15.805
+wheat flour,3,decision_tree_regression,2023-01,19.21,16.637
+wheat flour,3,decision_tree_regression,2023-02,19.43,18.42
+wheat flour,3,decision_tree_regression,2023-03,19.43,18.685
+wheat flour,3,decision_tree_regression,2023-04,19.46,18.86
+wheat flour,3,decision_tree_regression,2023-05,19.7,19.32
+wheat flour,3,decision_tree_regression,2023-06,19.44,19.357
+wheat flour,3,decision_tree_regression,2023-07,25.88,19.382
+wheat flour,3,decision_tree_regression,2023-08,19.61,19.446
+wheat flour,3,decision_tree_regression,2023-09,19.92,19.445
+wheat flour,3,decision_tree_regression,2023-10,21.24,22.66
+wheat flour,3,decision_tree_regression,2023-11,26.23,22.745
+wheat flour,3,decision_tree_regression,2023-12,26.65,22.9
+wheat flour,3,decision_tree_regression,2024-01,23.71,22.347
+wheat flour,3,decision_tree_regression,2024-02,22.74,23.735
+wheat flour,3,decision_tree_regression,2024-03,22.09,26.44
+wheat flour,3,decision_tree_regression,2024-04,21.69,26.253
+wheat flour,3,decision_tree_regression,2024-05,21.89,26.253
+wheat flour,3,decision_tree_regression,2024-06,21.69,26.44
+wheat flour,3,decision_tree_regression,2024-07,21.9,26.44
+wheat flour,3,decision_tree_regression,2024-08,21.67,26.44
+wheat flour,3,decision_tree_regression,2024-09,21.96,26.44
+wheat flour,3,decision_tree_regression,2024-10,22.17,21.53
+wheat flour,3,decision_tree_regression,2024-11,22.13,21.55
+wheat flour,3,decision_tree_regression,2024-12,22.24,21.601
+wheat flour,3,decision_tree_regression,2025-01,22.23,21.664
+wheat flour,3,decision_tree_regression,2025-02,22.29,21.711
+wheat flour,3,decision_tree_regression,2025-03,22.32,21.759
+wheat flour,3,decision_tree_regression,2025-04,22.4,21.798
+wheat flour,3,decision_tree_regression,2025-05,22.39,21.836
+wheat flour,3,decision_tree_regression,2025-06,22.55,21.871
+wheat flour,3,decision_tree_regression,2025-07,22.62,21.906
+wheat flour,3,decision_tree_regression,2025-08,22.79,22.454
+wheat flour,3,decision_tree_regression,2025-09,22.48,22.463
+wheat flour,3,decision_tree_regression,2025-10,22.42,22.476
+wheat flour,3,decision_tree_regression,2025-11,22.52,22.5
+wheat flour,3,decision_tree_regression,2025-12,22.8,22.499
+wheat flour,3,decision_tree_regression,2026-01,23.23,22.493
+wheat flour,3,decision_tree_regression,2026-02,23.29,22.495
+wheat flour,3,decision_tree_regression,2026-03,23.56,22.513
+wheat flour,3,decision_tree_regression,2026-04,23.59,22.553
+wheat flour,3,decision_tree_regression,2026-05,23.66,22.592
+wheat flour,3,decision_tree_regression,2026-06,23.91,22.64
+wheat flour,3,decision_tree_regression,2026-07,24.18,23.353

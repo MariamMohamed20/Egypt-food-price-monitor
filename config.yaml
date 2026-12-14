@@ -1,0 +1,129 @@
+# ---------------------------------------------------------------
+# One place for every setting. Change a value here, re-run the stage.
+# ---------------------------------------------------------------
+project:
+  slug: egypt_food_price_monitor
+  
+paths:
+  raw: data/raw
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  logs: logs/pipeline.log
+  manifest: data/raw/MANIFEST.csv
+
+# The analysis window. THIS is the usual place to apply your personal twist.
+window:
+  start: "2015-01"
+  end: "2026-12"
+
+raw_files:
+  fao: "fao_fpma_egypt_*.csv"
+  worldbank: "worldbank_{indicator}_page*.json"
+  wikipedia: "wikipedia_subdivisions_of_egypt_*.html"
+
+http:
+  timeout_connect_s: 10
+  timeout_read_s: 30
+  retries: 5
+  backoff_factor: 2          # waits 2, 4, 8, 16, 32 seconds
+  scrape_delay_s: 2          # ethics rule: at least 1 second
+  user_agent_name: "DataWranglingCourseBot/1.0"
+
+fao:
+  # The FPMA tool is an interactive web tool. Open page_url, choose Egypt, press the
+  # download/export button, then paste the file URL below (browser dev-tools -> Network).
+  # If download_url is empty, put the exported file in data/raw/incoming/ and the
+  # download step registers it (dated name + hash + manifest row).
+  page_url: "https://www.fao.org/giews/food-prices/price-tool/en/"
+  download_url: ""
+  fallback_url: "https://www.fao.org/faostat/en/#data/CP"
+  columns:                   # accepted header names (lower-case); first one found is used
+    series:     [series, series name, price series, name]
+    market:     [market, market name, admin 2, location]
+    commodity:  [commodity, commodity name, product, item]
+    price_type: [price type, pricetype, price_type, type]
+    date:       [date, month, period, time]
+    price:      [price, value]
+    unit:       [unit, uom, measure unit, price unit]
+    currency:   [currency, cur]
+  # ORDER IS A DATA DECISION. The real Egypt FPMA export writes month-first
+  # (10/01/2026 = 1 October 2026), proven by the strictly descending monthly
+  # sequence in the raw file. %m/%d/%Y must therefore come before %d/%m/%Y,
+  # otherwise every Jan-Oct date is silently shifted by nine months.
+  date_formats: ["%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y", "%b-%y", "%b %Y", "%Y-%m", "%m/%Y", "%Y/%m/%d"]
+  target_currency: "EGP"
+
+worldbank:
+  base_url: "https://api.worldbank.org/v2/country/EGY/indicator"
+  per_page: 10               # small on purpose so the data really arrives in several pages
+  date_range: "2000:2026"
+  indicators:
+    inflation_pct: "FP.CPI.TOTL.ZG"     # Inflation, consumer prices (annual %)
+    fx_egp_per_usd: "PA.NUS.FCRF"       # Official exchange rate (LCU per US$, period average)
+  ffill_max_years: 0         # missing recent years stay missing (no silent filling)
+
+wikipedia:
+  url: "https://en.wikipedia.org/wiki/Subdivisions_of_Egypt"
+  min_governorates: 25
+  max_governorates: 30
+
+# keyword (regex, lower-case) -> canonical commodity. Checked in this order.
+# "wheat flour" MUST stay above "wheat": otherwise the word "wheat" in
+# "Wheat (flour)" would collapse the two distinct FAO series into one.
+# Rice (packaged) and Rice (unpackaged) are DIFFERENT PRODUCTS with different price levels
+# (Jan 2017: 11.0 vs 7.55 EGP/kg). Packaged rice only starts in Jan 2017, so one merged "rice" series
+# would jump by 53% that month purely because the mix of series changed. They stay separate,
+# exactly like wheat vs wheat flour. \b stops "packaged" matching inside "unpackaged".
+# The plain "rice" key is only a fallback for exports that do not name a variant.
+commodities:
+  wheat flour:     ["wheat flour", "flour"]
+  wheat:           ["wheat"]
+  rice unpackaged: ["unpackaged"]
+  rice packaged:   ["packaged"]
+  rice:            ["rice"]
+  bread:       ["bread", "baladi", "aish"]
+  sugar:       ["sugar"]
+  oil:         ["oil", "sunflower"]
+
+units:
+  target: {wheat flour: kg, wheat: kg, rice unpackaged: kg, rice packaged: kg, rice: kg, bread: kg, sugar: kg, oil: litre}
+  oil_density_kg_per_litre: 0.92
+
+cleaning:
+  fuzzy_accept: 0.85         # governorate match accepted at or above this score
+  fuzzy_review_below: 0.93   # accepted matches under this score go to the review file
+  extreme_window_months: 13  # rolling-median window used to flag extreme prices
+  exclude_extreme_from_aggregate: true   # flagged rows stay in the clean file but not in the monthly price
+  extreme_ratio: 2.5         # flagged when price is > 2.5x or < 1/2.5 of the rolling median
+  national_names: ["national", "national average", "egypt", "country", "average"]
+  manual_market_to_governorate:   # reviewed by hand; edit after you see the real market names
+    mansoura: Dakahlia
+    tanta: Gharbia
+    zagazig: Sharqia
+    marsa matruh: Matrouh
+    matruh: Matrouh
+    el arish: North Sinai
+    arish: North Sinai
+    assiut: Asyut
+    fayoum: Faiyum
+    menia: Minya
+    minia: Minya
+    banha: Qalyubia
+    shibin el kom: Monufia
+    damanhur: Beheira
+
+validation:
+  max_abs_yoy_pct: 500       # a yoy change beyond this is reported as suspicious
+  fail_on_error: false       # true = pipeline exits with code 1 if a check fails
+  # The commodity families named in the assignment. A family counts as present when a published
+  # commodity equals it or starts with it ("rice packaged" belongs to the family "rice").
+  assignment_commodities: [wheat flour, rice, bread, sugar, oil]
+  # These are not invented or silently dropped: the real FAO export for Egypt
+  # publishes Rice (packaged/unpackaged), Sugar, Wheat and Wheat (flour) only.
+  expected_absent_commodities: [bread, oil]
+
+transform:
+  aggregate: median          # median (robust to outliers). Defense question 4: change to "mean" and re-run

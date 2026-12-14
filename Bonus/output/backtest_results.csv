@@ -1,0 +1,31 @@
+commodity,horizon_months,model,n_forecasts,mae_egp,mape_pct,bias_egp,skill_vs_naive_pct
+rice packaged,1,naive,82,0.581,2.113,-0.266,0.0
+rice packaged,1,knn_regression,82,1.084,3.772,-0.689,-86.6
+rice packaged,1,decision_tree_regression,82,1.036,3.658,-0.292,-78.2
+rice packaged,3,naive,80,1.525,5.319,-0.814,0.0
+rice packaged,3,knn_regression,80,2.008,6.87,-1.349,-31.6
+rice packaged,3,decision_tree_regression,80,1.906,6.496,-0.901,-25.0
+rice unpackaged,1,naive,106,0.506,2.626,-0.207,0.0
+rice unpackaged,1,knn_regression,106,0.924,4.937,-0.664,-82.5
+rice unpackaged,1,decision_tree_regression,106,0.782,4.036,-0.402,-54.4
+rice unpackaged,3,naive,104,1.278,6.457,-0.626,0.0
+rice unpackaged,3,knn_regression,104,1.721,8.959,-1.363,-34.7
+rice unpackaged,3,decision_tree_regression,104,1.504,7.688,-0.886,-17.7
+sugar,1,naive,106,0.5,1.847,-0.245,0.0
+sugar,1,knn_regression,106,1.052,3.809,-0.475,-110.2
+sugar,1,decision_tree_regression,106,0.864,3.376,-0.266,-72.6
+sugar,3,naive,104,1.312,4.854,-0.736,0.0
+sugar,3,knn_regression,104,2.012,7.119,-0.957,-53.3
+sugar,3,decision_tree_regression,104,1.68,6.235,-0.746,-28.0
+wheat,1,naive,37,0.419,1.522,-0.194,0.0
+wheat,1,knn_regression,37,0.792,2.848,-0.607,-89.1
+wheat,1,decision_tree_regression,37,0.724,2.616,-0.414,-72.8
+wheat,3,naive,35,1.059,3.801,-0.594,0.0
+wheat,3,knn_regression,35,1.383,4.948,-1.122,-30.6
+wheat,3,decision_tree_regression,35,1.265,4.535,-0.817,-19.4
+wheat flour,1,naive,106,0.425,2.549,-0.163,0.0
+wheat flour,1,knn_regression,106,0.661,4.354,-0.438,-55.6
+wheat flour,1,decision_tree_regression,106,0.561,3.574,-0.429,-32.1
+wheat flour,3,naive,104,0.881,5.592,-0.49,0.0
+wheat flour,3,knn_regression,104,1.051,7.074,-0.775,-19.3
+wheat flour,3,decision_tree_regression,104,1.155,7.333,-0.41,-31.1

@@ -1,0 +1,2 @@
+market,market_key,governorate,best_candidate_key,score,method,needs_review,decision
+National,national,national,,1.0,national series,False,"accepted: national series, kept as 'national' (no fake governorate)"
